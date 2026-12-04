@@ -57,13 +57,11 @@ export function productDetail(x) {
 
   <section class="pd-about" aria-labelledby="scope-title">
     <div class="container">
-      <div class="pd-about-grid" data-reveal-group>
+      <div class="section-head" data-reveal-group>
         <div>
           <h2 class="h-section" id="scope-title" data-reveal>Ruang lingkup pekerjaan</h2>
         </div>
-        <div class="profile-copy">
-          ${x.intro.map((t, i) => `<p${i === 0 ? ' class="big"' : ''} data-reveal>${t}</p>`).join('\n          ')}
-        </div>
+        <p class="lead" data-reveal>${x.intro}</p>
       </div>
       <div class="scope" data-reveal-group="0.1">
         ${x.scope.map((c) => `

@@ -12,10 +12,7 @@ export const products = [
     summary: 'Petugas harian untuk klinik dan fasilitas kesehatan, bekerja dengan prosedur area medis dan alat pelindung yang sesuai.',
     lead: 'Petugas kebersihan harian untuk klinik dan fasilitas kesehatan, dengan prosedur yang memisahkan area bersih dan area berisiko.',
     schedule: 'Harian, per shift sesuai jam layanan',
-    intro: [
-      'Ruang tunggu, ruang periksa, dan toilet di fasilitas kesehatan dipakai bergantian oleh pasien sepanjang hari. Kebersihannya perlu dijaga terus, bukan hanya di awal dan akhir jam layanan.',
-      'Petugas kami ditempatkan di lokasi Anda sesuai shift, dengan urutan kerja dari area bersih ke area kotor dan alat yang dibedakan per area.',
-    ],
+    intro: 'Petugas kami ditempatkan di lokasi Anda sesuai shift, dengan urutan kerja dari area bersih ke area kotor dan alat yang dibedakan per area.',
     scope: [
       { title: 'Area pasien', items: ['Ruang tunggu dan meja pendaftaran', 'Ruang periksa dan ruang tindakan', 'Koridor, lift, dan tangga'] },
       { title: 'Titik sentuh', items: ['Gagang pintu, pegangan tangga, dan tombol lift', 'Kursi tunggu dan meja layanan', 'Wastafel dan dispenser sabun'] },
@@ -43,10 +40,7 @@ export const products = [
     summary: 'Petugas harian untuk kantor dan ruang kerja komersial. Meja, pantry, ruang rapat, dan toilet siap sebelum jam kerja.',
     lead: 'Petugas kebersihan harian untuk kantor, sehingga meja kerja, pantry, ruang rapat, dan toilet siap setiap pagi.',
     schedule: 'Harian, sebelum dan selama jam kerja',
-    intro: [
-      'Kantor yang rapi tidak cukup dibersihkan sekali seminggu. Pantry, ruang rapat, dan toilet dipakai banyak orang setiap hari dan perlu dirawat dengan ritme yang sama.',
-      'Petugas kami bekerja mengikuti jadwal kantor Anda. Pekerjaan besar seperti vakum menyeluruh dikerjakan di luar jam sibuk agar tidak mengganggu karyawan.',
-    ],
+    intro: 'Petugas kami bekerja mengikuti jadwal kantor Anda. Pekerjaan besar seperti vakum menyeluruh dikerjakan di luar jam sibuk agar tidak mengganggu karyawan.',
     scope: [
       { title: 'Setiap hari', items: ['Meja kerja dan area bersama', 'Pantry, dispenser, dan tempat cuci piring', 'Toilet dan pengisian perlengkapan'] },
       { title: 'Ruang khusus', items: ['Ruang rapat sebelum dan sesudah dipakai', 'Lobi dan meja resepsionis', 'Ruang pimpinan sesuai permintaan'] },
@@ -74,10 +68,7 @@ export const products = [
     summary: 'Petugas harian untuk dapur produksi dan pabrik makanan atau minuman, mengikuti zona higiene dan jadwal produksi.',
     lead: 'Petugas kebersihan harian untuk ruang produksi makanan dan minuman, bekerja mengikuti zona higiene dan jadwal produksi Anda.',
     schedule: 'Harian, mengikuti jadwal produksi',
-    intro: [
-      'Di ruang produksi, kebersihan adalah bagian dari keamanan pangan. Lantai, saluran air, dan permukaan kerja harus bersih tanpa meninggalkan residu di dekat bahan pangan.',
-      'Petugas kami bekerja di antara siklus produksi dan mengikuti aturan zona, alur masuk, serta alat pelindung yang berlaku di fasilitas Anda.',
-    ],
+    intro: 'Petugas kami bekerja di antara siklus produksi dan mengikuti aturan zona, alur masuk, serta alat pelindung yang berlaku di fasilitas Anda.',
     scope: [
       { title: 'Area produksi', items: ['Lantai dan saluran pembuangan', 'Dinding dan permukaan non-kontak', 'Area cuci peralatan'] },
       { title: 'Area pendukung', items: ['Gudang bahan dan area penerimaan', 'Ruang ganti dan titik cuci tangan', 'Toilet karyawan'] },
@@ -106,10 +97,7 @@ export const products = [
     summary: 'Petugas harian untuk gym, studio pilates, sekolah, dan gedung pertunjukan. Titik yang paling sering disentuh mendapat perhatian lebih.',
     lead: 'Petugas kebersihan harian untuk gym, studio pilates, dan fasilitas umum lain yang dipakai banyak orang setiap hari.',
     schedule: 'Harian, menyesuaikan jam ramai',
-    intro: [
-      'Fasilitas umum dinilai dari kesan pertama pengunjung: lantai latihan, alat, ruang ganti, dan toilet. Di jam ramai, area ini kotor lebih cepat dari biasanya.',
-      'Petugas kami bekerja dengan jadwal putaran, sehingga titik yang paling sering disentuh dibersihkan berulang kali sepanjang hari, bukan hanya saat buka dan tutup.',
-    ],
+    intro: 'Petugas kami bekerja dengan jadwal putaran, sehingga titik yang paling sering disentuh dibersihkan berulang kali sepanjang hari, bukan hanya saat buka dan tutup.',
     scope: [
       { title: 'Area latihan', items: ['Lantai latihan dan matras', 'Permukaan dan pegangan alat', 'Cermin dan kaca'] },
       { title: 'Ruang ganti', items: ['Ruang ganti dan loker', 'Shower dan toilet', 'Wastafel dan pengisian perlengkapan'] },
@@ -141,10 +129,7 @@ export const products = [
     summary: 'Pembersihan menyeluruh setelah renovasi, dari debu konstruksi dan sisa material sampai ruangan siap ditempati.',
     lead: 'Pembersihan menyeluruh setelah renovasi, dari debu halus dan sisa material sampai ruangan siap dipakai.',
     schedule: 'Per proyek, setelah pekerjaan konstruksi selesai',
-    intro: [
-      'Debu konstruksi yang halus menempel di kusen, grille AC, kaca, dan lantai. Jika tidak dibersihkan tuntas, debu ini terus muncul berminggu-minggu setelah ruangan dipakai.',
-      'Tim kami mengerjakan ruangan secara berurutan, dari atas ke bawah, setelah kontraktor selesai bekerja. Hasilnya dicek bersama Anda sebelum serah terima.',
-    ],
+    intro: 'Tim kami mengerjakan ruangan secara berurutan, dari atas ke bawah, setelah kontraktor selesai bekerja. Hasilnya dicek bersama Anda sebelum serah terima.',
     scope: [
       { title: 'Tahap kasar', items: ['Pengangkatan sisa material ringan', 'Penyapuan dan penyedotan debu kasar', 'Pelepasan plastik pelindung dan stiker'] },
       { title: 'Tahap detail', items: ['Kusen, pintu, dan jendela', 'Kaca dan bingkai yang terjangkau', 'Saklar, stopkontak, dan grille AC'] },
@@ -172,10 +157,7 @@ export const products = [
     summary: 'Pembersihan mendalam untuk dapur produksi dan pabrik makanan atau minuman, dijadwalkan saat produksi berhenti.',
     lead: 'Pembersihan mendalam untuk ruang produksi makanan dan minuman, dijadwalkan saat jalur produksi berhenti.',
     schedule: 'Per proyek atau berkala, saat produksi berhenti',
-    intro: [
-      'Lemak, kerak, dan residu menumpuk di tempat yang tidak terjangkau pembersihan harian: di kolong peralatan, di saluran, dan di dinding dekat area masak.',
-      'Deep cleaning dijadwalkan saat produksi berhenti, misalnya akhir pekan atau masa perawatan, dan dikoordinasikan dengan tim produksi serta teknisi Anda.',
-    ],
+    intro: 'Deep cleaning dijadwalkan saat produksi berhenti, misalnya akhir pekan atau masa perawatan, dan dikoordinasikan dengan tim produksi serta teknisi Anda.',
     scope: [
       { title: 'Permukaan berat', items: ['Kerak dan lemak di lantai serta saluran', 'Dinding dan keramik dekat area masak', 'Kolong peralatan yang bisa dijangkau'] },
       { title: 'Area kerja', items: ['Meja kerja dan rak baja tahan karat', 'Area cuci dan bak pencucian', 'Bagian luar peralatan dan kabinet'] },
@@ -203,10 +185,7 @@ export const products = [
     summary: 'Pembersihan menyeluruh berkala untuk sekolah, gym, hotel, dan gedung pertunjukan, dikerjakan di luar jam operasional.',
     lead: 'Pembersihan menyeluruh untuk fasilitas umum, dijadwalkan di luar jam operasional atau saat fasilitas libur.',
     schedule: 'Per proyek atau berkala, di luar jam operasional',
-    intro: [
-      'Fasilitas yang dipakai banyak orang mengumpulkan kotoran di tempat yang luput dari pembersihan harian: nat lantai, karpet, kursi, ventilasi, dan kaca yang tinggi.',
-      'Deep cleaning membersihkan area tersebut secara menyeluruh, biasanya saat libur sekolah, sebelum musim acara, atau saat fasilitas tutup sementara.',
-    ],
+    intro: 'Deep cleaning membersihkan area tersebut secara menyeluruh, biasanya saat libur sekolah, sebelum musim acara, atau saat fasilitas tutup sementara.',
     scope: [
       { title: 'Lantai dan karpet', items: ['Scrubbing lantai keras dan nat', 'Pencucian karpet', 'Tangga dan area masuk'] },
       { title: 'Furnitur dan ruang', items: ['Kursi penonton, bangku, dan loker', 'Kaca dan bingkai jendela yang terjangkau', 'Grille ventilasi dan lampu yang terjangkau'] },

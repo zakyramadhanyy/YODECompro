@@ -1,12 +1,12 @@
 /* Hallmark · v2.0.0 · built: 2026-12-04 · genre: editorial (inferred: corporate B2B services) · system: DESIGN.md + Brand & Logo Guidelines (locked, no theme deal) · job: hire (consultation, quick call) · signature: the diagonal cut (squeegee blade) and YODE read two ways · pages: home, about-us, produk, produk/[7], artikel, artikel/[6], faq, contact
  * critique: P4 H4 E4 S4 R4 V3 · one corporate system, each page shaped by its content: index rows for services, a reading column for articles, an accordion index for FAQ, a split desk for contact
- * held: 54 (blade label) on Home only, owner-approved design that the brief says not to redesign; new pages carry no eyebrows
+ * 54: section labels removed from Home at the owner's request (2026-12-04); no page carries an eyebrow
  * waive 48 (pure white): Pure White is a named brand colour in the guideline, declared once as a token
  * waive 67 (logo lockup caps): "PT YASA OPTIMA DAYA / ECOCLEAN / YOUR OPTIMAL DAILY ECOCLEAN" is the logo wordmark set as in the Brand & Logo Guidelines, aria-hidden with the accessible name on the link; no UI label is set in capitals
  * waive 24b (spacing off the 4px scale): remaining values are in the approved Home, header and footer CSS, kept verbatim; every new page is on the 4px scale
  * waive 7b (pure white): same as 48, the guideline's Pure White token
  * answered: 11 image zoom on hover is the one hover signal on photo-led links (sector, product row, article cards); 3 scope columns are text lists, not icon tiles; 58 product and article detail pages are reading pages, word count is the content; F15 gaps follow the approved Home grid; 49 Home sector tabs are approved; 54 Home labels held as above
- * sweep: Floor 0 FAIL on new pages (9 held eyebrows on approved Home) · Reflex waived: 24b, 7b · finish review: self, functional QA on 19 pages
+ * sweep: Floor 0 FAIL · Reflex waived: 24b, 7b · finish review: self, functional QA on 19 pages
  */
 
 /* ==========================================================================
@@ -413,6 +413,15 @@ button.text-link { border: 0; background: none; padding: 0; font: inherit; font-
 .consult-steps { display: grid; gap: 0; margin-top: 8px; border-top: 1px solid var(--on-dark-line-mid); }
 .consult-steps li { display: grid; grid-template-columns: 40px 1fr; gap: 12px; padding: 16px 0; border-bottom: 1px solid var(--on-dark-line-mid); font-size: 16px; }
 .consult-steps li b { color: var(--on-dark); font-family: var(--font-head); font-weight: 700; font-variant-numeric: tabular-nums; }
+/* CTA chat: menggantikan formulir di Beranda */
+.consult-cta { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); gap: 40px 88px; align-items: center; }
+.consult-cta .consult-copy { gap: 20px; }
+.consult-cta .h-section { max-width: 22ch; overflow-wrap: break-word; min-width: 0; }
+.consult-cta .lead { max-width: 46ch; }
+.consult-actions { display: grid; gap: 20px; justify-items: start; }
+.btn-chat { min-height: 60px; padding: 0 32px; gap: 12px; font-size: 18px; }
+.consult .text-link { color: var(--on-dark); }
+.consult-note { display: flex; flex-wrap: wrap; gap: 4px 24px; font-size: 15px; color: var(--on-green-muted); }
 .contact-alt { display: grid; gap: 6px; font-size: 15px; color: var(--on-green-muted); }
 .contact-alt .ph { font-weight: 600; color: var(--on-dark); }
 
@@ -574,7 +583,7 @@ dialog.quick-call::backdrop { background: var(--scrim); }
 .bridge figcaption { font-size: 14px; color: var(--muted); margin-top: 12px; }
 
 .profile { padding: var(--section) 0; }
-.profile-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(40px, 6vw, 96px); align-items: start; }
+.profile-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(40px, 6vw, 96px); align-items: center; }
 .profile-copy { display: grid; gap: 20px; }
 .profile-copy p { color: var(--muted); max-width: 56ch; }
 .profile-copy p.big { font-size: clamp(20px, 2vw, 24px); line-height: 1.5; color: var(--ink); font-weight: 500; }
@@ -678,10 +687,7 @@ dialog.quick-call::backdrop { background: var(--scrim); }
 .pd-pair figcaption b { color: var(--ink); font-weight: 600; }
 
 .pd-about { padding: var(--section) 0; }
-.pd-about-grid { display: grid; grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.4fr); gap: clamp(40px, 6vw, 96px); align-items: start; }
-.pd-about-grid > div:first-child { display: grid; gap: 20px; }
-.pd-about-grid > div:first-child p { color: var(--muted); }
-.scope { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px; margin-top: clamp(40px, 5vw, 64px); }
+.scope { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px; }
 .scope-col { display: grid; gap: 16px; align-content: start; border-top: 2px solid var(--navy-900); padding-top: 20px; }
 .scope-col h3 { font-size: 17px; line-height: 1.3; font-weight: 700; color: var(--navy-900); }
 .scope-col .checks li { font-size: 15px; }
@@ -888,12 +894,12 @@ dialog.quick-call::backdrop { background: var(--scrim); }
   .hero { padding-bottom: 112px; } /* jarak 24px antara foto hero dan panel statistik yang menumpang */
   .hero-grid { grid-template-columns: minmax(0, 1fr); }
   .hero-media img { min-height: 0; aspect-ratio: 16 / 10; max-height: none; }
-  .section-head, .adv-grid, .consult-grid, .t-grid, .a-grid { grid-template-columns: minmax(0, 1fr); }
+  .section-head, .adv-grid, .consult-grid, .consult-cta, .t-grid, .a-grid { grid-template-columns: minmax(0, 1fr); }
   .adv-intro figure { display: none; }
   .wp-panel { grid-template-columns: minmax(0, 1fr); }
   .wp-panel img { aspect-ratio: 16 / 10; }
 
-  .page-head-grid, .about-hero-grid, .profile-grid, .name-head, .pd-grid, .pd-about-grid, .pd-faq-grid,
+  .page-head-grid, .about-hero-grid, .profile-grid, .name-head, .pd-grid, .pd-faq-grid,
   .contact-grid, .contact-faq-grid, .ar-feature, .cta-panel { grid-template-columns: minmax(0, 1fr); }
   .cta-actions { justify-content: flex-start; }
   .bridge figure, .pd-media > figure, .ad-cover figure { aspect-ratio: 16 / 9; }
@@ -960,4 +966,66 @@ dialog.quick-call::backdrop { background: var(--scrim); }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+}
+
+/* ==========================================================================
+   BERANDA: satu section, satu layar (desktop)
+   Setiap section konten setinggi layar dikurangi header, isinya di tengah,
+   dan dipadatkan agar terbaca utuh tanpa menggulir di 1280 x 800 ke atas.
+   Di bawah 1024px atau layar pendek, section kembali mengalir biasa.
+   ========================================================================== */
+@media (min-width: 1024px) and (min-height: 700px) {
+  .workplaces, .advantages, .testimonials, .articles {
+    min-height: calc(100svh - var(--header-h));
+    display: flex; flex-direction: column; justify-content: center;
+    padding-top: clamp(40px, 6svh, 72px); padding-bottom: clamp(40px, 6svh, 72px);
+  }
+  .workplaces > .container, .advantages > .container, .testimonials > .container,
+  .articles > .container { width: 100%; }
+  .workplaces .section-head, .testimonials .section-head, .articles .section-head { margin-bottom: clamp(24px, 4svh, 44px); }
+
+  /* Workplaces: tab lebih ringkas, foto mengikuti tinggi teks panel */
+  .wp-tab { min-height: 0; padding-top: 10px; padding-bottom: 10px; }
+  .wp-panel figure { min-height: 0; }
+  .wp-panel figure img { position: absolute; inset: 0; aspect-ratio: auto; }
+  .wp-body { gap: 16px; }
+  .wp-services { gap: 8px; padding-top: 16px; }
+
+  /* Keunggulan: foto intro dibuat lebih landai */
+  .adv-intro { gap: 20px; }
+  .adv-intro figure { margin-top: 8px; }
+  .adv-intro img { aspect-ratio: 16 / 10; }
+  .adv-list { margin-top: clamp(32px, 5svh, 56px); }
+
+  /* Artikel: foto utama lebih landai, baris samping lebih kecil */
+  .a-card.large .media { aspect-ratio: 2 / 1; }
+  .a-card.row .media { aspect-ratio: 4 / 3; }
+  .a-card.row { grid-template-columns: 160px minmax(0, 1fr); }
+  .articles-more { margin-top: 24px; }
+
+  /* Konsultasi: formulir lebih rapat */
+  .form-grid { gap: 14px 16px; }
+  .form-panel > p { margin-bottom: 16px; }
+  .consult-steps li { padding: 12px 0; }
+}
+@media (min-width: 1024px) and (min-height: 700px) {
+  /* Workplaces tanpa paragraf pengantar: judul memakai lebar penuh, cukup dua baris */
+  .workplaces .section-head { grid-template-columns: minmax(0, 1fr); }
+  .workplaces .section-head h2 { max-width: 26ch; }
+}
+/* Layar laptop pendek (768 sampai 860px): judul dan panel sedikit lebih ringkas */
+@media (min-width: 1024px) and (min-height: 700px) and (max-height: 860px) {
+  .workplaces, .advantages, .testimonials, .articles { padding-top: 32px; padding-bottom: 32px; }
+  .workplaces .h-section, .advantages .h-section, .testimonials .h-section, .articles .h-section, .consult .h-section { font-size: clamp(28px, 2.6vw, 36px); }
+  .wp-body { padding: 24px 28px; gap: 12px; }
+  .wp-tab { padding-top: 8px; padding-bottom: 8px; }
+  .t-card.featured { padding: 36px; }
+  .t-card.featured blockquote p { font-size: 24px; }
+  .t-card { padding: 24px; gap: 16px; }
+  .a-card.large .media { aspect-ratio: 21 / 9; }
+  .form-panel { padding: 28px 32px; }
+  .field textarea { min-height: 72px; }
+  .consult-copy { gap: 16px; }
+  .articles .section-head { margin-bottom: 24px; }
+  .articles-more { margin-top: 16px; }
 }
