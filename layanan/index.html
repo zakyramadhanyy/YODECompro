@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Layanan Kebersihan, Task Management, dan Client Management | PT YODE</title>
-<meta name="description" content="Layanan pembersihan PT YODE, didukung Task Management dan Client Management. Tujuh layanan kebersihan untuk fasilitas kesehatan, kantor, ruang produksi makanan dan minuman, serta fasilitas umum: penempatan petugas harian dan deep cleaning.">
-<meta property="og:title" content="Layanan Kebersihan, Task Management, dan Client Management | PT YODE">
-<meta property="og:description" content="Layanan pembersihan PT YODE, didukung Task Management dan Client Management. Tujuh layanan kebersihan untuk fasilitas kesehatan, kantor, ruang produksi makanan dan minuman, serta fasilitas umum: penempatan petugas harian dan deep cleaning.">
+<title>Layanan Kebersihan dan Task Management | PT YODE</title>
+<meta name="description" content="Layanan pembersihan PT YODE, didukung Task Management. Tujuh layanan kebersihan untuk fasilitas kesehatan, kantor, ruang produksi makanan dan minuman, serta fasilitas umum: penempatan petugas harian dan deep cleaning.">
+<meta property="og:title" content="Layanan Kebersihan dan Task Management | PT YODE">
+<meta property="og:description" content="Layanan pembersihan PT YODE, didukung Task Management. Tujuh layanan kebersihan untuk fasilitas kesehatan, kantor, ruang produksi makanan dan minuman, serta fasilitas umum: penempatan petugas harian dan deep cleaning.">
 <meta property="og:type" content="website">
 <link rel="icon" type="image/png" href="../assets/logo-yode-mark.png">
 <script>
@@ -37,18 +37,16 @@
     </a>
 
     <nav aria-label="Navigasi utama">
-      <ul class="nav-links" id="nav-links">
+      <ul class="nav-links" id="nav-links" data-lenis-prevent>
         <li><a href="../about-us/">Tentang Kami</a></li>
         <li><a href="../layanan/" aria-current="page">Layanan</a></li>
         <li><a href="../artikel/">Artikel</a></li>
         <li><a href="../faq/">FAQ</a></li>
         <li><a href="../contact/">Kontak</a></li>
-        <li class="mobile-cta"><button class="btn btn-primary" type="button" data-open-quick-call>Schedule Quick Call</button></li>
       </ul>
     </nav>
 
     <div class="nav-actions">
-      <button class="btn btn-primary btn-sm" type="button" data-open-quick-call>Schedule Quick Call</button>
       <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Buka menu">
         <span aria-hidden="true"></span>
       </button>
@@ -71,8 +69,7 @@
           <h1 class="h-page" id="layanan-title" data-hero>Layanan kebersihan untuk fasilitas Anda</h1>
           <p class="lead" data-hero>Petugas terlatih di lokasi, pekerjaan yang tercatat, dan satu jalur komunikasi yang jelas.</p>
           <div class="hero-actions" data-hero>
-            <button class="btn btn-accent" type="button" data-open-quick-call>Schedule Quick Call</button>
-            <a class="text-link" href="../contact/">Minta penawaran</a>
+            <a class="btn btn-accent" href="../contact/">Minta penawaran</a>
           </div>
         </div>
       </div>
@@ -186,18 +183,26 @@
     </div>
   </section>
 
-  <section class="l-cm" id="client-management" aria-labelledby="cm-title">
-    <div class="container l-split l-split-flip">
-      <figure class="media cut l-photo" data-reveal>
-        <!-- Foto sementara (Unsplash License, Brooke Cagle). Ganti dengan foto tim YODE bersama klien. -->
-        <img src="https://images.unsplash.com/photo-1543270123-d638cb5a49af?auto=format&fit=crop&w=900&h=675&q=70" srcset="https://images.unsplash.com/photo-1543270123-d638cb5a49af?auto=format&fit=crop&w=450&h=338&q=70 450w, https://images.unsplash.com/photo-1543270123-d638cb5a49af?auto=format&fit=crop&w=900&h=675&q=70 900w, https://images.unsplash.com/photo-1543270123-d638cb5a49af?auto=format&fit=crop&w=1350&h=1013&q=70 1350w" sizes="(max-width: 900px) 100vw, 560px" width="900" height="675" loading="lazy" alt="Staf memeriksa catatan pekerjaan di tablet" style="object-position: 42% 50%">
-      </figure>
-      <div class="l-copy" data-reveal-group>
-        <h2 class="h-section" id="cm-title" data-reveal>Client Management</h2>
-        <p class="lead" data-reveal>Kebutuhan, keluhan, dan evaluasi Anda ditangani lewat satu jalur yang jelas sejak awal kerja sama.</p>
-        <!-- CATATAN INTERNAL: poin 1 dan 2 berasal dari alur kerja dan FAQ yang sudah ada di situs. Poin 3 menunggu data dari tim YODE. -->
-        <ul class="checks"><li><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2"/></svg><span>Rencana kerja tertulis: jadwal, jumlah petugas, dan ruang lingkup pekerjaan</span></li><li><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2"/></svg><span>Keluhan dan permintaan tambahan dicatat dan ditindaklanjuti sebagai tugas</span></li><li><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2"/></svg><span>Penanggung jawab akun dan jadwal evaluasi: <span class="fill">dilengkapi tim YODE</span></span></li></ul>
-      </div>
+  <section class="l-clients" id="klien" aria-labelledby="clients-title">
+    <!-- CATATAN INTERNAL: daftar klien sesuai arahan pemilik. Pastikan setiap bank memang klien PT YODE dan
+         sudah memberi izin logonya dipakai sebelum terbit. Logo dari Wikimedia Commons (logo teks/merek dagang pemiliknya). -->
+    <div class="container l-clients-head">
+      <h2 class="h-section" id="clients-title">Klien PT YODE</h2>
+      <p class="lead">Perusahaan dan lembaga yang mempercayakan kebersihan fasilitasnya kepada kami.</p>
+    </div>
+    <div class="logo-marquee">
+      <ul class="logo-track">
+        <li><img src="https://upload.wikimedia.org/wikipedia/commons/a/ad/Bank_Mandiri_logo_2016.svg" alt="Bank Mandiri" height="48" loading="lazy" decoding="async"></li>
+        <li><img src="https://upload.wikimedia.org/wikipedia/commons/5/5c/Bank_Central_Asia.svg" alt="Bank Central Asia (BCA)" height="48" loading="lazy" decoding="async"></li>
+        <li><img src="https://upload.wikimedia.org/wikipedia/commons/6/68/BANK_BRI_logo.svg" alt="Bank Rakyat Indonesia (BRI)" height="48" loading="lazy" decoding="async"></li>
+        <li><img src="https://upload.wikimedia.org/wikipedia/commons/f/f0/Bank_Negara_Indonesia_logo_(2004).svg" alt="Bank Negara Indonesia (BNI)" height="48" loading="lazy" decoding="async"></li>
+        <li><img src="https://upload.wikimedia.org/wikipedia/commons/1/1a/Bankindonesialogo.svg" alt="Bank Indonesia" height="48" loading="lazy" decoding="async"></li>
+        <li aria-hidden="true"><img src="https://upload.wikimedia.org/wikipedia/commons/a/ad/Bank_Mandiri_logo_2016.svg" alt="" height="48" loading="lazy" decoding="async"></li>
+        <li aria-hidden="true"><img src="https://upload.wikimedia.org/wikipedia/commons/5/5c/Bank_Central_Asia.svg" alt="" height="48" loading="lazy" decoding="async"></li>
+        <li aria-hidden="true"><img src="https://upload.wikimedia.org/wikipedia/commons/6/68/BANK_BRI_logo.svg" alt="" height="48" loading="lazy" decoding="async"></li>
+        <li aria-hidden="true"><img src="https://upload.wikimedia.org/wikipedia/commons/f/f0/Bank_Negara_Indonesia_logo_(2004).svg" alt="" height="48" loading="lazy" decoding="async"></li>
+        <li aria-hidden="true"><img src="https://upload.wikimedia.org/wikipedia/commons/1/1a/Bankindonesialogo.svg" alt="" height="48" loading="lazy" decoding="async"></li>
+      </ul>
     </div>
   </section>
 
@@ -206,11 +211,10 @@
       <div class="cta-panel cut on-dark" data-reveal-group>
         <div>
           <h2 class="h-section" id="cta-title" data-reveal>Belum yakin layanan mana yang cocok?</h2>
-          <p class="lead" data-reveal>Ceritakan fasilitas Anda dalam panggilan 15 menit. Kami bantu memilih bentuk layanan dan jadwal yang sesuai.</p>
+          <p class="lead" data-reveal>Ceritakan fasilitas Anda kepada tim kami. Kami bantu memilih bentuk layanan dan jadwal yang sesuai.</p>
         </div>
         <div class="cta-actions" data-reveal>
-          <button class="btn btn-accent" type="button" data-open-quick-call>Schedule Quick Call</button>
-          <a class="text-link" href="../contact/">Minta penawaran tertulis</a>
+          <a class="btn btn-accent" href="../contact/">Minta penawaran tertulis</a>
         </div>
       </div>
     </div>
@@ -228,10 +232,9 @@
           <span class="brand-text" aria-hidden="true"><span class="b1 wordmark">PT YASA OPTIMA DAYA</span><span class="b2 wordmark">ECOCLEAN</span><span class="b3 wordmark">YOUR OPTIMAL DAILY ECOCLEAN</span></span>
         </a>
         <p>PT Yasa Optima Daya Ecoclean (YODE) menyediakan tenaga kebersihan dan layanan deep cleaning untuk bisnis, fasilitas kesehatan, dan fasilitas umum.</p>
-        <button class="btn btn-accent btn-sm" type="button" data-open-quick-call>Schedule Quick Call</button>
       </div>
-      <div class="f-col">
-        <h2>Layanan</h2>
+      <details class="f-col" open>
+        <summary><h2>Layanan</h2><svg class="f-chev" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 3v10M3 8h10" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></summary>
         <ul>
           <li><a href="../layanan/tenaga-kebersihan-fasilitas-kesehatan/">Tenaga kebersihan fasilitas pelayanan kesehatan</a></li>
           <li><a href="../layanan/tenaga-kebersihan-ruang-kerja-komersial/">Tenaga kebersihan ruang kerja komersial harian</a></li>
@@ -241,9 +244,9 @@
           <li><a href="../layanan/deep-cleaning-ruang-produksi-makanan-minuman/">Deep cleaning ruang produksi makanan & minuman</a></li>
           <li><a href="../layanan/deep-cleaning-fasilitas-umum/">Deep cleaning fasilitas umum</a></li>
         </ul>
-      </div>
-      <div class="f-col">
-        <h2>Perusahaan</h2>
+      </details>
+      <details class="f-col" open>
+        <summary><h2>Perusahaan</h2><svg class="f-chev" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 3v10M3 8h10" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></summary>
         <ul>
           <li><a href="../about-us/">Tentang Kami</a></li>
           <li><a href="../layanan/" aria-current="page">Layanan</a></li>
@@ -251,9 +254,9 @@
           <li><a href="../faq/">FAQ</a></li>
           <li><a href="../contact/">Kontak</a></li>
         </ul>
-      </div>
-      <div class="f-col f-contact">
-        <h2>Kontak</h2>
+      </details>
+      <details class="f-col f-contact" open>
+        <summary><h2>Kontak</h2><svg class="f-chev" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 3v10M3 8h10" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></summary>
         <!-- CATATAN INTERNAL: alamat dan kontak DUMMY (src/data/site.mjs), ganti dengan data asli PT YODE. -->
         <dl>
           <div><dt>Telepon</dt><dd>(021) 5550 1290</dd></div>
@@ -261,7 +264,7 @@
           <div><dt>Alamat</dt><dd>Jl. Melati Raya No. 18, Kebayoran Baru, Jakarta Selatan 12160</dd></div>
           <div><dt>Jam kerja</dt><dd>Senin sampai Jumat, 08.00 sampai 17.00</dd></div>
         </dl>
-      </div>
+      </details>
     </div>
     <div class="f-bottom">
       <span>&copy; <span data-year>2026</span> PT Yasa Optima Daya Ecoclean. Hak cipta dilindungi.</span>
@@ -271,52 +274,6 @@
   </div>
 </footer>
 
-<dialog class="quick-call" id="quick-call" aria-labelledby="qc-title" aria-describedby="qc-desc" data-lenis-prevent>
-  <div class="qc-head">
-    <div>
-      <h2 id="qc-title">Schedule Quick Call</h2>
-      <p id="qc-desc">Panggilan singkat 15 menit untuk memahami kebutuhan fasilitas Anda.</p>
-    </div>
-    <button class="qc-close" type="button" aria-label="Tutup" data-close-quick-call>
-      <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 2l12 12M14 2L2 14" stroke="currentColor" stroke-width="2"/></svg>
-    </button>
-  </div>
-  <div class="qc-body">
-    <form id="qc-form" novalidate>
-      <div class="form-grid">
-        <div class="field">
-          <label for="q-name">Nama</label>
-          <input id="q-name" name="name" type="text" autocomplete="name" required aria-describedby="q-name-err">
-          <p class="error" id="q-name-err"></p>
-        </div>
-        <div class="field">
-          <label for="q-phone">Nomor telepon / WhatsApp</label>
-          <input id="q-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required aria-describedby="q-phone-err">
-          <p class="error" id="q-phone-err"></p>
-        </div>
-        <div class="field">
-          <label for="q-company">Perusahaan / instansi</label>
-          <input id="q-company" name="company" type="text" autocomplete="organization" required aria-describedby="q-company-err">
-          <p class="error" id="q-company-err"></p>
-        </div>
-        <div class="field">
-          <label for="q-time">Waktu yang nyaman untuk dihubungi</label>
-          <select id="q-time" name="time" required aria-describedby="q-time-err">
-            <option value="">Pilih waktu</option>
-            <option>Pagi, 09.00 sampai 12.00</option>
-            <option>Siang, 13.00 sampai 15.00</option>
-            <option>Sore, 15.00 sampai 17.00</option>
-          </select>
-          <p class="error" id="q-time-err"></p>
-        </div>
-      </div>
-      <div class="form-actions">
-        <button class="btn btn-primary" type="submit"><span class="spinner" aria-hidden="true"></span><span class="btn-text">Jadwalkan panggilan</span></button>
-      </div>
-      <div class="form-status" role="status" aria-live="polite"></div>
-    </form>
-  </div>
-</dialog>
 
 <script src="../assets/js/site.js"></script>
 <!-- GSAP + ScrollTrigger + Lenis (smooth scroll). defer: tidak memblokir render, dijalankan setelah HTML selesai diurai. -->

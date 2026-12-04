@@ -14,7 +14,7 @@ export const faqGroups = [
   },
   {
     id: 'penawaran', title: 'Penawaran & biaya', items: [
-      { id: 'cara-penawaran', q: 'Bagaimana cara mendapatkan penawaran?', a: 'Isi <a href="../contact/">formulir kontak</a> atau jadwalkan panggilan singkat 15 menit. Tim kami menghubungi Anda untuk memahami kebutuhan, lalu Anda menerima rencana kerja dan penawaran tertulis.' },
+      { id: 'cara-penawaran', q: 'Bagaimana cara mendapatkan penawaran?', a: 'Isi <a href="../contact/">formulir kontak</a> atau hubungi kami lewat telepon dan WhatsApp. Tim kami menghubungi Anda untuk memahami kebutuhan, lalu Anda menerima rencana kerja dan penawaran tertulis.' },
       { id: 'informasi', q: 'Informasi apa yang perlu saya siapkan?', a: 'Jenis tempat, perkiraan luas area, dan jadwal yang Anda butuhkan sudah cukup untuk memulai. Foto atau denah lokasi akan membantu, tetapi tidak wajib.' },
       { id: 'biaya', q: 'Bagaimana biaya layanan dihitung?', a: 'Biaya dihitung dari jenis fasilitas, luas area, jumlah petugas atau tim, frekuensi pekerjaan, dan jam kerja. Rinciannya tercantum di penawaran tertulis.' },
       { id: 'peninjauan', q: 'Apakah lokasi ditinjau sebelum penawaran dibuat?', a: 'Untuk sebagian besar kebutuhan, tim kami meninjau lokasi agar jumlah petugas, alat, dan jadwal bisa dihitung dengan tepat. Waktu peninjauan diatur bersama Anda.' },
@@ -88,7 +88,7 @@ export const faqPage = {
 
   ${ctaPanel(p, {
     title: 'Pertanyaan Anda belum terjawab?',
-    text: 'Tanyakan langsung kepada tim kami melalui panggilan singkat, atau kirim pesan lewat halaman kontak.',
+    text: 'Tanyakan langsung kepada tim kami lewat halaman kontak, telepon, atau WhatsApp.',
     secondary: { href: `${p}contact/`, label: 'Kirim pertanyaan' },
   })}
 `;

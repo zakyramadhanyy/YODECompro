@@ -5,7 +5,6 @@ import { crumbs, ctaPanel, img, accordion, icon } from '../layout.mjs';
 // Kartu layanan terkait: foto di atas, judul, ringkasan. Seluruh kartu bisa diklik.
 const relatedCard = (p, r) => `<li class="rel-card" data-reveal>
           <div class="media">${img(r.img, { w: 640, ratio: 3 / 2, sizes: '(max-width: 640px) 100vw, (max-width: 900px) 50vw, 380px' })}</div>
-          <p class="rel-type">${types[r.type].short}</p>
           <h3><a class="stretch" href="${p}layanan/${r.slug}/">${r.title}</a></h3>
           <p>${r.summary}</p>
         </li>`;
@@ -44,12 +43,10 @@ export function productDetail(x) {
       ${crumbs(p, [{ href: 'layanan/', label: 'Layanan' }, { label: x.title }])}
       <div class="pd-hero-grid">
         <div class="pd-intro">
-          <p class="pd-type" data-hero>${types[x.type].name}</p>
           <h1 class="h-page" id="pd-title" data-hero>${x.title}</h1>
           <p class="lead" data-hero>${x.lead}</p>
           <div class="hero-actions" data-hero>
             <a class="btn btn-primary" href="${quote(p)}">Minta penawaran</a>
-            <button class="text-link" type="button" data-open-quick-call>Schedule Quick Call</button>
           </div>
         </div>
         <!-- Foto sementara (Unsplash License). Ganti dengan foto pekerjaan PT YODE untuk layanan ini. -->

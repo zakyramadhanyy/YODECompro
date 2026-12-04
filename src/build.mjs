@@ -10,7 +10,7 @@ import { articles } from './data/articles.mjs';
 import { about } from './pages/about.mjs';
 import { productsPage } from './pages/products.mjs';
 import { productDetail } from './pages/product-detail.mjs';
-import { articlesPage, articleDetail } from './pages/articles.mjs';
+import { articlesPage, articleDetail, articleCard } from './pages/articles.mjs';
 import { faqPage } from './pages/faq.mjs';
 import { contactPage } from './pages/contact.mjs';
 
@@ -25,7 +25,7 @@ const home = {
   active: 'home',
   title: 'PT Yasa Optima Daya Ecoclean (YODE) | Jasa Kebersihan Profesional untuk Bisnis',
   description: 'PT Yasa Optima Daya Ecoclean (YODE) menyediakan tenaga kebersihan harian dan deep cleaning untuk fasilitas kesehatan, ruang kerja, ruang produksi makanan dan minuman, serta fasilitas umum.',
-  body: () => homeMain.replace(/\s+$/, ''),
+  body: () => homeMain.replace(/\s+$/, '').replace('<!--ARTIKEL-TERBARU-->', articles.slice(0, 3).map((a) => articleCard('', a)).join('\n        ')),
 };
 
 const pages = [

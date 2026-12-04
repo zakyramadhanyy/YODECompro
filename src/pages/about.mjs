@@ -36,8 +36,8 @@ export const about = {
         <div>
           <p class="lead" data-hero>Tenaga kebersihan dan deep cleaning untuk bisnis, fasilitas kesehatan, dan fasilitas umum.</p>
           <div class="hero-actions" data-hero>
-            <button class="btn btn-accent" type="button" data-open-quick-call>Schedule Quick Call</button>
-            <a class="text-link" href="${p}layanan/">Lihat layanan</a>
+            <a class="btn btn-accent" href="${p}layanan/">Lihat layanan</a>
+            <a class="text-link" href="${p}contact/">Hubungi kami</a>
           </div>
         </div>
       </div>
@@ -174,7 +174,7 @@ export const about = {
 
   ${ctaPanel(p, {
     title: 'Ceritakan fasilitas Anda, kami susun rencana kerjanya',
-    text: 'Panggilan singkat 15 menit untuk memahami jenis tempat, luas area, dan jadwal yang Anda butuhkan.',
+    text: 'Ceritakan jenis tempat, luas area, dan jadwal yang Anda butuhkan. Kami susun rencana kerja dan penawaran tertulis.',
   })}
 `,
 };

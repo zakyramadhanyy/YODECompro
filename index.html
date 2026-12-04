@@ -37,18 +37,16 @@
     </a>
 
     <nav aria-label="Navigasi utama">
-      <ul class="nav-links" id="nav-links">
+      <ul class="nav-links" id="nav-links" data-lenis-prevent>
         <li><a href="about-us/">Tentang Kami</a></li>
         <li><a href="layanan/">Layanan</a></li>
         <li><a href="artikel/">Artikel</a></li>
         <li><a href="faq/">FAQ</a></li>
         <li><a href="contact/">Kontak</a></li>
-        <li class="mobile-cta"><button class="btn btn-primary" type="button" data-open-quick-call>Schedule Quick Call</button></li>
       </ul>
     </nav>
 
     <div class="nav-actions">
-      <button class="btn btn-primary btn-sm" type="button" data-open-quick-call>Schedule Quick Call</button>
       <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Buka menu">
         <span aria-hidden="true"></span>
       </button>
@@ -75,7 +73,7 @@
         <h1 class="h-display" id="hero-title" data-hero>Kebersihan Modern dengan Tenaga Ahli Bersertifikat</h1>
         <p class="lead" data-hero>Tenaga kebersihan harian dan deep cleaning untuk fasilitas kesehatan, ruang kerja komersial, area produksi F&amp;B, dan fasilitas umum.</p>
         <div class="hero-actions" data-hero>
-          <button class="btn-hero" type="button" data-open-quick-call>Schedule Quick Call<span class="btn-dot" aria-hidden="true"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button>
+          <a class="btn-hero" href="contact/">Minta penawaran<span class="btn-dot" aria-hidden="true"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
           <a class="link-quiet" href="#workplaces">Lihat sektor yang kami layani</a>
         </div>
       </div>
@@ -235,10 +233,11 @@
 
   <!-- 5. KEUNGGULAN KAMI -->
   <section class="advantages on-dark" id="keunggulan" aria-labelledby="adv-title">
+    <div class="container">
+      <h2 class="h-section adv-title" id="adv-title">Hasil yang konsisten datang dari cara kerja yang tercatat</h2>
+    </div>
     <div class="container adv-grid">
       <div class="adv-intro">
-        <h2 class="h-section" id="adv-title">Hasil yang konsisten datang dari cara kerja yang tercatat</h2>
-        <p class="lead">Tim yang terlatih, sistem yang memantau setiap tugas, dan produk yang aman bagi penghuni ruangan.</p>
         <figure>
           <!-- Foto sementara (Unsplash License, Verne Ho). -->
           <img class="cut" src="https://images.unsplash.com/photo-1437326300822-01d8f13c024f?auto=format&fit=crop&w=900&q=70" width="900" height="990" loading="lazy" alt="Petugas kebersihan mengepel lantai koridor putih yang luas">
@@ -329,39 +328,34 @@
   <!-- 7. ARTIKEL TERBARU (kartu menaut ke halaman artikel) -->
   <section class="articles" id="artikel" aria-labelledby="a-title">
     <div class="container">
-      <div class="section-head">
+      <div class="articles-head">
         <div>
           <h2 class="h-section" id="a-title">Panduan praktis merawat fasilitas</h2>
+          <p class="lead">Catatan dari lapangan tentang standar kebersihan, pemilihan produk, dan perawatan ruang.</p>
         </div>
-        <p class="lead">Catatan dari lapangan tentang standar kebersihan, pemilihan produk, dan perawatan ruang.</p>
+        <a class="btn btn-quiet" href="artikel/">Lihat semua artikel <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
       </div>
-
-      <div class="a-grid">
-        <article class="a-card large">
-          <div class="media cut"><img src="https://images.unsplash.com/photo-1585421514284-efb74c2b69ba?auto=format&fit=crop&w=1100&q=70" width="1100" height="688" loading="lazy" alt="Tangan bersarung tangan biru menyemprot dan mengelap permukaan meja putih"></div>
-          <div class="a-meta"><span class="cat">Fasilitas kesehatan</span></div>
+      <!-- Tiga artikel terbaru dibuat otomatis dari src/data/articles.mjs (sama dengan kartu di halaman Artikel) -->
+      <div class="ar-grid" data-reveal-group="0.1">
+        <article class="ar-card" data-reveal data-article data-cat="fasilitas-kesehatan" data-text="Checklist kebersihan area klinik yang perlu dicek setiap pergantian shift Titik sentuh, urutan pembersihan dari area bersih ke area kotor, dan cara mencatatnya agar mudah diaudit. Fasilitas kesehatan">
+          <div class="media"><img src="https://images.unsplash.com/photo-1585421514284-efb74c2b69ba?auto=format&fit=crop&w=720&h=480&q=70" srcset="https://images.unsplash.com/photo-1585421514284-efb74c2b69ba?auto=format&fit=crop&w=360&h=240&q=70 360w, https://images.unsplash.com/photo-1585421514284-efb74c2b69ba?auto=format&fit=crop&w=720&h=480&q=70 720w, https://images.unsplash.com/photo-1585421514284-efb74c2b69ba?auto=format&fit=crop&w=1080&h=720&q=70 1080w" sizes="(max-width: 640px) 100vw, (max-width: 900px) 50vw, 380px" width="720" height="480" loading="lazy" alt="Tangan bersarung tangan biru menyemprot dan mengelap permukaan meja putih" style="object-position: 50% 50%"></div>
           <h3><a class="stretch" href="artikel/checklist-kebersihan-area-klinik/">Checklist kebersihan area klinik yang perlu dicek setiap pergantian shift</a></h3>
           <p>Titik sentuh, urutan pembersihan dari area bersih ke area kotor, dan cara mencatatnya agar mudah diaudit.</p>
+          <p class="meta"><span class="cat">Fasilitas kesehatan</span><time datetime="2026-11-27">27 November 2026</time></p>
         </article>
-
-        <div class="a-side">
-          <article class="a-card row">
-            <div class="media"><img src="https://images.unsplash.com/photo-1627905646269-7f034dcc5738?auto=format&fit=crop&w=400&h=400&q=70" width="400" height="400" loading="lazy" alt="Membersihkan meja kerja gelap dengan semprotan dan kain"></div>
-            <div>
-              <div class="a-meta"><span class="cat">Ruang kerja</span></div>
-              <h3><a class="stretch" href="artikel/produk-pembersih-ramah-lingkungan-kantor/">Memilih produk pembersih ramah lingkungan untuk kantor</a></h3>
-            </div>
-          </article>
-          <article class="a-card row">
-            <div class="media"><img src="https://images.unsplash.com/photo-1741105820048-c2ed6de67e47?auto=format&fit=crop&w=400&h=400&q=70" width="400" height="400" loading="lazy" alt="Ruangan setelah renovasi dengan sisa material dan debu di lantai"></div>
-            <div>
-              <div class="a-meta"><span class="cat">Pasca renovasi</span></div>
-              <h3><a class="stretch" href="artikel/deep-cleaning-setelah-renovasi/">Deep cleaning setelah renovasi: urutan kerja dari debu konstruksi sampai siap huni</a></h3>
-            </div>
-          </article>
-        </div>
+        <article class="ar-card" data-reveal data-article data-cat="pasca-renovasi" data-text="Deep cleaning setelah renovasi: urutan kerja dari debu konstruksi sampai siap huni Kapan mulai membersihkan, tahapan dari kasar ke detail, dan apa saja yang dicek sebelum ruangan diserahterimakan. Pasca renovasi">
+          <div class="media"><img src="https://images.unsplash.com/photo-1741105820048-c2ed6de67e47?auto=format&fit=crop&w=720&h=480&q=70" srcset="https://images.unsplash.com/photo-1741105820048-c2ed6de67e47?auto=format&fit=crop&w=360&h=240&q=70 360w, https://images.unsplash.com/photo-1741105820048-c2ed6de67e47?auto=format&fit=crop&w=720&h=480&q=70 720w, https://images.unsplash.com/photo-1741105820048-c2ed6de67e47?auto=format&fit=crop&w=1080&h=720&q=70 1080w" sizes="(max-width: 640px) 100vw, (max-width: 900px) 50vw, 380px" width="720" height="480" loading="lazy" alt="Ruangan setelah renovasi dengan sisa material dan debu di lantai" style="object-position: 50% 60%"></div>
+          <h3><a class="stretch" href="artikel/deep-cleaning-setelah-renovasi/">Deep cleaning setelah renovasi: urutan kerja dari debu konstruksi sampai siap huni</a></h3>
+          <p>Kapan mulai membersihkan, tahapan dari kasar ke detail, dan apa saja yang dicek sebelum ruangan diserahterimakan.</p>
+          <p class="meta"><span class="cat">Pasca renovasi</span><time datetime="2026-11-20">20 November 2026</time></p>
+        </article>
+        <article class="ar-card" data-reveal data-article data-cat="ruang-kerja" data-text="Memilih produk pembersih ramah lingkungan untuk kantor Apa yang perlu dicek di label, kapan satu produk serbaguna sudah cukup, dan mengapa takaran sama pentingnya dengan jenis produk. Ruang kerja">
+          <div class="media"><img src="https://images.unsplash.com/photo-1627905646269-7f034dcc5738?auto=format&fit=crop&w=720&h=480&q=70" srcset="https://images.unsplash.com/photo-1627905646269-7f034dcc5738?auto=format&fit=crop&w=360&h=240&q=70 360w, https://images.unsplash.com/photo-1627905646269-7f034dcc5738?auto=format&fit=crop&w=720&h=480&q=70 720w, https://images.unsplash.com/photo-1627905646269-7f034dcc5738?auto=format&fit=crop&w=1080&h=720&q=70 1080w" sizes="(max-width: 640px) 100vw, (max-width: 900px) 50vw, 380px" width="720" height="480" loading="lazy" alt="Membersihkan meja kerja gelap dengan semprotan dan kain" style="object-position: 50% 50%"></div>
+          <h3><a class="stretch" href="artikel/produk-pembersih-ramah-lingkungan-kantor/">Memilih produk pembersih ramah lingkungan untuk kantor</a></h3>
+          <p>Apa yang perlu dicek di label, kapan satu produk serbaguna sudah cukup, dan mengapa takaran sama pentingnya dengan jenis produk.</p>
+          <p class="meta"><span class="cat">Ruang kerja</span><time datetime="2026-11-13">13 November 2026</time></p>
+        </article>
       </div>
-      <p class="articles-more"><a class="text-link" href="artikel/">Lihat semua artikel</a></p>
     </div>
   </section>
 
@@ -379,7 +373,6 @@
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.3 7.5L3 21l2-5.6A8.4 8.4 0 1 1 21 11.5z"/></svg>
           Chat YODE di WhatsApp
         </a>
-        <button class="text-link" type="button" data-open-quick-call>Atau jadwalkan Quick Call</button>
         <p class="consult-note"><span>WhatsApp <span class="ph">+62 811 5550 1290</span></span><span>Email <span class="ph">halo@yode.co.id</span></span></p>
       </div>
     </div>
@@ -396,10 +389,9 @@
           <span class="brand-text" aria-hidden="true"><span class="b1 wordmark">PT YASA OPTIMA DAYA</span><span class="b2 wordmark">ECOCLEAN</span><span class="b3 wordmark">YOUR OPTIMAL DAILY ECOCLEAN</span></span>
         </a>
         <p>PT Yasa Optima Daya Ecoclean (YODE) menyediakan tenaga kebersihan dan layanan deep cleaning untuk bisnis, fasilitas kesehatan, dan fasilitas umum.</p>
-        <button class="btn btn-accent btn-sm" type="button" data-open-quick-call>Schedule Quick Call</button>
       </div>
-      <div class="f-col">
-        <h2>Layanan</h2>
+      <details class="f-col" open>
+        <summary><h2>Layanan</h2><svg class="f-chev" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 3v10M3 8h10" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></summary>
         <ul>
           <li><a href="layanan/tenaga-kebersihan-fasilitas-kesehatan/">Tenaga kebersihan fasilitas pelayanan kesehatan</a></li>
           <li><a href="layanan/tenaga-kebersihan-ruang-kerja-komersial/">Tenaga kebersihan ruang kerja komersial harian</a></li>
@@ -409,9 +401,9 @@
           <li><a href="layanan/deep-cleaning-ruang-produksi-makanan-minuman/">Deep cleaning ruang produksi makanan & minuman</a></li>
           <li><a href="layanan/deep-cleaning-fasilitas-umum/">Deep cleaning fasilitas umum</a></li>
         </ul>
-      </div>
-      <div class="f-col">
-        <h2>Perusahaan</h2>
+      </details>
+      <details class="f-col" open>
+        <summary><h2>Perusahaan</h2><svg class="f-chev" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 3v10M3 8h10" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></summary>
         <ul>
           <li><a href="about-us/">Tentang Kami</a></li>
           <li><a href="layanan/">Layanan</a></li>
@@ -419,9 +411,9 @@
           <li><a href="faq/">FAQ</a></li>
           <li><a href="contact/">Kontak</a></li>
         </ul>
-      </div>
-      <div class="f-col f-contact">
-        <h2>Kontak</h2>
+      </details>
+      <details class="f-col f-contact" open>
+        <summary><h2>Kontak</h2><svg class="f-chev" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 3v10M3 8h10" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></summary>
         <!-- CATATAN INTERNAL: alamat dan kontak DUMMY (src/data/site.mjs), ganti dengan data asli PT YODE. -->
         <dl>
           <div><dt>Telepon</dt><dd>(021) 5550 1290</dd></div>
@@ -429,7 +421,7 @@
           <div><dt>Alamat</dt><dd>Jl. Melati Raya No. 18, Kebayoran Baru, Jakarta Selatan 12160</dd></div>
           <div><dt>Jam kerja</dt><dd>Senin sampai Jumat, 08.00 sampai 17.00</dd></div>
         </dl>
-      </div>
+      </details>
     </div>
     <div class="f-bottom">
       <span>&copy; <span data-year>2026</span> PT Yasa Optima Daya Ecoclean. Hak cipta dilindungi.</span>
@@ -439,52 +431,6 @@
   </div>
 </footer>
 
-<dialog class="quick-call" id="quick-call" aria-labelledby="qc-title" aria-describedby="qc-desc" data-lenis-prevent>
-  <div class="qc-head">
-    <div>
-      <h2 id="qc-title">Schedule Quick Call</h2>
-      <p id="qc-desc">Panggilan singkat 15 menit untuk memahami kebutuhan fasilitas Anda.</p>
-    </div>
-    <button class="qc-close" type="button" aria-label="Tutup" data-close-quick-call>
-      <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 2l12 12M14 2L2 14" stroke="currentColor" stroke-width="2"/></svg>
-    </button>
-  </div>
-  <div class="qc-body">
-    <form id="qc-form" novalidate>
-      <div class="form-grid">
-        <div class="field">
-          <label for="q-name">Nama</label>
-          <input id="q-name" name="name" type="text" autocomplete="name" required aria-describedby="q-name-err">
-          <p class="error" id="q-name-err"></p>
-        </div>
-        <div class="field">
-          <label for="q-phone">Nomor telepon / WhatsApp</label>
-          <input id="q-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required aria-describedby="q-phone-err">
-          <p class="error" id="q-phone-err"></p>
-        </div>
-        <div class="field">
-          <label for="q-company">Perusahaan / instansi</label>
-          <input id="q-company" name="company" type="text" autocomplete="organization" required aria-describedby="q-company-err">
-          <p class="error" id="q-company-err"></p>
-        </div>
-        <div class="field">
-          <label for="q-time">Waktu yang nyaman untuk dihubungi</label>
-          <select id="q-time" name="time" required aria-describedby="q-time-err">
-            <option value="">Pilih waktu</option>
-            <option>Pagi, 09.00 sampai 12.00</option>
-            <option>Siang, 13.00 sampai 15.00</option>
-            <option>Sore, 15.00 sampai 17.00</option>
-          </select>
-          <p class="error" id="q-time-err"></p>
-        </div>
-      </div>
-      <div class="form-actions">
-        <button class="btn btn-primary" type="submit"><span class="spinner" aria-hidden="true"></span><span class="btn-text">Jadwalkan panggilan</span></button>
-      </div>
-      <div class="form-status" role="status" aria-live="polite"></div>
-    </form>
-  </div>
-</dialog>
 
 <script src="assets/js/site.js"></script>
 <!-- GSAP + ScrollTrigger + Lenis (smooth scroll). defer: tidak memblokir render, dijalankan setelah HTML selesai diurai. -->

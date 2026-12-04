@@ -14,10 +14,26 @@
   /* ---------- Menu mobile ---------- */
   var toggle = $('.menu-toggle');
   var links = document.getElementById('nav-links');
+  var closeTimer = null;
+  var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
   function setMenu(open) {
     toggle.setAttribute('aria-expanded', String(open));
     toggle.setAttribute('aria-label', open ? 'Tutup menu' : 'Buka menu');
-    links.classList.toggle('is-open', open);
+    clearTimeout(closeTimer);
+    if (open) {
+      links.classList.remove('is-closing');
+      links.classList.add('is-open');
+      document.documentElement.classList.add('menu-locked');
+    } else if (links.classList.contains('is-open')) {
+      // Animasi tutup: layar putih naik kembali, lalu menu disembunyikan
+      var finish = function () {
+        links.classList.remove('is-open', 'is-closing');
+        document.documentElement.classList.remove('menu-locked');
+      };
+      if (reduceMotion.matches || window.innerWidth >= 1024) { finish(); return; }
+      links.classList.add('is-closing');
+      closeTimer = setTimeout(finish, 420);
+    }
   }
   toggle.addEventListener('click', function () { setMenu(toggle.getAttribute('aria-expanded') !== 'true'); });
   links.addEventListener('click', function (e) { if (e.target.closest('a, button')) setMenu(false); });
@@ -70,9 +86,11 @@
       document.getElementById('q-name').focus();
     });
   });
-  $('[data-close-quick-call]', dialog).addEventListener('click', function () { dialog.close(); });
-  dialog.addEventListener('click', function (e) { if (e.target === dialog) dialog.close(); });
-  dialog.addEventListener('close', function () { if (lastTrigger && lastTrigger.offsetParent !== null) lastTrigger.focus(); });
+  if (dialog) {
+    $('[data-close-quick-call]', dialog).addEventListener('click', function () { dialog.close(); });
+    dialog.addEventListener('click', function (e) { if (e.target === dialog) dialog.close(); });
+    dialog.addEventListener('close', function () { if (lastTrigger && lastTrigger.offsetParent !== null) lastTrigger.focus(); });
+  }
 
   /* ---------- Validasi formulir ---------- */
   var rules = {
@@ -265,4 +283,15 @@
       else done(false);
     });
   });
+
+
+  /* ---------- Footer: dropdown di HP, selalu terbuka di layar lebar ---------- */
+  var footerMq = window.matchMedia('(max-width: 640px)');
+  var footerCols = $$('.site-footer details.f-col');
+  function syncFooter() { footerCols.forEach(function (d) { d.open = !footerMq.matches; }); }
+  footerCols.forEach(function (d) {
+    d.querySelector('summary').addEventListener('click', function (e) { if (!footerMq.matches) e.preventDefault(); });
+  });
+  if (footerMq.addEventListener) footerMq.addEventListener('change', syncFooter); else footerMq.addListener(syncFooter);
+  syncFooter();
 })();

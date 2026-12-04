@@ -58,7 +58,7 @@ document.addEventListener('DOMContentLoaded', function () {
       if (!lenis) return;
       if (dialog.open) lenis.stop(); else lenis.start();
     });
-    dialogObserver.observe(dialog, { attributes: true, attributeFilter: ['open'] });
+    if (dialog) dialogObserver.observe(dialog, { attributes: true, attributeFilter: ['open'] });
 
     // Tinggi konten berubah (tab, filter, accordion, gambar): hitung ulang posisi trigger
     var refreshTimer = null;
@@ -136,10 +136,6 @@ document.addEventListener('DOMContentLoaded', function () {
       reveal('.adv-item', '.adv-list', { stagger: 0.12 });
     }
     if (has('.t-grid')) reveal('.t-card', '.t-grid', { stagger: 0.12 });
-    if (has('.a-grid')) {
-      reveal('.a-card.large', '.a-grid', { y: 40, duration: 1 });
-      reveal('.a-card.row', '.a-side', { stagger: 0.12 });
-    }
     if (has('.consult-copy')) {
       reveal('.consult-copy > *', '.consult-copy');
       reveal('.consult .form-panel', '.consult .form-panel', { x: 48, y: 0, duration: 1 });

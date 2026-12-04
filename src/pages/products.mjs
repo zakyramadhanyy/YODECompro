@@ -15,12 +15,21 @@ export function productRow(p, x, { base = 'layanan/', thumb = 200, h = 'h3' } = 
         </li>`;
 }
 
+// Logo klien (Wikimedia Commons). Urutan = urutan tampil di barisan logo yang bergerak.
+const clientLogos = [
+  { name: 'Bank Mandiri', path: 'a/ad/Bank_Mandiri_logo_2016.svg' },
+  { name: 'Bank Central Asia (BCA)', path: '5/5c/Bank_Central_Asia.svg' },
+  { name: 'Bank Rakyat Indonesia (BRI)', path: '6/68/BANK_BRI_logo.svg' },
+  { name: 'Bank Negara Indonesia (BNI)', path: 'f/f0/Bank_Negara_Indonesia_logo_(2004).svg' },
+  { name: 'Bank Indonesia', path: '1/1a/Bankindonesialogo.svg' },
+];
+
 export const productsPage = {
   path: 'layanan/',
   depth: 1,
   active: 'layanan',
-  title: 'Layanan Kebersihan, Task Management, dan Client Management | PT YODE',
-  description: 'Layanan pembersihan PT YODE, didukung Task Management dan Client Management. Tujuh layanan kebersihan untuk fasilitas kesehatan, kantor, ruang produksi makanan dan minuman, serta fasilitas umum: penempatan petugas harian dan deep cleaning.',
+  title: 'Layanan Kebersihan dan Task Management | PT YODE',
+  description: 'Layanan pembersihan PT YODE, didukung Task Management. Tujuh layanan kebersihan untuk fasilitas kesehatan, kantor, ruang produksi makanan dan minuman, serta fasilitas umum: penempatan petugas harian dan deep cleaning.',
   body: (p) => {
     return `
   <section class="l-hero on-dark" aria-labelledby="layanan-title">
@@ -33,8 +42,7 @@ export const productsPage = {
           <h1 class="h-page" id="layanan-title" data-hero>Layanan kebersihan untuk fasilitas Anda</h1>
           <p class="lead" data-hero>Petugas terlatih di lokasi, pekerjaan yang tercatat, dan satu jalur komunikasi yang jelas.</p>
           <div class="hero-actions" data-hero>
-            <button class="btn btn-accent" type="button" data-open-quick-call>Schedule Quick Call</button>
-            <a class="text-link" href="${p}contact/">Minta penawaran</a>
+            <a class="btn btn-accent" href="${p}contact/">Minta penawaran</a>
           </div>
         </div>
       </div>
@@ -82,28 +90,23 @@ export const productsPage = {
     </div>
   </section>
 
-  <section class="l-cm" id="client-management" aria-labelledby="cm-title">
-    <div class="container l-split l-split-flip">
-      <figure class="media cut l-photo" data-reveal>
-        <!-- Foto sementara (Unsplash License, Brooke Cagle). Ganti dengan foto tim YODE bersama klien. -->
-        ${img({ id: '1543270123-d638cb5a49af', alt: 'Staf memeriksa catatan pekerjaan di tablet', pos: '42% 50%' }, { w: 900, ratio: 4 / 3, sizes: '(max-width: 900px) 100vw, 560px' })}
-      </figure>
-      <div class="l-copy" data-reveal-group>
-        <h2 class="h-section" id="cm-title" data-reveal>Client Management</h2>
-        <p class="lead" data-reveal>Kebutuhan, keluhan, dan evaluasi Anda ditangani lewat satu jalur yang jelas sejak awal kerja sama.</p>
-        <!-- CATATAN INTERNAL: poin 1 dan 2 berasal dari alur kerja dan FAQ yang sudah ada di situs. Poin 3 menunggu data dari tim YODE. -->
-        ${checks([
-          'Rencana kerja tertulis: jadwal, jumlah petugas, dan ruang lingkup pekerjaan',
-          'Keluhan dan permintaan tambahan dicatat dan ditindaklanjuti sebagai tugas',
-          'Penanggung jawab akun dan jadwal evaluasi: <span class="fill">dilengkapi tim YODE</span>',
-        ])}
-      </div>
+  <section class="l-clients" id="klien" aria-labelledby="clients-title">
+    <!-- CATATAN INTERNAL: daftar klien sesuai arahan pemilik. Pastikan setiap bank memang klien PT YODE dan
+         sudah memberi izin logonya dipakai sebelum terbit. Logo dari Wikimedia Commons (logo teks/merek dagang pemiliknya). -->
+    <div class="container l-clients-head">
+      <h2 class="h-section" id="clients-title">Klien PT YODE</h2>
+      <p class="lead">Perusahaan dan lembaga yang mempercayakan kebersihan fasilitasnya kepada kami.</p>
+    </div>
+    <div class="logo-marquee">
+      <ul class="logo-track">
+        ${[...clientLogos, ...clientLogos].map((l, i) => `<li${i >= clientLogos.length ? ' aria-hidden="true"' : ''}><img src="https://upload.wikimedia.org/wikipedia/commons/${l.path}" alt="${i >= clientLogos.length ? '' : l.name}" height="48" loading="lazy" decoding="async"></li>`).join('\n        ')}
+      </ul>
     </div>
   </section>
 
   ${ctaPanel(p, {
     title: 'Belum yakin layanan mana yang cocok?',
-    text: 'Ceritakan fasilitas Anda dalam panggilan 15 menit. Kami bantu memilih bentuk layanan dan jadwal yang sesuai.',
+    text: 'Ceritakan fasilitas Anda kepada tim kami. Kami bantu memilih bentuk layanan dan jadwal yang sesuai.',
   })}
 `;
   },
