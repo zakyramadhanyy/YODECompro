@@ -156,8 +156,14 @@ export const about = {
     <!-- CATATAN INTERNAL: SEMUA NOMOR DI BAWAH ADALAH DUMMY untuk tata letak. Wajib diganti dengan data dari dokumen legalitas resmi sebelum terbit. -->
     <div class="container legal-grid">
       <div class="legal-head" data-reveal-group>
-        <h2 class="h-section" id="legal-title" data-reveal>Legalitas perusahaan</h2>
-        <p class="lead" data-reveal>Data badan usaha PT YODE untuk kebutuhan administrasi dan pengadaan.</p>
+        <h2 class="h-section" id="legal-title" data-reveal>Legalitas dan sertifikasi</h2>
+        <p class="lead" data-reveal>Data badan usaha dan sertifikasi PT YODE untuk kebutuhan administrasi dan pengadaan.</p>
+        <!-- CATATAN INTERNAL: sertifikasi dari pemilik (ISO 9001 dan ISO 45001). Lengkapi nomor sertifikat, lembaga sertifikasi,
+             dan masa berlaku bila ingin ditampilkan. -->
+        <ul class="certs" aria-label="Sertifikasi">
+          <li data-reveal><span class="cert-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v6c0 4.4-3 7.7-7 9-4-1.3-7-4.6-7-9V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg></span><span><b>ISO 9001</b>Sistem manajemen mutu</span></li>
+          <li data-reveal><span class="cert-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v6c0 4.4-3 7.7-7 9-4-1.3-7-4.6-7-9V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg></span><span><b>ISO 45001</b>Sistem manajemen keselamatan dan kesehatan kerja (K3)</span></li>
+        </ul>
       </div>
       <dl class="facts" data-reveal-group>
         <div data-reveal><dt>Nama badan usaha</dt><dd>${company.legal}</dd></div>
@@ -167,6 +173,7 @@ export const about = {
         <div data-reveal><dt>Akta pendirian</dt><dd>No. 12, tanggal 14 Maret 2016</dd></div>
         <div data-reveal><dt>Pengesahan Kemenkumham</dt><dd>AHU-0012345.AH.01.01.Tahun 2016</dd></div>
         <div data-reveal><dt>KBLI</dt><dd>81210, aktivitas kebersihan umum bangunan</dd></div>
+        <div data-reveal><dt>Sertifikasi</dt><dd>ISO 9001 dan ISO 45001</dd></div>
         <div data-reveal><dt>Alamat terdaftar</dt><dd>${company.address}</dd></div>
       </dl>
     </div>

@@ -15,15 +15,6 @@ export function productRow(p, x, { base = 'layanan/', thumb = 200, h = 'h3' } = 
         </li>`;
 }
 
-// Logo klien (Wikimedia Commons). Urutan = urutan tampil di barisan logo yang bergerak.
-const clientLogos = [
-  { name: 'Bank Mandiri', path: 'a/ad/Bank_Mandiri_logo_2016.svg' },
-  { name: 'Bank Central Asia (BCA)', path: '5/5c/Bank_Central_Asia.svg' },
-  { name: 'Bank Rakyat Indonesia (BRI)', path: '6/68/BANK_BRI_logo.svg' },
-  { name: 'Bank Negara Indonesia (BNI)', path: 'f/f0/Bank_Negara_Indonesia_logo_(2004).svg' },
-  { name: 'Bank Indonesia', path: '1/1a/Bankindonesialogo.svg' },
-];
-
 export const productsPage = {
   path: 'layanan/',
   depth: 1,
@@ -87,20 +78,6 @@ export const productsPage = {
       <figure class="media cut l-photo l-photo-wide" data-reveal>
         ${img({ id: '1754548930574-6a995e5eb5a7', alt: 'Tangan mencentang daftar tugas di layar tablet dengan stylus', pos: '50% 45%' }, { w: 1000, ratio: 16 / 10, sizes: '(max-width: 900px) 100vw, 600px' })}
       </figure>
-    </div>
-  </section>
-
-  <section class="l-clients" id="klien" aria-labelledby="clients-title">
-    <!-- CATATAN INTERNAL: daftar klien sesuai arahan pemilik. Pastikan setiap bank memang klien PT YODE dan
-         sudah memberi izin logonya dipakai sebelum terbit. Logo dari Wikimedia Commons (logo teks/merek dagang pemiliknya). -->
-    <div class="container l-clients-head">
-      <h2 class="h-section" id="clients-title">Klien PT YODE</h2>
-      <p class="lead">Perusahaan dan lembaga yang mempercayakan kebersihan fasilitasnya kepada kami.</p>
-    </div>
-    <div class="logo-marquee">
-      <ul class="logo-track">
-        ${[...clientLogos, ...clientLogos].map((l, i) => `<li${i >= clientLogos.length ? ' aria-hidden="true"' : ''}><img src="https://upload.wikimedia.org/wikipedia/commons/${l.path}" alt="${i >= clientLogos.length ? '' : l.name}" height="48" loading="lazy" decoding="async"></li>`).join('\n        ')}
-      </ul>
     </div>
   </section>
 
