@@ -1,6 +1,6 @@
 import { company, sectors } from '../data/site.mjs';
 import { products } from '../data/products.mjs';
-import { crumbs, accordion } from '../layout.mjs';
+import { crumbs, accordion, img, icon } from '../layout.mjs';
 import { faqGroups } from './faq.mjs';
 
 const field = (id, label, input, { full = false, opt = false } = {}) => `
@@ -19,24 +19,34 @@ export const contactPage = {
   body: (p) => {
     const penawaran = faqGroups.find((g) => g.id === 'penawaran').items.slice(0, 3);
     return `
-  <section class="contact-top on-dark" aria-labelledby="contact-title">
-    <div class="container">
+  <section class="ar-hero on-dark" aria-labelledby="contact-title">
+    <!-- Foto sementara (Unsplash License). Ganti dengan foto kantor atau tim PT YODE. -->
+    <figure class="ar-hero-media" data-hero="media">${img({ id: '1759038086403-c607d67bb245', alt: '', pos: '50% 50%' }, { w: 1920, ratio: 16 / 9, sizes: '100vw', eager: true })}</figure>
+    <div class="container ar-hero-inner">
       ${crumbs(p, [{ label: 'Kontak' }])}
-      <div class="contact-grid">
-        <div class="contact-copy">
-          <h1 class="h-page" id="contact-title" data-hero>Bicarakan kebutuhan fasilitas Anda</h1>
-          <p class="lead" data-hero>Isi formulir untuk penawaran tertulis, atau hubungi kami langsung pada jam kerja.</p>
-          <!-- CATATAN INTERNAL: kontak DUMMY (src/data/site.mjs). Sengaja teks biasa (bukan tel:/mailto:) supaya tidak
-               menghubungi pihak lain. Setelah diganti kontak asli, jadikan tautan tel:, https://wa.me/, dan mailto:. -->
-          <dl class="channels" data-hero>
-            <div><dt>Telepon</dt><dd>${company.phone}</dd></div>
-            <div><dt>WhatsApp</dt><dd>${company.whatsapp}</dd></div>
-            <div><dt>Email</dt><dd>${company.email}</dd></div>
-            <div><dt>Kantor</dt><dd>${company.address}<small>${company.hours}</small></dd></div>
-          </dl>
-        </div>
+      <div class="ar-hero-copy">
+        <h1 class="h-page" id="contact-title" data-hero>Hubungi tim YODE</h1>
+        <p class="lead" data-hero>Isi formulir untuk penawaran tertulis, atau hubungi kami langsung pada jam kerja.</p>
+      </div>
+    </div>
+  </section>
 
-        <div class="form-panel cut" data-hero>
+  <section class="contact-main" aria-label="Saluran kontak dan formulir penawaran">
+    <div class="container contact-grid">
+      <div class="contact-copy" data-reveal-group>
+        <h2 class="h-section" data-reveal>Bicarakan kebutuhan fasilitas Anda</h2>
+        <p class="lead" data-reveal>Kami membalas pada hari kerja. Untuk pertanyaan singkat, telepon atau WhatsApp paling cepat.</p>
+        <!-- CATATAN INTERNAL: kontak DUMMY (src/data/site.mjs). Sengaja teks biasa (bukan tel:/mailto:) supaya tidak
+             menghubungi pihak lain. Setelah diganti kontak asli, jadikan tautan tel:, https://wa.me/, dan mailto:. -->
+        <dl class="channels" data-reveal>
+          <div><dt>Telepon</dt><dd>${company.phone}</dd></div>
+          <div><dt>WhatsApp</dt><dd>${company.whatsapp}</dd></div>
+          <div><dt>Email</dt><dd>${company.email}</dd></div>
+          <div><dt>Jam kerja</dt><dd>${company.hours}</dd></div>
+        </dl>
+      </div>
+
+        <div class="form-panel cut" data-reveal>
           <h2 class="h-card">Minta penawaran</h2>
           <p>Semua kolom wajib diisi kecuali yang bertanda opsional. Kami membalas pada hari kerja.</p>
           <form id="contact-form" novalidate>
@@ -72,6 +82,26 @@ export const contactPage = {
             <div class="form-status" role="status" aria-live="polite"></div>
           </form>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact-map" id="lokasi" aria-labelledby="map-title">
+    <div class="container">
+      <div class="map-head" data-reveal-group>
+        <h2 class="h-section" id="map-title" data-reveal>Lokasi kantor</h2>
+        <p class="lead" data-reveal>Kunjungan ke kantor sebaiknya dijadwalkan lebih dulu lewat telepon atau WhatsApp.</p>
+      </div>
+      <!-- CATATAN INTERNAL: alamat DUMMY, jadi titik peta hanya perkiraan. Setelah alamat asli tersedia,
+           ganti company.address di src/data/site.mjs; peta dan tautan petunjuk arah ikut berubah. -->
+      <div class="map-frame cut" data-reveal>
+        <iframe title="Peta lokasi kantor PT YODE" src="https://www.google.com/maps?q=${encodeURIComponent(company.mapQuery)}&amp;z=15&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+        <aside class="map-card" aria-label="Alamat kantor">
+          <h3>Kantor PT YODE</h3>
+          <p>${company.address}</p>
+          <p class="map-hours">${company.hours}</p>
+          <a class="btn btn-primary btn-sm" href="https://www.google.com/maps/search/?api=1&amp;query=${encodeURIComponent(company.mapQuery)}" target="_blank" rel="noopener">Petunjuk arah</a>
+        </aside>
       </div>
     </div>
   </section>

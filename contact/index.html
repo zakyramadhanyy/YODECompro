@@ -31,14 +31,15 @@
     <!-- Logo sekunder (horizontal) dari Brand & Logo Guidelines. Logomark dipotong dari file guideline;
          ganti assets/logo-yode-mark.png dengan file SVG/PNG resolusi tinggi saat tersedia. -->
     <a class="brand" href="../" aria-label="PT Yasa Optima Daya Ecoclean, ke Beranda">
-      <img src="../assets/logo-yode-mark.png" width="152" height="171" alt="">
+      <img class="logo-color" src="../assets/logo-yode-mark.png" width="152" height="171" alt="">
+      
       <span class="brand-text" aria-hidden="true"><span class="b1 wordmark">PT YASA OPTIMA DAYA</span><span class="b2 wordmark">ECOCLEAN</span></span>
     </a>
 
     <nav aria-label="Navigasi utama">
       <ul class="nav-links" id="nav-links">
         <li><a href="../about-us/">Tentang Kami</a></li>
-        <li><a href="../produk/">Produk</a></li>
+        <li><a href="../layanan/">Layanan</a></li>
         <li><a href="../artikel/">Artikel</a></li>
         <li><a href="../faq/">FAQ</a></li>
         <li><a href="../contact/" aria-current="page">Kontak</a></li>
@@ -57,27 +58,37 @@
 
 <main id="main" tabindex="-1">
 
-  <section class="contact-top on-dark" aria-labelledby="contact-title">
-    <div class="container">
+  <section class="ar-hero on-dark" aria-labelledby="contact-title">
+    <!-- Foto sementara (Unsplash License). Ganti dengan foto kantor atau tim PT YODE. -->
+    <figure class="ar-hero-media" data-hero="media"><img src="https://images.unsplash.com/photo-1759038086403-c607d67bb245?auto=format&fit=crop&w=1920&h=1080&q=70" srcset="https://images.unsplash.com/photo-1759038086403-c607d67bb245?auto=format&fit=crop&w=960&h=540&q=70 960w, https://images.unsplash.com/photo-1759038086403-c607d67bb245?auto=format&fit=crop&w=1920&h=1080&q=70 1920w, https://images.unsplash.com/photo-1759038086403-c607d67bb245?auto=format&fit=crop&w=2880&h=1620&q=70 2880w" sizes="100vw" width="1920" height="1080" fetchpriority="high" alt="" style="object-position: 50% 50%"></figure>
+    <div class="container ar-hero-inner">
       <nav class="crumbs" aria-label="Breadcrumb"><ol>
     <li><a href="../">Beranda</a></li>
     <li><span aria-current="page">Kontak</span></li>
   </ol></nav>
-      <div class="contact-grid">
-        <div class="contact-copy">
-          <h1 class="h-page" id="contact-title" data-hero>Bicarakan kebutuhan fasilitas Anda</h1>
-          <p class="lead" data-hero>Isi formulir untuk penawaran tertulis, atau hubungi kami langsung pada jam kerja.</p>
-          <!-- CATATAN INTERNAL: kontak DUMMY (src/data/site.mjs). Sengaja teks biasa (bukan tel:/mailto:) supaya tidak
-               menghubungi pihak lain. Setelah diganti kontak asli, jadikan tautan tel:, https://wa.me/, dan mailto:. -->
-          <dl class="channels" data-hero>
-            <div><dt>Telepon</dt><dd>(021) 5550 1290</dd></div>
-            <div><dt>WhatsApp</dt><dd>+62 811 5550 1290</dd></div>
-            <div><dt>Email</dt><dd>halo@yode.co.id</dd></div>
-            <div><dt>Kantor</dt><dd>Jl. Melati Raya No. 18, Kebayoran Baru, Jakarta Selatan 12160<small>Senin sampai Jumat, 08.00 sampai 17.00</small></dd></div>
-          </dl>
-        </div>
+      <div class="ar-hero-copy">
+        <h1 class="h-page" id="contact-title" data-hero>Hubungi tim YODE</h1>
+        <p class="lead" data-hero>Isi formulir untuk penawaran tertulis, atau hubungi kami langsung pada jam kerja.</p>
+      </div>
+    </div>
+  </section>
 
-        <div class="form-panel cut" data-hero>
+  <section class="contact-main" aria-label="Saluran kontak dan formulir penawaran">
+    <div class="container contact-grid">
+      <div class="contact-copy" data-reveal-group>
+        <h2 class="h-section" data-reveal>Bicarakan kebutuhan fasilitas Anda</h2>
+        <p class="lead" data-reveal>Kami membalas pada hari kerja. Untuk pertanyaan singkat, telepon atau WhatsApp paling cepat.</p>
+        <!-- CATATAN INTERNAL: kontak DUMMY (src/data/site.mjs). Sengaja teks biasa (bukan tel:/mailto:) supaya tidak
+             menghubungi pihak lain. Setelah diganti kontak asli, jadikan tautan tel:, https://wa.me/, dan mailto:. -->
+        <dl class="channels" data-reveal>
+          <div><dt>Telepon</dt><dd>(021) 5550 1290</dd></div>
+          <div><dt>WhatsApp</dt><dd>+62 811 5550 1290</dd></div>
+          <div><dt>Email</dt><dd>halo@yode.co.id</dd></div>
+          <div><dt>Jam kerja</dt><dd>Senin sampai Jumat, 08.00 sampai 17.00</dd></div>
+        </dl>
+      </div>
+
+        <div class="form-panel cut" data-reveal>
           <h2 class="h-card">Minta penawaran</h2>
           <p>Semua kolom wajib diisi kecuali yang bertanda opsional. Kami membalas pada hari kerja.</p>
           <form id="contact-form" novalidate>
@@ -168,6 +179,26 @@
     </div>
   </section>
 
+  <section class="contact-map" id="lokasi" aria-labelledby="map-title">
+    <div class="container">
+      <div class="map-head" data-reveal-group>
+        <h2 class="h-section" id="map-title" data-reveal>Lokasi kantor</h2>
+        <p class="lead" data-reveal>Kunjungan ke kantor sebaiknya dijadwalkan lebih dulu lewat telepon atau WhatsApp.</p>
+      </div>
+      <!-- CATATAN INTERNAL: alamat DUMMY, jadi titik peta hanya perkiraan. Setelah alamat asli tersedia,
+           ganti company.address di src/data/site.mjs; peta dan tautan petunjuk arah ikut berubah. -->
+      <div class="map-frame cut" data-reveal>
+        <iframe title="Peta lokasi kantor PT YODE" src="https://www.google.com/maps?q=Kebayoran%20Baru%2C%20Jakarta%20Selatan&amp;z=15&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+        <aside class="map-card" aria-label="Alamat kantor">
+          <h3>Kantor PT YODE</h3>
+          <p>Jl. Melati Raya No. 18, Kebayoran Baru, Jakarta Selatan 12160</p>
+          <p class="map-hours">Senin sampai Jumat, 08.00 sampai 17.00</p>
+          <a class="btn btn-primary btn-sm" href="https://www.google.com/maps/search/?api=1&amp;query=Kebayoran%20Baru%2C%20Jakarta%20Selatan" target="_blank" rel="noopener">Petunjuk arah</a>
+        </aside>
+      </div>
+    </div>
+  </section>
+
   <section class="contact-faq" aria-labelledby="cf-title">
     <div class="container contact-faq-grid">
       <div data-reveal-group>
@@ -209,32 +240,34 @@
       <div class="f-col">
         <h2>Layanan</h2>
         <ul>
-          <li><a href="../produk/tenaga-kebersihan-fasilitas-kesehatan/">Tenaga kebersihan fasilitas pelayanan kesehatan</a></li>
-          <li><a href="../produk/tenaga-kebersihan-ruang-kerja-komersial/">Tenaga kebersihan ruang kerja komersial harian</a></li>
-          <li><a href="../produk/tenaga-kebersihan-ruang-produksi-makanan-minuman/">Tenaga kebersihan ruang produksi makanan & minuman</a></li>
-          <li><a href="../produk/tenaga-kebersihan-fasilitas-umum/">Tenaga kebersihan fasilitas umum</a></li>
-          <li><a href="../produk/deep-cleaning-pasca-renovasi/">Deep cleaning bangunan setelah renovasi</a></li>
-          <li><a href="../produk/deep-cleaning-ruang-produksi-makanan-minuman/">Deep cleaning ruang produksi makanan & minuman</a></li>
-          <li><a href="../produk/deep-cleaning-fasilitas-umum/">Deep cleaning fasilitas umum</a></li>
+          <li><a href="../layanan/tenaga-kebersihan-fasilitas-kesehatan/">Tenaga kebersihan fasilitas pelayanan kesehatan</a></li>
+          <li><a href="../layanan/tenaga-kebersihan-ruang-kerja-komersial/">Tenaga kebersihan ruang kerja komersial harian</a></li>
+          <li><a href="../layanan/tenaga-kebersihan-ruang-produksi-makanan-minuman/">Tenaga kebersihan ruang produksi makanan & minuman</a></li>
+          <li><a href="../layanan/tenaga-kebersihan-fasilitas-umum/">Tenaga kebersihan fasilitas umum</a></li>
+          <li><a href="../layanan/deep-cleaning-pasca-renovasi/">Deep cleaning bangunan setelah renovasi</a></li>
+          <li><a href="../layanan/deep-cleaning-ruang-produksi-makanan-minuman/">Deep cleaning ruang produksi makanan & minuman</a></li>
+          <li><a href="../layanan/deep-cleaning-fasilitas-umum/">Deep cleaning fasilitas umum</a></li>
         </ul>
       </div>
       <div class="f-col">
         <h2>Perusahaan</h2>
         <ul>
           <li><a href="../about-us/">Tentang Kami</a></li>
-          <li><a href="../produk/">Produk</a></li>
+          <li><a href="../layanan/">Layanan</a></li>
           <li><a href="../artikel/">Artikel</a></li>
           <li><a href="../faq/">FAQ</a></li>
           <li><a href="../contact/" aria-current="page">Kontak</a></li>
         </ul>
+      </div>
+      <div class="f-col f-contact">
         <h2>Kontak</h2>
-        <ul>
-          <!-- CATATAN INTERNAL: alamat dan kontak DUMMY (src/data/site.mjs), ganti dengan data asli PT YODE. -->
-          <li>Jl. Melati Raya No. 18, Kebayoran Baru, Jakarta Selatan 12160</li>
-          <li>(021) 5550 1290</li>
-          <li>halo@yode.co.id</li>
-          <li>Senin sampai Jumat, 08.00 sampai 17.00</li>
-        </ul>
+        <!-- CATATAN INTERNAL: alamat dan kontak DUMMY (src/data/site.mjs), ganti dengan data asli PT YODE. -->
+        <dl>
+          <div><dt>Telepon</dt><dd>(021) 5550 1290</dd></div>
+          <div><dt>Email</dt><dd>halo@yode.co.id</dd></div>
+          <div><dt>Alamat</dt><dd>Jl. Melati Raya No. 18, Kebayoran Baru, Jakarta Selatan 12160</dd></div>
+          <div><dt>Jam kerja</dt><dd>Senin sampai Jumat, 08.00 sampai 17.00</dd></div>
+        </dl>
       </div>
     </div>
     <div class="f-bottom">

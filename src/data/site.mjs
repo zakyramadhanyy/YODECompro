@@ -9,13 +9,16 @@ export const company = {
   whatsapp: '+62 811 5550 1290',
   email: 'halo@yode.co.id',
   address: 'Jl. Melati Raya No. 18, Kebayoran Baru, Jakarta Selatan 12160',
+  // CATATAN INTERNAL: titik peta di halaman Kontak. Alamat di atas DUMMY dan tidak ditemukan Google di Kebayoran Baru,
+  // jadi peta sementara menunjuk area Kebayoran Baru. Setelah alamat asli tersedia, isi mapQuery dengan alamat lengkapnya.
+  mapQuery: 'Kebayoran Baru, Jakarta Selatan',
   city: 'Jakarta Selatan',
   hours: 'Senin sampai Jumat, 08.00 sampai 17.00',
 };
 
 export const nav = [
   { key: 'about', href: 'about-us/', label: 'Tentang Kami' },
-  { key: 'produk', href: 'produk/', label: 'Produk' },
+  { key: 'layanan', href: 'layanan/', label: 'Layanan' },
   { key: 'artikel', href: 'artikel/', label: 'Artikel' },
   { key: 'faq', href: 'faq/', label: 'FAQ' },
   { key: 'contact', href: 'contact/', label: 'Kontak' },

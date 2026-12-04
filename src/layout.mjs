@@ -70,7 +70,8 @@ function header(p, active) {
     <!-- Logo sekunder (horizontal) dari Brand & Logo Guidelines. Logomark dipotong dari file guideline;
          ganti assets/logo-yode-mark.png dengan file SVG/PNG resolusi tinggi saat tersedia. -->
     <a class="brand" href="${active === 'home' ? '#top' : home}" aria-label="PT Yasa Optima Daya Ecoclean, ${active === 'home' ? 'kembali ke atas' : 'ke Beranda'}">
-      <img src="${p}assets/logo-yode-mark.png" width="152" height="171" alt="">
+      <img class="logo-color" src="${p}assets/logo-yode-mark.png" width="152" height="171" alt="">
+      ${active === "home" ? `<img class="logo-white" src="${p}assets/logo-yode-mark-white.png" width="152" height="171" alt="">` : ""}
       <span class="brand-text" aria-hidden="true"><span class="b1 wordmark">PT YASA OPTIMA DAYA</span><span class="b2 wordmark">ECOCLEAN</span></span>
     </a>
 
@@ -112,7 +113,7 @@ function footer(p, active) {
       <div class="f-col">
         <h2>Layanan</h2>
         <ul>
-          ${products.map((x) => `<li><a href="${p}produk/${x.slug}/"${cur('produk:' + x.slug)}>${x.title}</a></li>`).join('\n          ')}
+          ${products.map((x) => `<li><a href="${p}layanan/${x.slug}/"${cur('layanan:' + x.slug)}>${x.title}</a></li>`).join('\n          ')}
         </ul>
       </div>
       <div class="f-col">
@@ -120,14 +121,16 @@ function footer(p, active) {
         <ul>
           ${nav.map((n) => `<li><a href="${p}${n.href}"${cur(n.key)}>${n.label}</a></li>`).join('\n          ')}
         </ul>
+      </div>
+      <div class="f-col f-contact">
         <h2>Kontak</h2>
-        <ul>
-          <!-- CATATAN INTERNAL: alamat dan kontak DUMMY (src/data/site.mjs), ganti dengan data asli PT YODE. -->
-          <li>${company.address}</li>
-          <li>${company.phone}</li>
-          <li>${company.email}</li>
-          <li>${company.hours}</li>
-        </ul>
+        <!-- CATATAN INTERNAL: alamat dan kontak DUMMY (src/data/site.mjs), ganti dengan data asli PT YODE. -->
+        <dl>
+          <div><dt>Telepon</dt><dd>${company.phone}</dd></div>
+          <div><dt>Email</dt><dd>${company.email}</dd></div>
+          <div><dt>Alamat</dt><dd>${company.address}</dd></div>
+          <div><dt>Jam kerja</dt><dd>${company.hours}</dd></div>
+        </dl>
       </div>
     </div>
     <div class="f-bottom">
@@ -214,7 +217,7 @@ export function page({ depth = 0, active, title, description, body }) {
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="${p}assets/css/site.css">
 </head>
-<body>
+<body${active === 'home' ? ' class="page-home"' : ''}>
 <!-- Dibuat oleh src/build.mjs. Jangan ubah file ini langsung: ubah sumber di folder src/, lalu jalankan node src/build.mjs -->
 <a class="skip-link" href="#main">Langsung ke konten</a>
 

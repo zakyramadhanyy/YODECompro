@@ -37,7 +37,7 @@ export const about = {
           <p class="lead" data-hero>Tenaga kebersihan dan deep cleaning untuk bisnis, fasilitas kesehatan, dan fasilitas umum.</p>
           <div class="hero-actions" data-hero>
             <button class="btn btn-accent" type="button" data-open-quick-call>Schedule Quick Call</button>
-            <a class="text-link" href="${p}produk/">Lihat produk &amp; layanan</a>
+            <a class="text-link" href="${p}layanan/">Lihat layanan</a>
           </div>
         </div>
       </div>
@@ -48,7 +48,7 @@ export const about = {
     <div class="container">
       <!-- Foto sementara (Unsplash License). Ganti dengan foto tim PT YODE di lokasi kerja. -->
       <figure class="media cut" data-hero="media">
-        ${img({ id: '1759547021596-006943692ebe', alt: 'Petugas kebersihan mengepel pelataran basah di depan gedung berdinding kaca', pos: '50% 55%' }, { w: 1400, ratio: 21 / 8, sizes: '(max-width: 1200px) 100vw, 1200px', eager: true })}
+        ${img({ id: '1437326300822-01d8f13c024f', alt: 'Petugas kebersihan mengepel lantai aula publik yang luas dan terang', pos: '50% 60%' }, { w: 1400, ratio: 21 / 8, sizes: '(max-width: 1200px) 100vw, 1200px', eager: true })}
       </figure>
     </div>
   </div>
@@ -64,8 +64,8 @@ export const about = {
         <div data-reveal><dt>Nama singkat</dt><dd>YODE</dd></div>
         <div data-reveal><dt>Bidang layanan</dt><dd>Tenaga kebersihan dan general / deep cleaning</dd></div>
         <div data-reveal><dt>Pengalaman</dt><dd>10+ tahun</dd></div>
-        <!-- CATATAN INTERNAL: tahun berdiri belum tersedia. -->
-        <div data-reveal><dt>Berdiri</dt><dd><span class="fill">tahun berdiri</span></dd></div>
+        <!-- CATATAN INTERNAL: tahun berdiri DUMMY, samakan dengan akta pendirian. -->
+        <div data-reveal><dt>Berdiri</dt><dd>2016</dd></div>
         <div data-reveal><dt>Kantor</dt><dd>${company.city}</dd></div>
         <div data-reveal><dt>Sektor</dt><dd><a href="#sektor">Enam jenis tempat kerja</a></dd></div>
       </dl>
@@ -75,16 +75,40 @@ export const about = {
   <section class="name-sec" aria-labelledby="name-title">
     <div class="container">
       <div class="name-head" data-reveal-group>
-        <h2 class="h-section" id="name-title" data-reveal>Dua cara membaca YODE</h2>
-        <p class="lead" data-reveal>Nama resmi kami dan tagline kami berbagi empat huruf yang sama. Baris kedua adalah janji kami kepada setiap klien.</p>
+        <h2 class="h-section" id="name-title" data-reveal>Arti nama YODE</h2>
+        <p class="lead" data-reveal>Empat huruf YODE adalah janji kami kepada setiap klien.</p>
       </div>
       <div class="name-grid" data-reveal-group="0.1">
         ${letters.map((x) => `
         <div class="name-col" data-reveal>
           <span class="name-letter" aria-hidden="true">${x.l}</span>
-          <p class="name-pair"><span class="legal">${x.legal}</span><span class="tag">${x.tag}</span></p>
+          <p class="name-pair"><span class="tag">${x.tag}</span></p>
           <p>${x.text}</p>
         </div>`).join('')}
+      </div>
+    </div>
+  </section>
+
+  <section class="vm" id="visi-misi" aria-labelledby="vm-title">
+    <!-- CATATAN INTERNAL: visi dan misi di bawah adalah DRAF dari tim konten. Mohon dikonfirmasi manajemen PT YODE. -->
+    <div class="container">
+      <h2 class="h-section" id="vm-title" data-reveal>Visi dan misi</h2>
+      <div class="vm-grid">
+        <div class="vm-visi" data-reveal-group>
+          <h3 class="vm-label" data-reveal>Visi</h3>
+          <p class="vm-text" data-reveal>Menjadi mitra kebersihan yang dipercaya pengelola fasilitas di Indonesia, dengan hasil kerja yang konsisten dan dapat dipantau setiap hari.</p>
+        </div>
+        <div class="vm-misi" data-reveal-group>
+          <h3 class="vm-label" data-reveal>Misi</h3>
+          <ol class="vm-list">
+            ${[
+              'Menempatkan petugas terlatih dengan prosedur yang disusun untuk setiap jenis fasilitas.',
+              'Mencatat setiap pekerjaan di Task Management System agar klien bisa memantau hasilnya.',
+              'Memakai produk pembersih yang lebih aman bagi penghuni ruangan dan lingkungan.',
+              'Menjaga komunikasi yang jelas dengan klien, dari rencana kerja sampai evaluasi.',
+            ].map((t, i) => `<li data-reveal><span class="num" aria-hidden="true">0${i + 1}</span><span>${t}</span></li>`).join('\n            ')}
+          </ol>
+        </div>
       </div>
     </div>
   </section>
@@ -119,12 +143,32 @@ export const about = {
       <ul class="sector-grid" data-reveal-group="0.06">
         ${sectors.map((s) => `
         <li data-reveal>
-          <a class="sector" href="${p}produk/?sektor=${s.key}">
+          <a class="sector" href="${p}layanan/#pembersihan">
             ${img({ id: s.img, alt: s.alt }, { w: 640, ratio: 4 / 3, sizes: '(max-width: 640px) 100vw, (max-width: 900px) 50vw, 400px' })}
             <span class="sector-text"><b>${s.name}</b><span>${s.sub}</span><span class="go">Lihat layanan</span></span>
           </a>
         </li>`).join('')}
       </ul>
+    </div>
+  </section>
+
+  <section class="legal-sec" id="legalitas" aria-labelledby="legal-title">
+    <!-- CATATAN INTERNAL: SEMUA NOMOR DI BAWAH ADALAH DUMMY untuk tata letak. Wajib diganti dengan data dari dokumen legalitas resmi sebelum terbit. -->
+    <div class="container legal-grid">
+      <div class="legal-head" data-reveal-group>
+        <h2 class="h-section" id="legal-title" data-reveal>Legalitas perusahaan</h2>
+        <p class="lead" data-reveal>Data badan usaha PT YODE untuk kebutuhan administrasi dan pengadaan.</p>
+      </div>
+      <dl class="facts" data-reveal-group>
+        <div data-reveal><dt>Nama badan usaha</dt><dd>${company.legal}</dd></div>
+        <div data-reveal><dt>Bentuk badan usaha</dt><dd>Perseroan Terbatas (PT)</dd></div>
+        <div data-reveal><dt>Nomor Induk Berusaha (NIB)</dt><dd>9120 1034 5678 2</dd></div>
+        <div data-reveal><dt>NPWP perusahaan</dt><dd>0123 4567 8901 2000</dd></div>
+        <div data-reveal><dt>Akta pendirian</dt><dd>No. 12, tanggal 14 Maret 2016</dd></div>
+        <div data-reveal><dt>Pengesahan Kemenkumham</dt><dd>AHU-0012345.AH.01.01.Tahun 2016</dd></div>
+        <div data-reveal><dt>KBLI</dt><dd>81210, aktivitas kebersihan umum bangunan</dd></div>
+        <div data-reveal><dt>Alamat terdaftar</dt><dd>${company.address}</dd></div>
+      </dl>
     </div>
   </section>
 

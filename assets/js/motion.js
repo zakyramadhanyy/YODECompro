@@ -43,7 +43,8 @@ document.addEventListener('DOMContentLoaded', function () {
       e.preventDefault();
       // Posisi dihitung dari scroll nyata (window.scrollY), bukan dari elemen: Lenis sudah ikut membaca
       // scroll-padding-top CSS, sehingga offset header akan terhitung dua kali bila elemen yang dikirim.
-      var y = target.getBoundingClientRect().top + window.scrollY - header.offsetHeight - (target.matches('.faq-group, .prose h2') ? 24 : 0);
+      var sticky = target.closest('.faq-groups') && document.querySelector('.faq-search');
+      var y = target.getBoundingClientRect().top + window.scrollY - header.offsetHeight - (target.matches('.faq-group, .prose h2') ? 24 : 0) - (sticky ? sticky.offsetHeight - 16 : 0);
       lenis.scrollTo(y, { duration: 1.2 });
       if (id === '#main') target.focus({ preventScroll: true });
       if (target.tagName === 'DETAILS') target.open = true;
@@ -76,9 +77,10 @@ document.addEventListener('DOMContentLoaded', function () {
       intro
         .fromTo(heroMedia, { opacity: 0, clipPath: 'inset(100% 0% 0% 0%)' },
           { opacity: 1, clipPath: 'inset(0% 0% 0% 0%)', duration: 1.1, ease: 'power3.inOut', clearProps: 'clipPath' }, 0)
-        .fromTo(heroMedia.querySelector('img'), { scale: 1.12 }, { scale: 1, duration: 1.1, ease: 'power3.inOut', clearProps: 'transform' }, 0)
+        .fromTo(heroMedia.querySelector('img'), { scale: 1.08 }, { scale: 1, duration: 1.1, ease: 'power3.inOut', clearProps: 'transform' }, 0)
         .fromTo('.hero-copy [data-hero]', { opacity: 0, y: 28 }, { opacity: 1, y: 0, duration: 0.9, stagger: 0.09 }, 0.15)
-        .from('.stats', { opacity: 0, y: 48, duration: 1, clearProps: 'transform,opacity' }, 0.45);
+        .from('.hero-card', { opacity: 0, y: 32, duration: 0.9, clearProps: 'transform,opacity' }, 0.4)
+        .from('.stat', { opacity: 0, y: 24, duration: 0.8, stagger: 0.08, clearProps: 'transform,opacity' }, 0.5);
     } else {
       // Halaman dalam: teks pembuka berurutan, foto pembuka ([data-hero="media"]) terbuka dari bawah
       var texts = gsap.utils.toArray('[data-hero]:not([data-hero="media"])');

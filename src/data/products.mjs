@@ -28,6 +28,11 @@ export const products = [
       { q: 'Bisakah jadwal petugas mengikuti jam praktik?', a: 'Bisa. Jumlah petugas dan pembagian shift disusun dari jam layanan dan jam tersibuk fasilitas Anda.' },
       { q: 'Produk apa yang dipakai di area pasien?', a: 'Kami memakai produk pembersih yang lebih ramah lingkungan. Untuk area tertentu, jenis produk disesuaikan dengan standar yang berlaku di fasilitas Anda.' },
     ],
+    gallery: [
+      { id: '1665541533090-e4ab62abe04f', alt: 'Koridor fasilitas kesehatan yang bersih dan terang', cap: 'Koridor dan ruang tunggu' },
+      { id: '1585421514284-efb74c2b69ba', alt: 'Tangan bersarung tangan menyemprot dan mengelap permukaan meja', cap: 'Titik sentuh dan meja layanan' },
+      { id: '1740657254989-42fe9c3b8cce', alt: 'Petugas membersihkan permukaan lantai yang basah', cap: 'Lantai area pasien' },
+    ],
     related: ['deep-cleaning-pasca-renovasi', 'tenaga-kebersihan-ruang-kerja-komersial', 'tenaga-kebersihan-fasilitas-umum'],
   },
   {
@@ -36,7 +41,7 @@ export const products = [
     name: 'Tenaga Kebersihan Ruang Kerja Komersial Harian',
     title: 'Tenaga kebersihan ruang kerja komersial harian',
     sectors: ['office'],
-    img: { id: '1781637590564-01c65dbf2039', alt: 'Petugas kebersihan bersarung tangan kuning memvakum karpet di ruang kantor berdinding kaca', pos: '45% 40%' },
+    img: { id: '1785381523158-86cbb796ef2b', alt: 'Ruang kantor terbuka dengan deretan meja dan kursi kerja', pos: '50% 50%' },
     summary: 'Petugas harian untuk kantor dan ruang kerja komersial. Meja, pantry, ruang rapat, dan toilet siap sebelum jam kerja.',
     lead: 'Petugas kebersihan harian untuk kantor, sehingga meja kerja, pantry, ruang rapat, dan toilet siap setiap pagi.',
     schedule: 'Harian, sebelum dan selama jam kerja',
@@ -55,6 +60,11 @@ export const products = [
       { q: 'Berapa petugas yang dibutuhkan kantor kami?', a: 'Tergantung luas area, jumlah karyawan, dan jam operasional. Kami menghitungnya setelah meninjau lokasi dan mencantumkannya di rencana kerja.' },
       { q: 'Apakah petugas bisa bekerja di luar jam kantor?', a: 'Bisa. Shift pagi sebelum kantor buka atau sore setelah jam kerja dapat diatur sesuai kebutuhan Anda.' },
       { q: 'Kantor kami baru selesai direnovasi. Layanan mana yang tepat?', a: 'Untuk debu konstruksi, mulai dengan <a href="../deep-cleaning-pasca-renovasi/">deep cleaning setelah renovasi</a>, lalu lanjutkan dengan petugas harian.' },
+    ],
+    gallery: [
+      { id: '1627905646269-7f034dcc5738', alt: 'Membersihkan meja kerja dengan semprotan dan kain', cap: 'Meja dan perangkat kerja' },
+      { id: '1437326300822-01d8f13c024f', alt: 'Petugas kebersihan mengepel lantai aula yang luas', cap: 'Lobi dan area bersama' },
+      { id: '1585421514284-efb74c2b69ba', alt: 'Tangan bersarung tangan menyemprot dan mengelap permukaan meja', cap: 'Pantry dan ruang rapat' },
     ],
     related: ['deep-cleaning-pasca-renovasi', 'tenaga-kebersihan-fasilitas-umum', 'tenaga-kebersihan-fasilitas-kesehatan'],
   },
@@ -83,6 +93,11 @@ export const products = [
       { q: 'Apakah petugas harian membersihkan mesin produksi?', a: 'Petugas harian fokus pada lantai, dinding, saluran, dan area pendukung. Pembersihan mendalam di sekitar mesin bisa dijadwalkan lewat <a href="../deep-cleaning-ruang-produksi-makanan-minuman/">deep cleaning ruang produksi</a>, berkoordinasi dengan teknisi Anda.' },
       { q: 'Bisakah petugas bekerja di shift malam?', a: 'Bisa, mengikuti jadwal produksi. Pembagian shift disusun bersama tim produksi Anda saat rencana kerja dibuat.' },
       { q: 'Apakah petugas mengikuti aturan APD fasilitas kami?', a: 'Ya. Aturan seragam, penutup kepala, dan alat pelindung di fasilitas Anda menjadi bagian dari prosedur kerja petugas.' },
+    ],
+    gallery: [
+      { id: '1589109807644-924edf14ee09', alt: 'Dapur komersial dengan peralatan baja tahan karat yang bersih', cap: 'Area kerja dan peralatan' },
+      { id: '1740657254989-42fe9c3b8cce', alt: 'Petugas membersihkan permukaan lantai yang basah', cap: 'Lantai dan saluran' },
+      { id: '1585421514284-efb74c2b69ba', alt: 'Tangan bersarung tangan menyemprot dan mengelap permukaan meja', cap: 'Meja kerja baja' },
     ],
     related: ['deep-cleaning-ruang-produksi-makanan-minuman', 'tenaga-kebersihan-fasilitas-umum', 'deep-cleaning-fasilitas-umum'],
   },
@@ -113,6 +128,11 @@ export const products = [
       { q: 'Bisakah petugas bekerja di antara jadwal kelas atau pertunjukan?', a: 'Bisa. Jadwal putaran disusun mengikuti jadwal kelas, sesi latihan, atau jeda pertunjukan.' },
       { q: 'Apakah sekolah dan kampus termasuk layanan ini?', a: 'Ya. Sekolah dan kampus termasuk fasilitas umum yang kami layani, dengan pekerjaan utama di luar jam belajar.' },
     ],
+    gallery: [
+      { id: '1593079831268-3381b0db4a77', alt: 'Area latihan gym dengan deretan treadmill', cap: 'Area alat latihan' },
+      { id: '1757192420329-39acf20a12b8', alt: 'Ruang kelas kosong dengan deretan kursi', cap: 'Ruang kelas dan aula' },
+      { id: '1759547021596-006943692ebe', alt: 'Petugas kebersihan membersihkan pelataran basah di depan gedung', cap: 'Area luar gedung' },
+    ],
     related: ['deep-cleaning-fasilitas-umum', 'tenaga-kebersihan-ruang-kerja-komersial', 'tenaga-kebersihan-fasilitas-kesehatan'],
   },
   {
@@ -122,6 +142,7 @@ export const products = [
     title: 'Deep cleaning bangunan setelah renovasi',
     sectors: ['office', 'medical', 'education'],
     img: { id: '1741105820048-c2ed6de67e47', alt: 'Ruangan setelah renovasi dengan sisa material dan debu di lantai', pos: '50% 60%' },
+    hero: { id: '1740657254989-42fe9c3b8cce', alt: 'Tangan bersarung tangan membersihkan permukaan lantai yang basah', pos: '50% 50%' },
     pair: {
       before: { id: '1741105820048-c2ed6de67e47', alt: 'Ruangan setelah renovasi dengan sisa material dan debu di lantai', cap: 'Kondisi umum setelah renovasi', note: 'debu halus, sisa material, plastik pelindung' },
       after: { id: '1646592474103-cfd22d1d9e34', alt: 'Ruangan kosong berdinding putih dan berlantai kayu yang bersih', cap: 'Target serah terima', note: 'permukaan bersih, lantai sesuai material, siap ditempati' },
@@ -173,6 +194,11 @@ export const products = [
       { q: 'Bisakah digabung dengan petugas harian?', a: 'Bisa. Kombinasi <a href="../tenaga-kebersihan-ruang-produksi-makanan-minuman/">petugas harian</a> dan deep cleaning berkala menjaga kebersihan rutin sekaligus menangani area yang lebih berat.' },
       { q: 'Apakah tim membongkar mesin?', a: 'Tidak. Pembongkaran mesin dilakukan teknisi Anda. Tim kami membersihkan area dan bagian yang aman dijangkau setelah mesin dimatikan.' },
     ],
+    gallery: [
+      { id: '1663841365335-8acab127bf68', alt: 'Ruang produksi dengan bejana baja tahan karat', cap: 'Ruang produksi' },
+      { id: '1740657254989-42fe9c3b8cce', alt: 'Petugas membersihkan permukaan lantai yang basah', cap: 'Lantai dan saluran' },
+      { id: '1585421514284-efb74c2b69ba', alt: 'Tangan bersarung tangan menyemprot dan mengelap permukaan meja', cap: 'Permukaan kerja' },
+    ],
     related: ['tenaga-kebersihan-ruang-produksi-makanan-minuman', 'deep-cleaning-pasca-renovasi', 'deep-cleaning-fasilitas-umum'],
   },
   {
@@ -181,7 +207,7 @@ export const products = [
     name: 'General Cleaning / Deep Cleaning Fasilitas Umum',
     title: 'Deep cleaning fasilitas umum',
     sectors: ['education', 'hospitality', 'fitness', 'theater'],
-    img: { id: '1718152421680-d1580e843cc9', alt: 'Petugas berompi kuning membersihkan lantai koridor dengan mesin pembersih lantai', pos: '50% 45%' },
+    img: { id: '1593079831268-3381b0db4a77', alt: 'Area latihan gym dengan deretan treadmill di bawah lampu redup', pos: '50% 50%' },
     summary: 'Pembersihan menyeluruh berkala untuk sekolah, gym, hotel, dan gedung pertunjukan, dikerjakan di luar jam operasional.',
     lead: 'Pembersihan menyeluruh untuk fasilitas umum, dijadwalkan di luar jam operasional atau saat fasilitas libur.',
     schedule: 'Per proyek atau berkala, di luar jam operasional',
@@ -200,6 +226,11 @@ export const products = [
       { q: 'Kapan waktu yang tepat untuk deep cleaning?', a: 'Saat fasilitas tutup atau sepi, misalnya libur sekolah, sebelum musim acara, atau setelah acara besar.' },
       { q: 'Bisakah dikerjakan bertahap?', a: 'Bisa. Fasilitas besar dapat dibagi per zona dan dikerjakan bertahap sesuai jadwal Anda.' },
       { q: 'Apakah tetap perlu petugas harian?', a: 'Tidak wajib. Namun kombinasi <a href="../tenaga-kebersihan-fasilitas-umum/">petugas harian</a> dan deep cleaning berkala membantu menjaga kondisi fasilitas tetap stabil.' },
+    ],
+    gallery: [
+      { id: '1791334575530-678c9f4e2fba', alt: 'Deretan kursi penonton di auditorium', cap: 'Gedung pertunjukan' },
+      { id: '1540496905036-5937c10647cc', alt: 'Ruang gym terang dengan sepeda statis dan rak beban', cap: 'Gym dan studio' },
+      { id: '1437326300822-01d8f13c024f', alt: 'Petugas kebersihan mengepel lantai aula yang luas', cap: 'Aula dan koridor' },
     ],
     related: ['tenaga-kebersihan-fasilitas-umum', 'deep-cleaning-pasca-renovasi', 'deep-cleaning-ruang-produksi-makanan-minuman'],
   },

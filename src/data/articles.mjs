@@ -1,8 +1,9 @@
 // Artikel. Urutan = urutan tampil (terbaru di atas). Tiga artikel pertama di Beranda ditautkan ke sini.
-// CATATAN INTERNAL: tanggal terbit belum ditentukan, jadi tidak ditampilkan. Penulis: Tim YODE.
+// CATATAN INTERNAL: tanggal terbit (date) masih contoh untuk tata letak. Ganti dengan tanggal terbit asli saat artikel dipublikasikan. Penulis: Tim YODE.
 export const articles = [
   {
     slug: 'checklist-kebersihan-area-klinik',
+    date: '2026-11-27',
     cat: 'Fasilitas kesehatan',
     title: 'Checklist kebersihan area klinik yang perlu dicek setiap pergantian shift',
     excerpt: 'Titik sentuh, urutan pembersihan dari area bersih ke area kotor, dan cara mencatatnya agar mudah diaudit.',
@@ -42,10 +43,11 @@ export const articles = [
   },
   {
     slug: 'deep-cleaning-setelah-renovasi',
+    date: '2026-11-20',
     cat: 'Pasca renovasi',
     title: 'Deep cleaning setelah renovasi: urutan kerja dari debu konstruksi sampai siap huni',
     excerpt: 'Kapan mulai membersihkan, tahapan dari kasar ke detail, dan apa saja yang dicek sebelum ruangan diserahterimakan.',
-    img: { id: '1741543821138-471a53f147f2', alt: 'Petugas kebersihan mendorong troli alat kebersihan di depan gedung', pos: '50% 50%' },
+    img: { id: '1741105820048-c2ed6de67e47', alt: 'Ruangan setelah renovasi dengan sisa material dan debu di lantai', pos: '50% 60%' },
     product: 'deep-cleaning-pasca-renovasi',
     sections: [
       { id: 'kapan-mulai', h: 'Kapan mulai membersihkan', html: `
@@ -79,6 +81,7 @@ export const articles = [
   },
   {
     slug: 'produk-pembersih-ramah-lingkungan-kantor',
+    date: '2026-11-13',
     cat: 'Ruang kerja',
     title: 'Memilih produk pembersih ramah lingkungan untuk kantor',
     excerpt: 'Apa yang perlu dicek di label, kapan satu produk serbaguna sudah cukup, dan mengapa takaran sama pentingnya dengan jenis produk.',
@@ -109,10 +112,11 @@ export const articles = [
   },
   {
     slug: 'zona-kebersihan-ruang-produksi',
-    cat: 'Produksi makanan & minuman',
+    date: '2026-11-06',
+    cat: 'Produksi pangan',
     title: 'Membagi zona kebersihan di ruang produksi makanan dan minuman',
     excerpt: 'Cara sederhana memetakan area berisiko, memisahkan alat per zona, dan mengatur alur kerja petugas kebersihan.',
-    img: { id: '1663841365334-06805f34af15', alt: 'Pekerja berseragam putih dan penutup kepala mengolah bahan di bejana tembaga besar', pos: '50% 50%' },
+    img: { id: '1663841365335-8acab127bf68', alt: 'Pekerja berseragam putih dan penutup kepala di ruang produksi dengan bejana baja tahan karat', pos: '50% 50%' },
     product: 'tenaga-kebersihan-ruang-produksi-makanan-minuman',
     sections: [
       { id: 'mengapa-zona', h: 'Mengapa zona diperlukan', html: `
@@ -139,6 +143,7 @@ export const articles = [
   },
   {
     slug: 'titik-sentuh-gym-studio-pilates',
+    date: '2026-10-30',
     cat: 'Fasilitas umum',
     title: 'Titik sentuh di gym dan studio pilates yang paling sering terlewat',
     excerpt: 'Pegangan alat, matras, dan keran shower. Daftar area yang sering luput dan cara menjadwalkannya di jam ramai.',
@@ -166,6 +171,7 @@ export const articles = [
   },
   {
     slug: 'pertanyaan-sebelum-memilih-jasa-kebersihan',
+    date: '2026-10-23',
     cat: 'Panduan',
     title: 'Lima pertanyaan sebelum memilih penyedia jasa kebersihan untuk bisnis',
     excerpt: 'Dari pelatihan petugas sampai cara pelaporan, pertanyaan yang membantu membandingkan penawaran secara adil.',
@@ -188,6 +194,13 @@ export const articles = [
 ];
 
 // Waktu baca dihitung dari jumlah kata (sekitar 200 kata per menit), jadi angkanya selalu benar.
+const BULAN = ['Januari', 'Februari', 'Maret', 'April', 'Mei', 'Juni', 'Juli', 'Agustus', 'September', 'Oktober', 'November', 'Desember'];
+export function formatDate(iso) {
+  const [y, m, d] = iso.split('-').map(Number);
+  return `${d} ${BULAN[m - 1]} ${y}`;
+}
+export const dateTag = (a) => `<time datetime="${a.date}">${formatDate(a.date)}</time>`;
+
 export function readingMinutes(a) {
   const words = a.sections.map((s) => s.h + ' ' + s.html.replace(/<[^>]+>/g, ' ')).join(' ').split(/\s+/).filter(Boolean).length;
   return Math.max(1, Math.ceil(words / 200));

@@ -1,12 +1,12 @@
 import { company } from '../data/site.mjs';
-import { crumbs, ctaPanel, accordion, icon } from '../layout.mjs';
+import { crumbs, ctaPanel, accordion, icon, img } from '../layout.mjs';
 
 // CATATAN INTERNAL: jawaban disusun dari informasi yang sudah ada di situs (layanan, sektor, alur konsultasi,
 // TMS, produk ramah lingkungan). Wilayah layanan belum tersedia dan ditandai sebagai isian.
 export const faqGroups = [
   {
     id: 'layanan', title: 'Layanan', items: [
-      { id: 'jenis-layanan', q: 'Layanan apa saja yang disediakan PT YODE?', a: 'Ada tujuh layanan dalam dua bentuk kerja sama: penempatan tenaga kebersihan harian dan general / deep cleaning per proyek. <a href="../produk/">Lihat daftar lengkapnya</a>.' },
+      { id: 'jenis-layanan', q: 'Layanan apa saja yang disediakan PT YODE?', a: 'Ada tujuh layanan dalam dua bentuk kerja sama: penempatan tenaga kebersihan harian dan general / deep cleaning per proyek. <a href="../layanan/">Lihat daftar lengkapnya</a>.' },
       { id: 'beda-layanan', q: 'Apa beda tenaga kebersihan harian dan deep cleaning?', a: 'Tenaga kebersihan harian ditempatkan rutin di lokasi Anda untuk menjaga kebersihan sehari-hari. Deep cleaning adalah pembersihan menyeluruh per proyek, misalnya setelah renovasi atau saat fasilitas tutup.' },
       { id: 'sektor', q: 'Jenis tempat kerja apa saja yang dilayani?', a: 'Kami melayani enam jenis tempat kerja: Education, Medical, Hospitality, Fitness, Theater, dan Office. <a href="../about-us/#sektor">Lihat sektor yang kami layani</a>.' },
       { id: 'kombinasi', q: 'Apakah dua jenis layanan bisa digabung?', a: 'Bisa. Kombinasi petugas harian dan deep cleaning berkala membantu menjaga kebersihan rutin sekaligus menangani area yang lebih berat.' },
@@ -46,20 +46,14 @@ export const faqPage = {
   body: (p) => {
     const total = faqGroups.reduce((n, g) => n + g.items.length, 0);
     return `
-  <section class="page-head" aria-labelledby="faq-title">
-    <div class="container">
+  <section class="ar-hero faq-hero on-dark" aria-labelledby="faq-title">
+    <!-- Foto sementara (Unsplash License). Ganti dengan foto tim YODE. -->
+    <figure class="ar-hero-media" data-hero="media">${img({ id: '1785381523158-86cbb796ef2b', alt: '', pos: '50% 50%' }, { w: 1920, ratio: 16 / 9, sizes: '100vw', eager: true })}</figure>
+    <div class="container ar-hero-inner">
       ${crumbs(p, [{ label: 'FAQ' }])}
-      <div class="page-head-grid">
-        <div>
-          <h1 class="h-page" id="faq-title" data-hero>Pertanyaan yang sering diajukan</h1>
-          <p class="lead" data-hero>${total} jawaban singkat tentang layanan, penawaran, petugas, dan cara kami melaporkan pekerjaan.</p>
-        </div>
-        <form class="search faq-search" role="search" onsubmit="return false" data-hero>
-          <label for="faq-search">Cari pertanyaan</label>
-          <input id="faq-search" type="search" autocomplete="off" placeholder="Misalnya: biaya, jadwal, produk">
-          ${icon.search}
-          <button class="clear" type="button" aria-label="Hapus pencarian" hidden>${icon.close}</button>
-        </form>
+      <div class="ar-hero-copy faq-hero-copy">
+        <h1 class="h-page" id="faq-title" data-hero>FAQ: pertanyaan yang sering diajukan</h1>
+        <p class="lead" data-hero>${total} jawaban singkat tentang layanan, penawaran, petugas, dan cara kami melaporkan pekerjaan.</p>
       </div>
     </div>
   </section>
@@ -72,6 +66,12 @@ export const faqPage = {
       </ol>
     </nav>
     <div class="faq-groups">
+      <form class="search faq-search" role="search" onsubmit="return false">
+        <label class="visually-hidden" for="faq-search">Cari pertanyaan</label>
+        <input id="faq-search" type="search" autocomplete="off" placeholder="Cari pertanyaan">
+          ${icon.search}
+        <button class="clear" type="button" aria-label="Hapus pencarian" hidden>${icon.close}</button>
+      </form>
       <p class="result-count" data-result-count aria-live="polite"></p>
       ${faqGroups.map((g) => `
       <section class="faq-group" id="${g.id}" aria-labelledby="${g.id}-title" data-reveal-group>

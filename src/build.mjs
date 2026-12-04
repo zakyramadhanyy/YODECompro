@@ -1,5 +1,5 @@
 // Generator situs statis PT YODE. Tanpa dependensi: jalankan `node src/build.mjs` dari folder proyek.
-// Menulis setiap halaman sebagai <rute>/index.html, sehingga URL bersih (/about-us/, /produk/<slug>/) bekerja
+// Menulis setiap halaman sebagai <rute>/index.html, sehingga URL bersih (/about-us/, /layanan/<slug>/) bekerja
 // di Live Server, Vercel, Netlify, atau hosting statis lain.
 import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 import { dirname, join } from 'node:path';

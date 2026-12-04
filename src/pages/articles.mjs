@@ -1,4 +1,4 @@
-import { articles, categories, readingMinutes } from '../data/articles.mjs';
+import { articles, categories, dateTag } from '../data/articles.mjs';
 import { productBySlug } from '../data/products.mjs';
 import { crumbs, ctaPanel, img, icon, esc } from '../layout.mjs';
 
@@ -9,7 +9,7 @@ export function articleCard(p, a, { reveal = true } = {}) {
           <div class="media">${img(a.img, { w: 720, ratio: 3 / 2, sizes: '(max-width: 640px) 100vw, (max-width: 900px) 50vw, 380px' })}</div>
           <h3><a class="stretch" href="${p}artikel/${a.slug}/">${a.title}</a></h3>
           <p>${a.excerpt}</p>
-          <p class="meta"><span class="cat">${a.cat}</span><span>${readingMinutes(a)} menit baca</span></p>
+          <p class="meta"><span class="cat">${a.cat}</span>${dateTag(a)}</p>
         </article>`;
 }
 
@@ -22,54 +22,40 @@ export const articlesPage = {
   body: (p) => {
     const [feat, ...rest] = articles;
     return `
-  <section class="page-head" aria-labelledby="ar-title">
-    <div class="container">
+  <section class="ar-hero on-dark" aria-labelledby="ar-title">
+    <!-- Foto sementara (Unsplash License, Jakub Żerdzicki). Ganti dengan foto tim YODE saat briefing atau inspeksi. -->
+    <figure class="ar-hero-media" data-hero="media">${img({ id: '1754548930515-ac7eb978280d', alt: '', pos: '62% 50%' }, { w: 1920, ratio: 16 / 9, sizes: '100vw', eager: true })}</figure>
+    <div class="container ar-hero-inner">
       ${crumbs(p, [{ label: 'Artikel' }])}
-      <div class="page-head-grid">
-        <div>
-          <h1 class="h-page" id="ar-title" data-hero>Panduan praktis merawat fasilitas</h1>
-        </div>
-        <p class="lead" data-hero>Catatan dari lapangan tentang standar kebersihan, pemilihan produk, dan perawatan ruang, dari klinik sampai ruang produksi.</p>
+      <div class="ar-hero-copy">
+        <h1 class="h-page" id="ar-title" data-hero>Panduan praktis merawat fasilitas</h1>
+        <p class="lead" data-hero>Catatan dari lapangan tentang standar kebersihan, pemilihan produk, dan perawatan ruang.</p>
       </div>
     </div>
   </section>
 
   <div class="container articles-list" data-article-filter>
+    <nav class="ar-cats" aria-label="Kategori artikel">
+      <div class="ar-cats-track">
+        <button type="button" data-cat="semua" aria-pressed="true">Semua</button>
+        ${categories.map((c) => `<button type="button" data-cat="${catKey(c)}" aria-pressed="false">${c}</button>`).join('\n        ')}
+      </div>
+    </nav>
+
     <article class="ar-feature" data-article data-cat="${catKey(feat.cat)}" data-text="${esc(feat.title + ' ' + feat.excerpt + ' ' + feat.cat)}">
       <div class="media cut" data-hero="media">${img(feat.img, { w: 1100, ratio: 16 / 10, sizes: '(max-width: 900px) 100vw, 680px', eager: true })}</div>
       <div class="ar-feature-body" data-hero>
         <h2><a class="stretch" href="${p}artikel/${feat.slug}/">${feat.title}</a></h2>
         <p>${feat.excerpt}</p>
-        <p class="meta"><span class="cat">${feat.cat}</span><span>${readingMinutes(feat)} menit baca</span></p>
+        <p class="meta"><span class="cat">${feat.cat}</span>${dateTag(feat)}</p>
       </div>
     </article>
 
-    <form class="ar-filter" role="search" aria-label="Saring artikel" onsubmit="return false">
-      <div class="ar-filter-row">
-        <fieldset class="seg">
-          <legend>Kategori</legend>
-          <input type="radio" name="kategori" id="k-semua" value="semua" checked><label for="k-semua">Semua</label>
-          ${categories.map((c) => `<input type="radio" name="kategori" id="k-${catKey(c)}" value="${catKey(c)}"><label for="k-${catKey(c)}">${c}</label>`).join('\n          ')}
-        </fieldset>
-        <div class="search">
-          <label for="ar-search">Cari artikel</label>
-          <input id="ar-search" type="search" autocomplete="off" placeholder="Misalnya: renovasi, klinik, gym">
-          ${icon.search}
-          <button class="clear" type="button" aria-label="Hapus pencarian" hidden>${icon.close}</button>
-        </div>
-      </div>
-      <p class="result-count" data-result-count aria-live="polite">Menampilkan semua ${articles.length} artikel.</p>
-    </form>
 
     <div class="ar-grid" data-reveal-group="0.1">
       ${rest.map((a) => articleCard(p, a)).join('\n      ')}
     </div>
 
-    <div class="empty" data-empty hidden>
-      <h2>Belum ada artikel untuk <span data-empty-query>pencarian ini</span></h2>
-      <p>Coba kata kunci lain, misalnya jenis fasilitas atau area yang ingin dibersihkan, atau tampilkan semua artikel.</p>
-      <button class="btn btn-quiet btn-sm" type="button" data-reset>Tampilkan semua artikel</button>
-    </div>
   </div>
 
   ${ctaPanel(p, {
@@ -98,11 +84,6 @@ export function articleDetail(a) {
         ${crumbs(p, [{ href: 'artikel/', label: 'Artikel' }, { label: a.title }])}
         <div class="ad-head-inner">
           <h1 class="h-page" id="ad-title" data-hero>${a.title}</h1>
-          <p class="lead" data-hero>${a.excerpt}</p>
-          <div class="ad-tools" data-hero>
-            <p class="meta"><span class="cat">${a.cat}</span><span>Tim YODE</span><span>${readingMinutes(a)} menit baca</span></p>
-            <button class="btn btn-quiet btn-sm copy-btn" type="button" data-copy-link>${icon.link}<span class="btn-text" aria-live="polite">Salin tautan</span></button>
-          </div>
         </div>
       </div>
     </header>
@@ -128,9 +109,9 @@ export function articleDetail(a) {
         <aside class="service-box cut" aria-label="Layanan terkait">
           ${prod
             ? `<div><span class="k">Layanan terkait</span><b>${prod.title}</b></div>
-          <a class="btn btn-accent" href="${p}produk/${prod.slug}/">Lihat layanan</a>`
+          <a class="btn btn-accent" href="${p}layanan/${prod.slug}/">Lihat layanan</a>`
             : `<div><span class="k">Siap membandingkan penawaran?</span><b>Lihat tujuh layanan kebersihan PT YODE</b></div>
-          <a class="btn btn-accent" href="${p}produk/">Lihat produk &amp; layanan</a>`}
+          <a class="btn btn-accent" href="${p}layanan/">Lihat layanan</a>`}
         </aside>
       </div>
     </div>

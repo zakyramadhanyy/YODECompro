@@ -165,52 +165,6 @@
     $$('.wp-panel[hidden] img[loading="lazy"]').forEach(function (img) { img.loading = 'eager'; });
   });
 
-  /* ---------- Produk: filter bentuk layanan + sektor, status tersimpan di URL ---------- */
-  var catalog = $('[data-product-filter]');
-  if (catalog) {
-    var rows = $$('.p-row', catalog);
-    var groups = $$('.p-group', catalog);
-    var typeInputs = $$('input[name="tipe"]');
-    var sectorSel = document.getElementById('f-sector');
-    var countEl = $('[data-result-count]');
-    var empty = $('[data-empty]');
-    var sectorNames = {};
-    $$('option', sectorSel).forEach(function (o) { sectorNames[o.value] = o.textContent; });
-
-    function applyProducts(push) {
-      var type = (typeInputs.filter(function (i) { return i.checked; })[0] || {}).value || 'semua';
-      var sector = sectorSel.value;
-      var n = 0;
-      rows.forEach(function (r) {
-        var show = (type === 'semua' || r.dataset.type === type) && (!sector || r.dataset.sectors.split(' ').indexOf(sector) > -1);
-        r.hidden = !show; if (show) n++;
-      });
-      groups.forEach(function (g) {
-        var visible = $$('.p-row:not([hidden])', g).length;
-        g.hidden = visible === 0;
-        var c = $('.count', g); if (c) c.textContent = visible + ' layanan';
-      });
-      empty.hidden = n > 0;
-      countEl.textContent = 'Menampilkan ' + n + ' dari ' + rows.length + ' layanan' + (sector ? ' untuk sektor ' + sectorNames[sector] : '') + '.';
-      if (push) {
-        var q = new URLSearchParams();
-        if (type !== 'semua') q.set('tipe', type);
-        if (sector) q.set('sektor', sector);
-        history.replaceState(null, '', location.pathname + (q.toString() ? '?' + q : '') + location.hash);
-      }
-    }
-    var t0 = params.get('tipe'), s0 = params.get('sektor');
-    typeInputs.forEach(function (i) { if (i.value === t0) i.checked = true; });
-    if (s0 && sectorSel.querySelector('option[value="' + CSS.escape(s0) + '"]')) sectorSel.value = s0;
-    typeInputs.forEach(function (i) { i.addEventListener('change', function () { applyProducts(true); }); });
-    sectorSel.addEventListener('change', function () { applyProducts(true); });
-    $$('[data-reset]').forEach(function (b) {
-      b.addEventListener('click', function () {
-        typeInputs[0].checked = true; sectorSel.value = ''; applyProducts(true); typeInputs[0].focus();
-      });
-    });
-    applyProducts(false);
-  }
 
   /* ---------- Teks pencarian: huruf kecil, tanpa aksen ---------- */
   function norm(s) { return s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, ''); }
@@ -223,32 +177,31 @@
     return sync;
   }
 
-  /* ---------- Artikel: filter kategori + pencarian judul/ringkasan ---------- */
+  /* ---------- Artikel: filter kategori (tab teks), status tersimpan di URL ---------- */
   var arRoot = $('[data-article-filter]');
   if (arRoot) {
     var items = $$('[data-article]');
-    var catInputs = $$('input[name="kategori"]');
-    var arSearch = document.getElementById('ar-search');
-    var arCount = $('[data-result-count]');
-    var arEmpty = $('[data-empty]');
-    var query = '';
-    function applyArticles() {
-      var cat = (catInputs.filter(function (i) { return i.checked; })[0] || {}).value || 'semua';
-      var n = 0;
-      items.forEach(function (el) {
-        var show = (cat === 'semua' || el.dataset.cat === cat) && (!query || norm(el.dataset.text).indexOf(query) > -1);
-        el.hidden = !show; if (show) n++;
+    var tabs = $$('.ar-cats button');
+    function setCat(cat, push) {
+      tabs.forEach(function (t) {
+        var on = t.dataset.cat === cat;
+        t.setAttribute('aria-pressed', on ? 'true' : 'false');
+        if (on) { var tr = t.parentNode; tr.scrollTo({ left: Math.max(0, t.offsetLeft - tr.offsetLeft - 20), behavior: push ? 'smooth' : 'auto' }); }
       });
-      arEmpty.hidden = n > 0;
-      $$('[data-empty-query]').forEach(function (q) { q.textContent = arSearch.value.trim() ? '"' + arSearch.value.trim() + '"' : 'kategori ini'; });
-      arCount.textContent = n === items.length ? 'Menampilkan semua ' + n + ' artikel.' : 'Menampilkan ' + n + ' dari ' + items.length + ' artikel.';
+      items.forEach(function (el) {
+        var show = cat === 'semua' || el.dataset.cat === cat;
+        el.hidden = !show;
+        if (show && push) { el.classList.remove('is-in'); void el.offsetWidth; el.classList.add('is-in'); }
+      });
+      if (push) {
+        var q = new URLSearchParams(location.search);
+        if (cat === 'semua') q.delete('kategori'); else q.set('kategori', cat);
+        history.replaceState(null, '', location.pathname + (q.toString() ? '?' + q : '') + location.hash);
+      }
     }
-    catInputs.forEach(function (i) { i.addEventListener('change', applyArticles); });
-    wireSearch(arSearch, function (q) { query = q; applyArticles(); });
-    $$('[data-reset]').forEach(function (b) {
-      b.addEventListener('click', function () { arSearch.value = ''; query = ''; catInputs[0].checked = true; arSearch.parentNode.querySelector('.clear').hidden = true; applyArticles(); arSearch.focus(); });
-    });
-    applyArticles();
+    tabs.forEach(function (t) { t.addEventListener('click', function () { setCat(t.dataset.cat, true); }); });
+    var c0 = new URLSearchParams(location.search).get('kategori');
+    setCat(tabs.some(function (t) { return t.dataset.cat === c0; }) ? c0 : 'semua', false);
   }
 
   /* ---------- FAQ: pencarian pertanyaan & jawaban ---------- */
