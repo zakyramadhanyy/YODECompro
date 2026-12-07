@@ -10,10 +10,10 @@
     { "source": "/", "destination": "/admin/", "permanent": false }
   ],
   "rewrites": [
-    { "source": "/api/:path*", "destination": "/api/cms?__p=/api/:path*" },
+    { "source": "/api/(.*)", "destination": "/api/cms?__p=/api/$1" },
     { "source": "/preview", "destination": "/api/cms?__p=/preview/" },
-    { "source": "/preview/:path*", "destination": "/api/cms?__p=/preview/:path*" },
-    { "source": "/assets/uploads/:path*", "destination": "/api/cms?__p=/assets/uploads/:path*" }
+    { "source": "/preview/(.*)", "destination": "/api/cms?__p=/preview/$1" },
+    { "source": "/assets/uploads/(.*)", "destination": "/api/cms?__p=/assets/uploads/$1" }
   ],
   "headers": [
     { "source": "/(.*)", "headers": [
