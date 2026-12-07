@@ -11,6 +11,10 @@ Admin website bisa dibuka dari internet di alamat sendiri, misalnya `https://yod
 
 Tidak perlu lagi commit dan push manual setelah mengubah konten.
 
+## Mode demo
+
+Bila `ADMIN_PASSWORD`, `GITHUB_TOKEN`, dan `GITHUB_REPO` belum diisi (atau `CMS_DEMO=1`), admin berjalan sebagai demo: terbuka tanpa password, semua menu bisa dicoba, dan "Simpan perubahan" memperbarui preview. Tidak ada yang disimpan ke GitHub; publikasi dan unggah foto dimatikan. Isi ketiga variabel (centang Production) lalu Redeploy untuk menjadikannya CMS sungguhan.
+
 ## Pemasangan (sekali saja)
 
 ### 1. Buat token GitHub

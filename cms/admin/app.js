@@ -104,6 +104,7 @@ async function loadAll() {
   state.changed = data.changed;
 }
 const online = () => state.config.mode === 'online';
+const demo = () => state.config.mode === 'demo';
 
 // Foto besar dikecilkan di browser sebelum diunggah: lebih cepat dimuat di website, dan muat dalam batas unggahan.
 async function shrinkImage(file, maxSide = 2400) {
@@ -172,7 +173,9 @@ function normalize(name, doc) {
   return doc;
 }
 async function saveDoc(name, doc) {
-  const data = await api(`/api/content/${name}`, { method: 'PUT', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(normalize(name, doc)) });
+  const data = demo()
+    ? await api('/api/demo/save', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ name, docs: { ...state.docs, [name]: normalize(name, clone(doc)) } }) })
+    : await api(`/api/content/${name}`, { method: 'PUT', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(normalize(name, doc)) });
   state.docs[name] = clone(doc);
   state.changed = data.changed;
   renderChrome();
@@ -877,6 +880,7 @@ function viewItem(pageId, idx, tabId) {
 
 /* ======================= Publikasi ======================= */
 async function publish() {
+  if (demo()) { toast('Mode demo: publikasi dimatikan. Perubahan hanya tampil di pratinjau.', 'err'); return; }
   if (state.edit && JSON.stringify(state.edit.work) !== state.edit.base && state.edit.kind === 'page') {
     const go = await confirmBox('Ada perubahan yang belum disimpan', 'Perubahan di form yang sedang terbuka belum disimpan dan tidak ikut dipublikasikan. Lanjutkan publikasi?', 'Lanjutkan');
     if (!go) return;
@@ -966,6 +970,7 @@ $('#menu-btn').addEventListener('click', () => $('#sidebar').classList.toggle('o
     return;
   }
   if (online()) $('#side-foot').append(h('button', { class: 'logout', type: 'button', onclick: logout }, 'Keluar'));
+  if (demo()) $('#side-foot').append(h('p', { class: 'demo-note', text: 'Mode demo. Perubahan hanya tampil di pratinjau dan tidak disimpan.' }));
   if (!state.config.loggedIn) { showLogin(); return; }
   try {
     await loadAll();

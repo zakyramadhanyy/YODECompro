@@ -68,6 +68,7 @@ a { color: var(--green-700); }
 .side-foot .logout { padding: 4px 0; border: 0; background: none; color: var(--on-dark-muted); font: inherit; font-size: 13.5px; cursor: pointer; }
 .side-foot .logout:hover { color: var(--on-dark); text-decoration: underline; }
 .side-foot .logout:focus-visible { outline: 2px solid var(--on-dark); outline-offset: 2px; }
+.side-foot .demo-note { margin: 0; color: var(--on-dark-muted); font-size: 13px; line-height: 1.45; }
 
 /* ---------- Masuk (CMS online) ---------- */
 .login { position: fixed; inset: 0; z-index: 90; display: grid; place-items: center; padding: 20px; background: var(--bg); }

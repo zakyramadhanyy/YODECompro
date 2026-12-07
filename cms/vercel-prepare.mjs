@@ -10,7 +10,7 @@ const ROOT = join(CMS, '..');
 const DIST = join(CMS, 'dist');
 const SITE = join(CMS, '_site');
 
-for (const need of ['src', 'assets']) {
+for (const need of ['src', 'assets', 'content']) {
   if (!existsSync(join(ROOT, need))) {
     console.error(`Folder ${need}/ tidak ditemukan. Aktifkan "Include files outside the Root Directory" di pengaturan proyek Vercel.`);
     process.exit(1);
@@ -25,5 +25,6 @@ cpSync(join(ROOT, 'assets'), join(DIST, 'assets'), { recursive: true });
 cpSync(join(ROOT, 'assets'), join(DIST, 'preview', 'assets'), { recursive: true });
 cpSync(join(ROOT, 'src'), join(SITE, 'src'), { recursive: true });
 cpSync(join(ROOT, 'assets'), join(SITE, 'assets'), { recursive: true });
+cpSync(join(ROOT, 'content'), join(SITE, 'content'), { recursive: true }); // konten awal untuk mode demo
 
 console.log('CMS siap: dist/ (admin statis) dan _site/ (generator website untuk fungsi).');

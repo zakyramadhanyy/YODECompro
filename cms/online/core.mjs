@@ -184,6 +184,72 @@ async function serveUpload(res, rel) {
   send(res, 200, await git.blob(sha), { 'Content-Type': MIME[extname(name)], 'Cache-Control': 'private, max-age=31536000, immutable' });
 }
 
+/* ======================= Mode demo ======================= */
+// Tanpa ADMIN_PASSWORD, GITHUB_TOKEN, dan GITHUB_REPO (atau dengan CMS_DEMO=1) admin berjalan sebagai demo:
+// terbuka tanpa password, konten dibaca dari salinan yang dibundel, "Simpan" hanya memperbarui preview,
+// dan tidak ada yang ditulis ke GitHub. Publikasi dan unggah foto dimatikan.
+const REQUIRED = ['ADMIN_PASSWORD', 'GITHUB_TOKEN', 'GITHUB_REPO'];
+const isDemo = () => process.env.CMS_DEMO === '1' || REQUIRED.every((k) => !process.env[k]?.trim());
+const DEMO_BASE = 'demo-base';
+const demoDocs = () => Object.fromEntries(DOCS.map((d) => [d, JSON.parse(readFileSync(join(SITE, 'content', `${d}.json`), 'utf8'))]));
+const demoRev = (docs) => createHash('sha1').update(DOCS.map((d) => serialize(docs[d])).join('\0')).digest('hex');
+function demoPreview(rev, docs) {
+  if (existsSync(join(previewDir(rev), 'index.html'))) return Promise.resolve(previewDir(rev));
+  if (building.has(rev)) return building.get(rev);
+  const job = (async () => {
+    const tmp = join(TMP, `build-${randomBytes(6).toString('hex')}`);
+    const r = await runBuild(docs, tmp, { drafts: true });
+    if (!r.ok) { rmSync(tmp, { recursive: true, force: true }); throw Object.assign(new Error('Preview gagal dibuat.'), { status: 500, log: r.log }); }
+    keepPreview(tmp, rev);
+    return previewDir(rev);
+  })().finally(() => building.delete(rev));
+  building.set(rev, job);
+  return job;
+}
+const DEMO_OFF = 'Mode demo: perubahan tidak disimpan dan tidak bisa dipublikasikan.';
+
+async function demoRoute(req, res, url, path, method) {
+  if (path === '/api/config' && method === 'GET') {
+    return json(res, 200, { mode: 'demo', siteUrl: process.env.SITE_URL || '', ready: true, loggedIn: true });
+  }
+  if (method !== 'GET' && req.headers.origin && new URL(req.headers.origin).host !== req.headers.host) {
+    return json(res, 403, { error: 'Permintaan ditolak.' });
+  }
+  if (path === '/api/content' && method === 'GET') return json(res, 200, { docs: demoDocs(), changed: [], rev: DEMO_BASE });
+  // Simpan (demo): admin mengirim semua dokumen; hanya preview yang dibangun ulang.
+  if (path === '/api/demo/save' && method === 'POST') {
+    let body;
+    try { body = JSON.parse((await readBody(req, UPLOAD_LIMIT)).toString('utf8')); } catch (e) { return json(res, e.status || 400, { error: e.status ? e.message : 'Data tidak bisa dibaca.' }); }
+    const base = demoDocs();
+    const docs = Object.fromEntries(DOCS.map((d) => [d, body?.docs?.[d] ?? base[d]]));
+    const err = validate(body?.name, docs[body?.name]);
+    if (err) return json(res, 422, { error: err });
+    const rev = demoRev(docs);
+    await demoPreview(rev, docs);
+    const changed = DOCS.filter((d) => serialize(docs[d]) !== serialize(base[d]));
+    return json(res, 200, { ok: true, changed, rev });
+  }
+  if (path === '/api/discard' && method === 'POST') return json(res, 200, { ok: true, changed: [], rev: DEMO_BASE });
+  if (path === '/api/uploads' && method === 'GET') {
+    const dir = join(SITE, 'assets', 'uploads');
+    const files = existsSync(dir) ? readdirSync(dir).filter((n) => /\.(jpe?g|png|webp)$/i.test(n)).map((n) => `/assets/uploads/${n}`) : [];
+    return json(res, 200, { files: files.reverse() });
+  }
+  if (path.startsWith('/api/')) return json(res, 403, { error: DEMO_OFF });
+  for (const prefix of ['/assets/uploads/', '/preview/assets/uploads/']) {
+    if (path.startsWith(prefix) && method === 'GET') return serveFrom(res, join(SITE, 'assets', 'uploads'), path.slice(prefix.length), 'public, max-age=300');
+  }
+  if (path.startsWith('/preview/assets/') && method === 'GET') return serveFrom(res, join(SITE, 'assets'), path.slice('/preview/assets/'.length), 'public, max-age=300');
+  if ((path === '/preview' || path.startsWith('/preview/')) && method === 'GET') {
+    // Preview simpanan demo ada di /tmp instance yang membuatnya; bila tidak ada, tampilkan konten asli.
+    const rev = url.searchParams.get('rev');
+    const dir = rev && /^[0-9a-f]{40}$/.test(rev) && existsSync(join(previewDir(rev), 'index.html'))
+      ? previewDir(rev) : await demoPreview(DEMO_BASE, demoDocs());
+    return serveFrom(res, dir, path.slice('/preview'.length).replace(/^\//, ''));
+  }
+  return json(res, 404, { error: 'Tidak ditemukan.' });
+}
+
 /* ======================= Router ======================= */
 async function retryOnConflict(fn) {
   try { return await fn(); } catch (e) {
@@ -197,8 +263,9 @@ async function route(req, res) {
   const path = url.searchParams.get('__p') || url.pathname;
   const method = req.method;
 
+  if (isDemo()) return demoRoute(req, res, url, path, method);
   if (path === '/api/config' && method === 'GET') {
-    const missing = ['ADMIN_PASSWORD', 'GITHUB_TOKEN', 'GITHUB_REPO'].filter((k) => !process.env[k]?.trim());
+    const missing = REQUIRED.filter((k) => !process.env[k]?.trim());
     const ready = missing.length === 0;
     return json(res, 200, { mode: 'online', siteUrl: process.env.SITE_URL || '', ready, missing, loggedIn: ready && sessionOk(req) });
   }
