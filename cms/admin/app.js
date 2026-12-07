@@ -958,12 +958,14 @@ $('#menu-btn').addEventListener('click', () => $('#sidebar').classList.toggle('o
   } catch { state.config = { mode: 'local', siteUrl: '/site/', loggedIn: true, ready: true }; }
   const siteLink = $('#site-link');
   if (state.config.siteUrl) siteLink.href = state.config.siteUrl; else siteLink.hidden = true;
-  if (online()) $('#side-foot').append(h('button', { class: 'logout', type: 'button', onclick: logout }, 'Keluar'));
   if (online() && state.config.ready === false) {
+    $('#publish-btn').hidden = true;
+    const missing = state.config.missing?.length ? state.config.missing : ['ADMIN_PASSWORD', 'GITHUB_TOKEN', 'GITHUB_REPO'];
     $('#view').replaceChildren(h('div', { class: 'card' }, h('h2', { text: 'CMS belum selesai diatur' }),
-      h('p', { class: 'muted', text: 'Isi ADMIN_PASSWORD, GITHUB_TOKEN, dan GITHUB_REPO di Environment Variables proyek Vercel ini, lalu deploy ulang.' })));
+      h('p', { class: 'muted', text: `Belum terbaca: ${missing.join(', ')}. Isi di Vercel > Settings > Environment Variables (centang Production), lalu buka Deployments dan pilih Redeploy.` })));
     return;
   }
+  if (online()) $('#side-foot').append(h('button', { class: 'logout', type: 'button', onclick: logout }, 'Keluar'));
   if (!state.config.loggedIn) { showLogin(); return; }
   try {
     await loadAll();

@@ -198,8 +198,9 @@ async function route(req, res) {
   const method = req.method;
 
   if (path === '/api/config' && method === 'GET') {
-    const ready = Boolean(process.env.ADMIN_PASSWORD && process.env.GITHUB_TOKEN && process.env.GITHUB_REPO);
-    return json(res, 200, { mode: 'online', siteUrl: process.env.SITE_URL || '', ready, loggedIn: ready && sessionOk(req) });
+    const missing = ['ADMIN_PASSWORD', 'GITHUB_TOKEN', 'GITHUB_REPO'].filter((k) => !process.env[k]?.trim());
+    const ready = missing.length === 0;
+    return json(res, 200, { mode: 'online', siteUrl: process.env.SITE_URL || '', ready, missing, loggedIn: ready && sessionOk(req) });
   }
   if (!process.env.ADMIN_PASSWORD) return json(res, 503, { error: 'Password admin belum diatur. Isi ADMIN_PASSWORD di pengaturan Vercel.' });
 
