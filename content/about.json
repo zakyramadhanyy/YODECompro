@@ -1,0 +1,177 @@
+{
+  "seo": {
+    "title": "Tentang Kami | PT Yasa Optima Daya Ecoclean (YODE)",
+    "description": "Mengenal PT Yasa Optima Daya Ecoclean (YODE): penyedia tenaga kebersihan dan deep cleaning untuk bisnis, fasilitas kesehatan, dan fasilitas umum."
+  },
+  "hero": {
+    "title": "Tim kebersihan yang bekerja dengan sistem",
+    "lead": "Tenaga kebersihan dan deep cleaning untuk bisnis, fasilitas kesehatan, dan fasilitas umum.",
+    "buttonLabel": "Lihat layanan",
+    "buttonLink": "layanan/",
+    "linkLabel": "Hubungi kami",
+    "linkTarget": "contact/",
+    "image": {
+      "src": "1437326300822-01d8f13c024f",
+      "alt": "Petugas kebersihan mengepel lantai aula publik yang luas dan terang",
+      "pos": "50% 60%"
+    }
+  },
+  "profile": {
+    "title": "Mitra kebersihan untuk tempat kerja",
+    "text": "Tenaga kebersihan harian dan deep cleaning untuk klinik, kantor, dapur produksi, gym, sekolah, dan gedung pertunjukan. Setiap pekerjaan tercatat di sistem kami.",
+    "facts": [
+      {
+        "label": "Nama resmi",
+        "value": "PT Yasa Optima Daya Ecoclean"
+      },
+      {
+        "label": "Nama singkat",
+        "value": "YODE"
+      },
+      {
+        "label": "Bidang layanan",
+        "value": "Tenaga kebersihan dan general / deep cleaning"
+      },
+      {
+        "label": "Pengalaman",
+        "value": "10+ tahun"
+      },
+      {
+        "label": "Berdiri",
+        "value": "2016"
+      },
+      {
+        "label": "Kantor",
+        "value": "Jakarta Selatan"
+      },
+      {
+        "label": "Sektor",
+        "value": "Enam jenis tempat kerja"
+      }
+    ]
+  },
+  "name": {
+    "title": "Arti nama YODE",
+    "lead": "Empat huruf YODE adalah janji kami kepada setiap klien.",
+    "letters": [
+      {
+        "letter": "Y",
+        "word": "Your",
+        "text": "Rencana kerja disusun untuk fasilitas Anda, bukan paket yang sama untuk semua tempat."
+      },
+      {
+        "letter": "O",
+        "word": "Optimal",
+        "text": "Hasil diukur dengan daftar periksa yang disepakati sejak awal, bukan perkiraan."
+      },
+      {
+        "letter": "D",
+        "word": "Daily",
+        "text": "Kualitas yang sama setiap hari, tidak hanya saat ada inspeksi."
+      },
+      {
+        "letter": "E",
+        "word": "Ecoclean",
+        "text": "Produk pembersih yang lebih aman bagi penghuni ruangan dan lingkungan."
+      }
+    ]
+  },
+  "visionMission": {
+    "title": "Visi dan misi",
+    "vision": "Menjadi mitra kebersihan yang dipercaya pengelola fasilitas di Indonesia, dengan hasil kerja yang konsisten dan dapat dipantau setiap hari.",
+    "missions": [
+      "Menempatkan petugas terlatih dengan prosedur yang disusun untuk setiap jenis fasilitas.",
+      "Mencatat setiap pekerjaan di Task Management System agar klien bisa memantau hasilnya.",
+      "Memakai produk pembersih yang lebih aman bagi penghuni ruangan dan lingkungan.",
+      "Menjaga komunikasi yang jelas dengan klien, dari rencana kerja sampai evaluasi."
+    ]
+  },
+  "process": {
+    "title": "Dari konsultasi pertama sampai laporan harian",
+    "lead": "Lima langkah yang sama untuk setiap klien, dari klinik kecil sampai fasilitas produksi.",
+    "steps": [
+      {
+        "title": "Konsultasi kebutuhan",
+        "text": "Kami mempelajari jenis fasilitas, luas area, jam operasional, dan standar yang Anda butuhkan."
+      },
+      {
+        "title": "Peninjauan lokasi",
+        "text": "Tim meninjau lokasi untuk memetakan area, titik kritis, dan kebutuhan peralatan."
+      },
+      {
+        "title": "Rencana kerja dan penawaran",
+        "text": "Anda menerima jadwal, jumlah petugas, ruang lingkup, dan penawaran tertulis."
+      },
+      {
+        "title": "Penempatan tim",
+        "text": "Petugas terlatih mulai bekerja dengan prosedur yang disusun khusus untuk fasilitas Anda."
+      },
+      {
+        "title": "Pemantauan dan laporan",
+        "text": "Setiap tugas tercatat di Task Management System PT YODE dan bisa Anda pantau."
+      }
+    ]
+  },
+  "sectors": {
+    "title": "Enam jenis tempat kerja yang kami layani",
+    "lead": "Pilih sektor untuk melihat layanan yang paling relevan dengan fasilitas Anda.",
+    "linkLabel": "Lihat layanan"
+  },
+  "legal": {
+    "title": "Legalitas dan sertifikasi",
+    "lead": "Data badan usaha dan sertifikasi PT YODE untuk kebutuhan administrasi dan pengadaan.",
+    "certifications": [
+      {
+        "name": "ISO 9001",
+        "description": "Sistem manajemen mutu"
+      },
+      {
+        "name": "ISO 45001",
+        "description": "Sistem manajemen keselamatan dan kesehatan kerja (K3)"
+      }
+    ],
+    "facts": [
+      {
+        "label": "Nama badan usaha",
+        "value": "PT Yasa Optima Daya Ecoclean"
+      },
+      {
+        "label": "Bentuk badan usaha",
+        "value": "Perseroan Terbatas (PT)"
+      },
+      {
+        "label": "Nomor Induk Berusaha (NIB)",
+        "value": "9120 1034 5678 2"
+      },
+      {
+        "label": "NPWP perusahaan",
+        "value": "0123 4567 8901 2000"
+      },
+      {
+        "label": "Akta pendirian",
+        "value": "No. 12, tanggal 14 Maret 2016"
+      },
+      {
+        "label": "Pengesahan Kemenkumham",
+        "value": "AHU-0012345.AH.01.01.Tahun 2016"
+      },
+      {
+        "label": "KBLI",
+        "value": "81210, aktivitas kebersihan umum bangunan"
+      },
+      {
+        "label": "Sertifikasi",
+        "value": "ISO 9001 dan ISO 45001"
+      },
+      {
+        "label": "Alamat terdaftar",
+        "value": "Jl. Melati Raya No. 18, Kebayoran Baru, Jakarta Selatan 12160"
+      }
+    ]
+  },
+  "cta": {
+    "title": "Ceritakan fasilitas Anda, kami susun rencana kerjanya",
+    "text": "Ceritakan jenis tempat, luas area, dan jadwal yang Anda butuhkan. Kami susun rencana kerja dan penawaran tertulis.",
+    "buttonLabel": "Minta penawaran tertulis"
+  }
+}

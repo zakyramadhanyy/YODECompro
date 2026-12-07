@@ -1,0 +1,17 @@
+{
+  "company": {
+    "legal": "PT Yasa Optima Daya Ecoclean",
+    "short": "YODE",
+    "tagline": "Your Optimal Daily Ecoclean",
+    "phone": "(021) 5550 1290",
+    "whatsapp": "+62 811 5550 1290",
+    "email": "halo@yode.co.id",
+    "address": "Jl. Melati Raya No. 18, Kebayoran Baru, Jakarta Selatan 12160",
+    "city": "Jakarta Selatan",
+    "hours": "Senin sampai Jumat, 08.00 sampai 17.00",
+    "mapQuery": "Kebayoran Baru, Jakarta Selatan"
+  },
+  "footer": {
+    "description": "PT Yasa Optima Daya Ecoclean (YODE) menyediakan tenaga kebersihan dan layanan deep cleaning untuk bisnis, fasilitas kesehatan, dan fasilitas umum."
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "seo": {
+    "title": "FAQ: Pertanyaan yang Sering Diajukan | PT YODE",
+    "description": "Jawaban atas pertanyaan umum tentang layanan kebersihan PT YODE: jenis layanan, penawaran dan biaya, petugas, produk, jadwal, dan pemantauan pekerjaan."
+  },
+  "hero": {
+    "title": "FAQ: pertanyaan yang sering diajukan",
+    "lead": "{jumlah} jawaban singkat tentang layanan, penawaran, petugas, dan cara kami melaporkan pekerjaan.",
+    "image": {
+      "src": "1785381523158-86cbb796ef2b",
+      "alt": "",
+      "pos": "50% 50%"
+    }
+  },
+  "groups": [
+    {
+      "id": "layanan",
+      "title": "Layanan",
+      "items": [
+        {
+          "id": "jenis-layanan",
+          "q": "Layanan apa saja yang disediakan PT YODE?",
+          "a": "Ada tujuh layanan dalam dua bentuk kerja sama: penempatan tenaga kebersihan harian dan general / deep cleaning per proyek. <a href=\"../layanan/\">Lihat daftar lengkapnya</a>.",
+          "status": "published"
+        },
+        {
+          "id": "beda-layanan",
+          "q": "Apa beda tenaga kebersihan harian dan deep cleaning?",
+          "a": "Tenaga kebersihan harian ditempatkan rutin di lokasi Anda untuk menjaga kebersihan sehari-hari. Deep cleaning adalah pembersihan menyeluruh per proyek, misalnya setelah renovasi atau saat fasilitas tutup.",
+          "status": "published"
+        },
+        {
+          "id": "sektor",
+          "q": "Jenis tempat kerja apa saja yang dilayani?",
+          "a": "Kami melayani enam jenis tempat kerja: Education, Medical, Hospitality, Fitness, Theater, dan Office. <a href=\"../about-us/#sektor\">Lihat sektor yang kami layani</a>.",
+          "status": "published"
+        },
+        {
+          "id": "kombinasi",
+          "q": "Apakah dua jenis layanan bisa digabung?",
+          "a": "Bisa. Kombinasi petugas harian dan deep cleaning berkala membantu menjaga kebersihan rutin sekaligus menangani area yang lebih berat.",
+          "status": "published"
+        }
+      ]
+    },
+    {
+      "id": "penawaran",
+      "title": "Penawaran & biaya",
+      "items": [
+        {
+          "id": "cara-penawaran",
+          "q": "Bagaimana cara mendapatkan penawaran?",
+          "a": "Isi <a href=\"../contact/\">formulir kontak</a> atau hubungi kami lewat telepon dan WhatsApp. Tim kami menghubungi Anda untuk memahami kebutuhan, lalu Anda menerima rencana kerja dan penawaran tertulis.",
+          "status": "published"
+        },
+        {
+          "id": "informasi",
+          "q": "Informasi apa yang perlu saya siapkan?",
+          "a": "Jenis tempat, perkiraan luas area, dan jadwal yang Anda butuhkan sudah cukup untuk memulai. Foto atau denah lokasi akan membantu, tetapi tidak wajib.",
+          "status": "published"
+        },
+        {
+          "id": "biaya",
+          "q": "Bagaimana biaya layanan dihitung?",
+          "a": "Biaya dihitung dari jenis fasilitas, luas area, jumlah petugas atau tim, frekuensi pekerjaan, dan jam kerja. Rinciannya tercantum di penawaran tertulis.",
+          "status": "published"
+        },
+        {
+          "id": "peninjauan",
+          "q": "Apakah lokasi ditinjau sebelum penawaran dibuat?",
+          "a": "Untuk sebagian besar kebutuhan, tim kami meninjau lokasi agar jumlah petugas, alat, dan jadwal bisa dihitung dengan tepat. Waktu peninjauan diatur bersama Anda.",
+          "status": "published"
+        }
+      ]
+    },
+    {
+      "id": "petugas",
+      "title": "Petugas & standar kerja",
+      "items": [
+        {
+          "id": "pelatihan",
+          "q": "Apakah petugas sudah terlatih?",
+          "a": "Ya. Tenaga kebersihan kami terlatih dan bersertifikat, dan dibekali prosedur kerja untuk setiap jenis fasilitas, misalnya area medis atau ruang produksi makanan.",
+          "status": "published"
+        },
+        {
+          "id": "produk",
+          "q": "Produk pembersih apa yang dipakai?",
+          "a": "Kami memakai produk pembersih yang lebih aman bagi penghuni ruangan dan lingkungan. Untuk area dengan standar khusus, jenis produk disesuaikan dengan aturan fasilitas Anda.",
+          "status": "published"
+        },
+        {
+          "id": "peralatan",
+          "q": "Siapa yang menyediakan peralatan dan bahan?",
+          "a": "Kebutuhan peralatan dan bahan dibahas saat penyusunan rencana kerja, lalu dicantumkan dengan jelas di penawaran.",
+          "status": "published"
+        }
+      ]
+    },
+    {
+      "id": "pemantauan",
+      "title": "Jadwal & pemantauan",
+      "items": [
+        {
+          "id": "tms",
+          "q": "Bagaimana saya memantau pekerjaan petugas?",
+          "a": "Setiap tugas tercatat di Task Management System PT YODE. Anda bisa melihat area mana yang sudah dikerjakan, kapan, dan oleh siapa.",
+          "status": "published"
+        },
+        {
+          "id": "jam-kerja",
+          "q": "Apakah petugas bisa bekerja di luar jam operasional?",
+          "a": "Bisa. Jadwal disesuaikan dengan fasilitas Anda, misalnya sebelum kantor buka, di luar jam belajar, di antara jadwal pertunjukan, atau saat produksi berhenti.",
+          "status": "published"
+        },
+        {
+          "id": "wilayah",
+          "q": "Di wilayah mana PT YODE melayani?",
+          "a": "Kantor kami berada di Jakarta Selatan. Wilayah layanan: <span class=\"fill\">daftar kota atau wilayah layanan</span>.",
+          "status": "published"
+        },
+        {
+          "id": "keluhan",
+          "q": "Bagaimana jika ada keluhan atau permintaan tambahan?",
+          "a": "Sampaikan melalui <a href=\"../contact/\">halaman kontak</a> atau kontak yang tercantum di rencana kerja Anda. Permintaan tambahan dicatat sebagai tugas di Task Management System.",
+          "status": "published"
+        }
+      ]
+    }
+  ],
+  "cta": {
+    "title": "Pertanyaan Anda belum terjawab?",
+    "text": "Tanyakan langsung kepada tim kami lewat halaman kontak, telepon, atau WhatsApp.",
+    "buttonLabel": "Kirim pertanyaan"
+  }
+}

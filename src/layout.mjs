@@ -1,17 +1,34 @@
 // Kerangka halaman bersama: <head>, header, breadcrumb, footer, panel CTA.
-import { company, nav } from './data/site.mjs';
+import { company, nav, footerText } from './data/site.mjs';
 import { products } from './data/products.mjs';
 
 export const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 
-/* ---------- Gambar (Unsplash, sementara: ganti dengan foto asli PT YODE) ---------- */
-export const unsplash = (id, w, h, q = 70) => `https://images.unsplash.com/photo-${id}?auto=format&fit=crop&w=${w}&h=${h}&q=${q}`;
+/* ---------- Gambar ----------
+   Sumber gambar (field "src" di content/) bisa berupa:
+   - ID foto Unsplash, misalnya 1603712725038-e9334ae8f39f (foto sementara)
+   - URL lengkap (https://...)
+   - file unggahan CMS, misalnya /assets/uploads/foto-tim.jpg */
+export const unsplash = (id, w, h, q = 70) => `https://images.unsplash.com/photo-${id}?auto=format&fit=crop&w=${w}${h ? `&h=${h}` : ''}&q=${q}`;
+const UNSPLASH_ID = /^\d{9,}-[0-9a-f]{6,}$/;
+const UNSPLASH_URL = /^https:\/\/images\.unsplash\.com\/photo-([^?]+)/;
+export function imageUrl(src, w, h, q) {
+  const s = String(src || '');
+  if (UNSPLASH_ID.test(s)) return unsplash(s, w, h, q);
+  const m = s.match(UNSPLASH_URL);
+  if (m) return unsplash(m[1], w, h, q);
+  return s;
+}
+const resizable = (src) => UNSPLASH_ID.test(String(src || '')) || UNSPLASH_URL.test(String(src || ''));
 // <img> responsif dengan rasio tetap. ratio = lebar/tinggi.
-export function img({ id, alt, pos }, { w, ratio, sizes, eager = false, cls = '' }) {
+export function img(image, { w, ratio, sizes, eager = false, cls = '' }) {
+  const { alt = '', pos = '' } = image || {};
+  const src = (image && (image.src || image.id)) || '';
   const h = Math.round(w / ratio);
-  const widths = [Math.round(w * 0.5), w, Math.round(w * 1.5)];
-  const srcset = widths.map((x) => `${unsplash(id, x, Math.round(x / ratio))} ${x}w`).join(', ');
-  return `<img${cls ? ` class="${cls}"` : ''} src="${unsplash(id, w, h)}" srcset="${srcset}" sizes="${sizes}" width="${w}" height="${h}"${eager ? ' fetchpriority="high"' : ' loading="lazy"'} alt="${esc(alt)}"${pos ? ` style="object-position: ${pos}"` : ''}>`;
+  const srcset = resizable(src)
+    ? ` srcset="${[Math.round(w * 0.5), w, Math.round(w * 1.5)].map((x) => `${imageUrl(src, x, Math.round(x / ratio))} ${x}w`).join(', ')}" sizes="${sizes}"`
+    : '';
+  return `<img${cls ? ` class="${cls}"` : ''} src="${esc(imageUrl(src, w, h))}"${srcset} width="${w}" height="${h}"${eager ? ' fetchpriority="high"' : ' loading="lazy"'} alt="${esc(alt)}"${pos ? ` style="object-position: ${esc(pos)}"` : ''}>`;
 }
 
 /* ---------- Ikon (SVG kecil, warna mengikuti teks) ---------- */
@@ -23,12 +40,12 @@ export const icon = {
   close: '<svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 2l12 12M14 2L2 14" stroke="currentColor" stroke-width="2"/></svg>',
   link: '<svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M6.5 9.5l3-3M7 4.5l1.2-1.2a2.8 2.8 0 014 4L11 8.5M9 11.5l-1.2 1.2a2.8 2.8 0 01-4-4L5 7.5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>',
 };
-export const checks = (items) => `<ul class="checks">${items.map((i) => `<li>${icon.check}<span>${i}</span></li>`).join('')}</ul>`;
+export const checks = (items) => `<ul class="checks">${items.map((i) => `<li>${icon.check}<span>${esc(i)}</span></li>`).join('')}</ul>`;
 
 /* ---------- Accordion ---------- */
 export const accordion = (items, idPrefix = '') => `<div class="acc">${items.map((f, i) => `
   <details${f.id ? ` id="${f.id}"` : idPrefix ? ` id="${idPrefix}-${i + 1}"` : ''}>
-    <summary><span>${f.q}</span><span class="chev">${icon.plus}</span></summary>
+    <summary><span>${esc(f.q)}</span><span class="chev">${icon.plus}</span></summary>
     <div class="acc-body"><p>${f.a}</p></div>
   </details>`).join('')}
 </div>`;
@@ -38,20 +55,20 @@ export function crumbs(p, trail) {
   return `<nav class="crumbs" aria-label="Breadcrumb"><ol>
     <li><a href="${p || './'}">Beranda</a></li>
     ${trail.map((t, i) => i === trail.length - 1
-      ? `<li><span aria-current="page">${t.label}</span></li>`
-      : `<li><a href="${p}${t.href}">${t.label}</a></li>`).join('\n    ')}
+      ? `<li><span aria-current="page">${esc(t.label)}</span></li>`
+      : `<li><a href="${p}${t.href}">${esc(t.label)}</a></li>`).join('\n    ')}
   </ol></nav>`;
 }
 
 /* ---------- Panel CTA penutup halaman dalam ---------- */
-export function ctaPanel(p, { title, text, afterDark = false, secondary }) {
-  const sec = secondary || { href: `${p}contact/`, label: 'Minta penawaran tertulis' };
+export function ctaPanel(p, { title, text, buttonLabel, buttonLink, afterDark = false }) {
+  const sec = { href: buttonLink || `${p}contact/`, label: esc(buttonLabel || 'Minta penawaran tertulis') };
   return `<section class="cta-band${afterDark ? ' after-dark' : ''}" aria-labelledby="cta-title">
     <div class="container">
       <div class="cta-panel cut on-dark" data-reveal-group>
         <div>
-          <h2 class="h-section" id="cta-title" data-reveal>${title}</h2>
-          <p class="lead" data-reveal>${text}</p>
+          <h2 class="h-section" id="cta-title" data-reveal>${esc(title)}</h2>
+          <p class="lead" data-reveal>${esc(text)}</p>
         </div>
         <div class="cta-actions" data-reveal>
           <a class="btn btn-accent" href="${sec.href}">${sec.label}</a>
@@ -104,12 +121,12 @@ function footer(p, active) {
           <img src="${p}assets/logo-yode-mark-white.png" width="152" height="171" alt="" loading="lazy">
           <span class="brand-text" aria-hidden="true"><span class="b1 wordmark">PT YASA OPTIMA DAYA</span><span class="b2 wordmark">ECOCLEAN</span><span class="b3 wordmark">YOUR OPTIMAL DAILY ECOCLEAN</span></span>
         </a>
-        <p>PT Yasa Optima Daya Ecoclean (YODE) menyediakan tenaga kebersihan dan layanan deep cleaning untuk bisnis, fasilitas kesehatan, dan fasilitas umum.</p>
+        <p>${esc(footerText)}</p>
       </div>
       <details class="f-col" open>
         <summary><h2>Layanan</h2><svg class="f-chev" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 3v10M3 8h10" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></summary>
         <ul>
-          ${products.map((x) => `<li><a href="${p}layanan/${x.slug}/"${cur('layanan:' + x.slug)}>${x.title}</a></li>`).join('\n          ')}
+          ${products.map((x) => `<li><a href="${p}layanan/${x.slug}/"${cur('layanan:' + x.slug)}>${esc(x.title)}</a></li>`).join('\n          ')}
         </ul>
       </details>
       <details class="f-col" open>
@@ -120,19 +137,17 @@ function footer(p, active) {
       </details>
       <details class="f-col f-contact" open>
         <summary><h2>Kontak</h2><svg class="f-chev" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 3v10M3 8h10" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></summary>
-        <!-- CATATAN INTERNAL: alamat dan kontak DUMMY (src/data/site.mjs), ganti dengan data asli PT YODE. -->
         <dl>
-          <div><dt>Telepon</dt><dd>${company.phone}</dd></div>
-          <div><dt>Email</dt><dd>${company.email}</dd></div>
-          <div><dt>Alamat</dt><dd>${company.address}</dd></div>
-          <div><dt>Jam kerja</dt><dd>${company.hours}</dd></div>
+          <div><dt>Telepon</dt><dd>${esc(company.phone)}</dd></div>
+          <div><dt>Email</dt><dd>${esc(company.email)}</dd></div>
+          <div><dt>Alamat</dt><dd>${esc(company.address)}</dd></div>
+          <div><dt>Jam kerja</dt><dd>${esc(company.hours)}</dd></div>
         </dl>
       </details>
     </div>
     <div class="f-bottom">
-      <span>&copy; <span data-year>2026</span> ${company.legal}. Hak cipta dilindungi.</span>
-      <!-- CATATAN INTERNAL: semua foto masih sementara dari Unsplash (Unsplash License). Ganti dengan foto asli PT YODE. -->
-      <span>${company.tagline}</span>
+      <span>&copy; <span data-year>2026</span> ${esc(company.legal)}. Hak cipta dilindungi.</span>
+      <span>${esc(company.tagline)}</span>
     </div>
   </div>
 </footer>`;
@@ -169,7 +184,7 @@ export function page({ depth = 0, active, title, description, body }) {
 <link rel="stylesheet" href="${p}assets/css/site.css">
 </head>
 <body${active === 'home' ? ' class="page-home"' : ''}>
-<!-- Dibuat oleh src/build.mjs. Jangan ubah file ini langsung: ubah sumber di folder src/, lalu jalankan node src/build.mjs -->
+<!-- Dibuat oleh src/build.mjs dari konten di content/ (dikelola lewat CMS: node cms/server.mjs). Jangan ubah file ini langsung. -->
 <a class="skip-link" href="#main">Langsung ke konten</a>
 
 ${header(p, active)}

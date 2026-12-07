@@ -1,8 +1,29 @@
 {
   "redirects": [
-    { "source": "/produk", "destination": "/layanan/", "permanent": true },
-    { "source": "/produk/", "destination": "/layanan/", "permanent": true },
-    { "source": "/produk/:slug/", "destination": "/layanan/:slug/", "permanent": true },
-    { "source": "/produk/:slug", "destination": "/layanan/:slug/", "permanent": true }
-  ]
+    {
+      "source": "/produk",
+      "destination": "/layanan/",
+      "permanent": true
+    },
+    {
+      "source": "/produk/",
+      "destination": "/layanan/",
+      "permanent": true
+    },
+    {
+      "source": "/produk/:slug/",
+      "destination": "/layanan/:slug/",
+      "permanent": true
+    },
+    {
+      "source": "/produk/:slug",
+      "destination": "/layanan/:slug/",
+      "permanent": true
+    }
+  ],
+  "git": {
+    "deploymentEnabled": {
+      "cms-draft": false
+    }
+  }
 }

@@ -1,0 +1,68 @@
+{
+  "seo": {
+    "title": "Layanan Kebersihan dan Task Management | PT YODE",
+    "description": "Layanan pembersihan PT YODE, didukung Task Management. Tujuh layanan kebersihan untuk fasilitas kesehatan, kantor, ruang produksi makanan dan minuman, serta fasilitas umum: penempatan petugas harian dan deep cleaning."
+  },
+  "hero": {
+    "title": "Layanan kebersihan untuk fasilitas Anda",
+    "lead": "Petugas terlatih di lokasi, pekerjaan yang tercatat, dan satu jalur komunikasi yang jelas.",
+    "buttonLabel": "Minta penawaran",
+    "image": {
+      "src": "1665541533090-e4ab62abe04f",
+      "alt": "",
+      "pos": "50% 55%"
+    }
+  },
+  "catalog": {
+    "title": "Layanan pembersihan",
+    "lead": "Dua bentuk kerja sama: petugas yang ditempatkan rutin di lokasi Anda, atau pembersihan menyeluruh per proyek."
+  },
+  "types": {
+    "tenaga": {
+      "name": "Penempatan tenaga kebersihan",
+      "short": "Tenaga kebersihan",
+      "text": "Petugas bekerja rutin di lokasi Anda sesuai jadwal dan shift yang disepakati. Untuk kebersihan harian yang konsisten."
+    },
+    "deep": {
+      "name": "General cleaning dan deep cleaning",
+      "short": "General / deep cleaning",
+      "text": "Pembersihan menyeluruh per proyek, sekali atau berkala. Untuk area setelah renovasi atau yang butuh pembersihan mendalam."
+    }
+  },
+  "tms": {
+    "title": "Task Management",
+    "lead": "Task Management System PT YODE menjadwalkan, memantau, dan mencatat setiap tugas kebersihan di lokasi Anda.",
+    "points": [
+      "Jadwal tugas disusun per area dan per shift",
+      "Anda bisa melihat area mana yang sudah dikerjakan, kapan, dan oleh siapa",
+      "Permintaan tambahan dicatat sebagai tugas baru, lalu dipantau sampai selesai"
+    ],
+    "image": {
+      "src": "1754548930574-6a995e5eb5a7",
+      "alt": "Tangan mencentang daftar tugas di layar tablet dengan stylus",
+      "pos": "50% 45%"
+    }
+  },
+  "cta": {
+    "title": "Belum yakin layanan mana yang cocok?",
+    "text": "Ceritakan fasilitas Anda kepada tim kami. Kami bantu memilih bentuk layanan dan jadwal yang sesuai.",
+    "buttonLabel": "Minta penawaran tertulis"
+  },
+  "detail": {
+    "buttonLabel": "Minta penawaran",
+    "monitoring": "Task Management System",
+    "scopeTitle": "Ruang lingkup pekerjaan",
+    "galleryTitle": "Galeri pekerjaan",
+    "beforeAfterTitle": "Sebelum dan sesudah",
+    "galleryNote": "Foto ilustrasi, akan diganti dokumentasi pekerjaan tim YODE.",
+    "standardsTitle": "Cara kami menjalankannya",
+    "standardsLead": "Tiga kebiasaan kerja yang membuat hasil tetap sama dari hari ke hari.",
+    "faqTitle": "Pertanyaan tentang layanan ini",
+    "relatedTitle": "Layanan terkait",
+    "cta": {
+      "title": "Butuh rencana kerja untuk fasilitas Anda?",
+      "text": "Ceritakan jenis tempat, luas area, dan jadwal yang Anda butuhkan. Kami siapkan rencana kerja dan penawaran tertulis.",
+      "buttonLabel": "Minta penawaran tertulis"
+    }
+  }
+}

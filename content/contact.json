@@ -1,0 +1,56 @@
+{
+  "seo": {
+    "title": "Kontak & Permintaan Penawaran | PT YODE",
+    "description": "Hubungi PT Yasa Optima Daya Ecoclean (YODE) untuk konsultasi dan penawaran layanan kebersihan: telepon, WhatsApp, email, atau formulir permintaan penawaran."
+  },
+  "hero": {
+    "title": "Hubungi tim YODE",
+    "lead": "Isi formulir untuk penawaran tertulis, atau hubungi kami langsung pada jam kerja.",
+    "image": {
+      "src": "1759038086403-c607d67bb245",
+      "alt": "",
+      "pos": "50% 50%"
+    }
+  },
+  "intro": {
+    "title": "Bicarakan kebutuhan fasilitas Anda",
+    "lead": "Kami membalas pada hari kerja. Untuk pertanyaan singkat, telepon atau WhatsApp paling cepat."
+  },
+  "nextSteps": {
+    "title": "Setelah Anda mengirim permintaan",
+    "steps": [
+      "Tim kami menghubungi Anda pada hari kerja untuk memahami kebutuhan.",
+      "Bila perlu, kami meninjau lokasi untuk memetakan area dan jadwal.",
+      "Anda menerima rencana kerja dan penawaran tertulis."
+    ]
+  },
+  "form": {
+    "title": "Minta penawaran",
+    "note": "Semua kolom wajib diisi kecuali yang bertanda opsional. Kami membalas pada hari kerja.",
+    "areaOptions": [
+      "Di bawah 500 m²",
+      "500 sampai 2.000 m²",
+      "2.000 sampai 5.000 m²",
+      "Di atas 5.000 m²",
+      "Belum tahu"
+    ],
+    "messagePlaceholder": "Contoh: klinik 2 lantai, butuh 3 petugas shift pagi mulai bulan depan",
+    "submitLabel": "Kirim permintaan",
+    "privacyNote": "Data Anda hanya dipakai untuk menghubungi Anda terkait permintaan ini."
+  },
+  "map": {
+    "title": "Lokasi kantor",
+    "lead": "Kunjungan ke kantor sebaiknya dijadwalkan lebih dulu lewat telepon atau WhatsApp.",
+    "cardTitle": "Kantor PT YODE",
+    "buttonLabel": "Petunjuk arah"
+  },
+  "faq": {
+    "title": "Sebelum menghubungi kami",
+    "lead": "Tiga hal yang paling sering ditanyakan tentang penawaran.",
+    "questions": [
+      "cara-penawaran",
+      "informasi",
+      "biaya"
+    ]
+  }
+}

@@ -1,0 +1,6 @@
+# CMS: draf dan preview lokal (tidak ikut ke repo)
+cms/.draft/
+cms/.preview/
+.DS_Store
+cms/dist/
+cms/_site/

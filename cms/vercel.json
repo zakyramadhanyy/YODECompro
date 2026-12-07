@@ -1,0 +1,26 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "buildCommand": "node vercel-prepare.mjs",
+  "outputDirectory": "dist",
+  "functions": {
+    "api/cms.mjs": { "includeFiles": "_site/**", "maxDuration": 60 }
+  },
+  "redirects": [
+    { "source": "/", "destination": "/admin/", "permanent": false }
+  ],
+  "rewrites": [
+    { "source": "/api/:path*", "destination": "/api/cms?__p=/api/:path*" },
+    { "source": "/preview", "destination": "/api/cms?__p=/preview/" },
+    { "source": "/preview/:path*", "destination": "/api/cms?__p=/preview/:path*" },
+    { "source": "/assets/uploads/:path*", "destination": "/api/cms?__p=/assets/uploads/:path*" }
+  ],
+  "headers": [
+    { "source": "/(.*)", "headers": [
+      { "key": "X-Robots-Tag", "value": "noindex, nofollow" },
+      { "key": "X-Frame-Options", "value": "SAMEORIGIN" },
+      { "key": "Referrer-Policy", "value": "same-origin" }
+    ] }
+  ],
+  "git": { "deploymentEnabled": { "cms-draft": false } }
+}

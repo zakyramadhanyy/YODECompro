@@ -23,7 +23,7 @@
 <link rel="stylesheet" href="../assets/css/site.css">
 </head>
 <body>
-<!-- Dibuat oleh src/build.mjs. Jangan ubah file ini langsung: ubah sumber di folder src/, lalu jalankan node src/build.mjs -->
+<!-- Dibuat oleh src/build.mjs dari konten di content/ (dikelola lewat CMS: node cms/server.mjs). Jangan ubah file ini langsung. -->
 <a class="skip-link" href="#main">Langsung ke konten</a>
 
 <header class="site-header" id="top">
@@ -57,8 +57,7 @@
 <main id="main" tabindex="-1">
 
   <section class="ar-hero faq-hero on-dark" aria-labelledby="faq-title">
-    <!-- Foto sementara (Unsplash License). Ganti dengan foto tim YODE. -->
-    <figure class="ar-hero-media" data-hero="media"><img src="https://images.unsplash.com/photo-1785381523158-86cbb796ef2b?auto=format&fit=crop&w=1920&h=1080&q=70" srcset="https://images.unsplash.com/photo-1785381523158-86cbb796ef2b?auto=format&fit=crop&w=960&h=540&q=70 960w, https://images.unsplash.com/photo-1785381523158-86cbb796ef2b?auto=format&fit=crop&w=1920&h=1080&q=70 1920w, https://images.unsplash.com/photo-1785381523158-86cbb796ef2b?auto=format&fit=crop&w=2880&h=1620&q=70 2880w" sizes="100vw" width="1920" height="1080" fetchpriority="high" alt="" style="object-position: 50% 50%"></figure>
+    <figure class="ar-hero-media" data-hero="media"><img src="https://images.unsplash.com/photo-1785381523158-86cbb796ef2b?auto=format&amp;fit=crop&amp;w=1920&amp;h=1080&amp;q=70" srcset="https://images.unsplash.com/photo-1785381523158-86cbb796ef2b?auto=format&fit=crop&w=960&h=540&q=70 960w, https://images.unsplash.com/photo-1785381523158-86cbb796ef2b?auto=format&fit=crop&w=1920&h=1080&q=70 1920w, https://images.unsplash.com/photo-1785381523158-86cbb796ef2b?auto=format&fit=crop&w=2880&h=1620&q=70 2880w" sizes="100vw" width="1920" height="1080" fetchpriority="high" alt="" style="object-position: 50% 50%"></figure>
     <div class="container ar-hero-inner">
       <nav class="crumbs" aria-label="Breadcrumb"><ol>
     <li><a href="../">Beranda</a></li>
@@ -76,9 +75,9 @@
       <h2 id="faq-nav-title">Kategori</h2>
       <ol>
         <li><a href="#layanan"><span>Layanan</span><span class="n">4</span></a></li>
-        <li><a href="#penawaran"><span>Penawaran & biaya</span><span class="n">4</span></a></li>
-        <li><a href="#petugas"><span>Petugas & standar kerja</span><span class="n">3</span></a></li>
-        <li><a href="#pemantauan"><span>Jadwal & pemantauan</span><span class="n">4</span></a></li>
+        <li><a href="#penawaran"><span>Penawaran &amp; biaya</span><span class="n">4</span></a></li>
+        <li><a href="#petugas"><span>Petugas &amp; standar kerja</span><span class="n">3</span></a></li>
+        <li><a href="#pemantauan"><span>Jadwal &amp; pemantauan</span><span class="n">4</span></a></li>
       </ol>
     </nav>
     <div class="faq-groups">
@@ -112,7 +111,7 @@
 </div></div>
       </section>
       <section class="faq-group" id="penawaran" aria-labelledby="penawaran-title" data-reveal-group>
-        <h2 id="penawaran-title" data-reveal>Penawaran & biaya</h2>
+        <h2 id="penawaran-title" data-reveal>Penawaran &amp; biaya</h2>
         <div data-reveal><div class="acc">
   <details id="cara-penawaran">
     <summary><span>Bagaimana cara mendapatkan penawaran?</span><span class="chev"><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M7 1v12M1 7h12" fill="none" stroke="currentColor" stroke-width="2"/></svg></span></summary>
@@ -133,7 +132,7 @@
 </div></div>
       </section>
       <section class="faq-group" id="petugas" aria-labelledby="petugas-title" data-reveal-group>
-        <h2 id="petugas-title" data-reveal>Petugas & standar kerja</h2>
+        <h2 id="petugas-title" data-reveal>Petugas &amp; standar kerja</h2>
         <div data-reveal><div class="acc">
   <details id="pelatihan">
     <summary><span>Apakah petugas sudah terlatih?</span><span class="chev"><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M7 1v12M1 7h12" fill="none" stroke="currentColor" stroke-width="2"/></svg></span></summary>
@@ -150,7 +149,7 @@
 </div></div>
       </section>
       <section class="faq-group" id="pemantauan" aria-labelledby="pemantauan-title" data-reveal-group>
-        <h2 id="pemantauan-title" data-reveal>Jadwal & pemantauan</h2>
+        <h2 id="pemantauan-title" data-reveal>Jadwal &amp; pemantauan</h2>
         <div data-reveal><div class="acc">
   <details id="tms">
     <summary><span>Bagaimana saya memantau pekerjaan petugas?</span><span class="chev"><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M7 1v12M1 7h12" fill="none" stroke="currentColor" stroke-width="2"/></svg></span></summary>
@@ -210,10 +209,10 @@
         <ul>
           <li><a href="../layanan/tenaga-kebersihan-fasilitas-kesehatan/">Tenaga kebersihan fasilitas pelayanan kesehatan</a></li>
           <li><a href="../layanan/tenaga-kebersihan-ruang-kerja-komersial/">Tenaga kebersihan ruang kerja komersial harian</a></li>
-          <li><a href="../layanan/tenaga-kebersihan-ruang-produksi-makanan-minuman/">Tenaga kebersihan ruang produksi makanan & minuman</a></li>
+          <li><a href="../layanan/tenaga-kebersihan-ruang-produksi-makanan-minuman/">Tenaga kebersihan ruang produksi makanan &amp; minuman</a></li>
           <li><a href="../layanan/tenaga-kebersihan-fasilitas-umum/">Tenaga kebersihan fasilitas umum</a></li>
           <li><a href="../layanan/deep-cleaning-pasca-renovasi/">Deep cleaning bangunan setelah renovasi</a></li>
-          <li><a href="../layanan/deep-cleaning-ruang-produksi-makanan-minuman/">Deep cleaning ruang produksi makanan & minuman</a></li>
+          <li><a href="../layanan/deep-cleaning-ruang-produksi-makanan-minuman/">Deep cleaning ruang produksi makanan &amp; minuman</a></li>
           <li><a href="../layanan/deep-cleaning-fasilitas-umum/">Deep cleaning fasilitas umum</a></li>
         </ul>
       </details>
@@ -229,7 +228,6 @@
       </details>
       <details class="f-col f-contact" open>
         <summary><h2>Kontak</h2><svg class="f-chev" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 3v10M3 8h10" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></summary>
-        <!-- CATATAN INTERNAL: alamat dan kontak DUMMY (src/data/site.mjs), ganti dengan data asli PT YODE. -->
         <dl>
           <div><dt>Telepon</dt><dd>(021) 5550 1290</dd></div>
           <div><dt>Email</dt><dd>halo@yode.co.id</dd></div>
@@ -240,7 +238,6 @@
     </div>
     <div class="f-bottom">
       <span>&copy; <span data-year>2026</span> PT Yasa Optima Daya Ecoclean. Hak cipta dilindungi.</span>
-      <!-- CATATAN INTERNAL: semua foto masih sementara dari Unsplash (Unsplash License). Ganti dengan foto asli PT YODE. -->
       <span>Your Optimal Daily Ecoclean</span>
     </div>
   </div>

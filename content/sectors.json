@@ -1,0 +1,114 @@
+{
+  "items": [
+    {
+      "key": "education",
+      "name": "Education",
+      "sub": "Sekolah dan kampus",
+      "image": {
+        "src": "1757192420329-39acf20a12b8",
+        "alt": "Ruang kelas kosong dengan deretan kursi dan cahaya sore dari jendela",
+        "pos": ""
+      },
+      "homeTitle": "Ruang belajar siap dipakai setiap pagi",
+      "homeText": "Ruang kelas, koridor, toilet, dan area bersama dibersihkan di luar jam belajar, sehingga kegiatan siswa dan staf tidak terganggu.",
+      "services": [
+        "tenaga-kebersihan-fasilitas-umum",
+        "deep-cleaning-fasilitas-umum",
+        "deep-cleaning-pasca-renovasi"
+      ],
+      "ctaLabel": "Diskusikan kebutuhan sekolah Anda",
+      "waMessage": "Halo YODE, saya ingin mendiskusikan kebutuhan kebersihan untuk sekolah kami."
+    },
+    {
+      "key": "medical",
+      "name": "Medical",
+      "sub": "Klinik dan fasilitas kesehatan",
+      "image": {
+        "src": "1665541533090-e4ab62abe04f",
+        "alt": "Koridor rumah sakit putih yang bersih dengan lampu langit-langit",
+        "pos": ""
+      },
+      "homeTitle": "Area pasien dengan prosedur yang ketat",
+      "homeText": "Ruang tunggu, ruang periksa, koridor, dan toilet di fasilitas kesehatan dikerjakan dengan prosedur dan alat pelindung yang sesuai standar area medis.",
+      "services": [
+        "tenaga-kebersihan-fasilitas-kesehatan",
+        "deep-cleaning-pasca-renovasi"
+      ],
+      "ctaLabel": "Diskusikan kebutuhan fasilitas kesehatan Anda",
+      "waMessage": "Halo YODE, saya ingin mendiskusikan kebutuhan kebersihan untuk fasilitas kesehatan kami."
+    },
+    {
+      "key": "hospitality",
+      "name": "Hospitality",
+      "sub": "Hotel, restoran, dapur produksi",
+      "image": {
+        "src": "1759038086403-c607d67bb245",
+        "alt": "Lobi hotel modern dengan dinding kayu melengkung dan area lounge",
+        "pos": ""
+      },
+      "homeTitle": "Dari lobi tamu sampai dapur produksi",
+      "homeText": "Area publik hotel dan restoran tetap rapi sepanjang hari, sementara ruang pengolahan makanan dan minuman dibersihkan sesuai kebutuhan higienitas produksi.",
+      "services": [
+        "tenaga-kebersihan-ruang-produksi-makanan-minuman",
+        "deep-cleaning-ruang-produksi-makanan-minuman",
+        "deep-cleaning-fasilitas-umum"
+      ],
+      "ctaLabel": "Diskusikan kebutuhan hotel atau restoran Anda",
+      "waMessage": "Halo YODE, saya ingin mendiskusikan kebutuhan kebersihan untuk hotel atau restoran kami."
+    },
+    {
+      "key": "fitness",
+      "name": "Fitness",
+      "sub": "Gym, pilates, dan sejenisnya",
+      "image": {
+        "src": "1540496905036-5937c10647cc",
+        "alt": "Ruang gym terang dengan sepeda statis dan rak beban",
+        "pos": ""
+      },
+      "homeTitle": "Alat dan ruang ganti yang tetap nyaman di jam ramai",
+      "homeText": "Lantai latihan, alat, ruang ganti, dan shower di gym, studio pilates, dan fasilitas sejenis. Titik yang paling sering disentuh member mendapat perhatian lebih.",
+      "services": [
+        "tenaga-kebersihan-fasilitas-umum",
+        "deep-cleaning-fasilitas-umum"
+      ],
+      "ctaLabel": "Diskusikan kebutuhan studio Anda",
+      "waMessage": "Halo YODE, saya ingin mendiskusikan kebutuhan kebersihan untuk studio kami."
+    },
+    {
+      "key": "theater",
+      "name": "Theater",
+      "sub": "Gedung pertunjukan dan bioskop",
+      "image": {
+        "src": "1791334575530-678c9f4e2fba",
+        "alt": "Deretan kursi penonton merah di auditorium modern bertingkat",
+        "pos": ""
+      },
+      "homeTitle": "Siap sebelum pintu dibuka kembali",
+      "homeText": "Kursi penonton, lobi, dan toilet dibersihkan di antara jadwal pertunjukan, menyesuaikan waktu jeda yang sering kali singkat.",
+      "services": [
+        "tenaga-kebersihan-fasilitas-umum",
+        "deep-cleaning-fasilitas-umum"
+      ],
+      "ctaLabel": "Diskusikan kebutuhan gedung Anda",
+      "waMessage": "Halo YODE, saya ingin mendiskusikan kebutuhan kebersihan untuk gedung pertunjukan kami."
+    },
+    {
+      "key": "office",
+      "name": "Office",
+      "sub": "Ruang kerja komersial",
+      "image": {
+        "src": "1785381523158-86cbb796ef2b",
+        "alt": "Ruang kantor terbuka dengan deretan meja dan kursi kerja",
+        "pos": ""
+      },
+      "homeTitle": "Ruang kerja rapi sebelum jam kantor dimulai",
+      "homeText": "Meja kerja, pantry, ruang rapat, dan toilet dirawat setiap hari. Saat kantor selesai direnovasi, tim kami membersihkan debu konstruksi sampai ruang siap ditempati.",
+      "services": [
+        "tenaga-kebersihan-ruang-kerja-komersial",
+        "deep-cleaning-pasca-renovasi"
+      ],
+      "ctaLabel": "Diskusikan kebutuhan kantor Anda",
+      "waMessage": "Halo YODE, saya ingin mendiskusikan kebutuhan kebersihan untuk kantor kami."
+    }
+  ]
+}

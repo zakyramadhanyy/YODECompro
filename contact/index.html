@@ -23,7 +23,7 @@
 <link rel="stylesheet" href="../assets/css/site.css">
 </head>
 <body>
-<!-- Dibuat oleh src/build.mjs. Jangan ubah file ini langsung: ubah sumber di folder src/, lalu jalankan node src/build.mjs -->
+<!-- Dibuat oleh src/build.mjs dari konten di content/ (dikelola lewat CMS: node cms/server.mjs). Jangan ubah file ini langsung. -->
 <a class="skip-link" href="#main">Langsung ke konten</a>
 
 <header class="site-header" id="top">
@@ -57,8 +57,7 @@
 <main id="main" tabindex="-1">
 
   <section class="ar-hero on-dark" aria-labelledby="contact-title">
-    <!-- Foto sementara (Unsplash License). Ganti dengan foto kantor atau tim PT YODE. -->
-    <figure class="ar-hero-media" data-hero="media"><img src="https://images.unsplash.com/photo-1759038086403-c607d67bb245?auto=format&fit=crop&w=1920&h=1080&q=70" srcset="https://images.unsplash.com/photo-1759038086403-c607d67bb245?auto=format&fit=crop&w=960&h=540&q=70 960w, https://images.unsplash.com/photo-1759038086403-c607d67bb245?auto=format&fit=crop&w=1920&h=1080&q=70 1920w, https://images.unsplash.com/photo-1759038086403-c607d67bb245?auto=format&fit=crop&w=2880&h=1620&q=70 2880w" sizes="100vw" width="1920" height="1080" fetchpriority="high" alt="" style="object-position: 50% 50%"></figure>
+    <figure class="ar-hero-media" data-hero="media"><img src="https://images.unsplash.com/photo-1759038086403-c607d67bb245?auto=format&amp;fit=crop&amp;w=1920&amp;h=1080&amp;q=70" srcset="https://images.unsplash.com/photo-1759038086403-c607d67bb245?auto=format&fit=crop&w=960&h=540&q=70 960w, https://images.unsplash.com/photo-1759038086403-c607d67bb245?auto=format&fit=crop&w=1920&h=1080&q=70 1920w, https://images.unsplash.com/photo-1759038086403-c607d67bb245?auto=format&fit=crop&w=2880&h=1620&q=70 2880w" sizes="100vw" width="1920" height="1080" fetchpriority="high" alt="" style="object-position: 50% 50%"></figure>
     <div class="container ar-hero-inner">
       <nav class="crumbs" aria-label="Breadcrumb"><ol>
     <li><a href="../">Beranda</a></li>
@@ -76,8 +75,6 @@
       <div class="contact-copy" data-reveal-group>
         <h2 class="h-section" data-reveal>Bicarakan kebutuhan fasilitas Anda</h2>
         <p class="lead" data-reveal>Kami membalas pada hari kerja. Untuk pertanyaan singkat, telepon atau WhatsApp paling cepat.</p>
-        <!-- CATATAN INTERNAL: kontak DUMMY (src/data/site.mjs). Sengaja teks biasa (bukan tel:/mailto:) supaya tidak
-             menghubungi pihak lain. Setelah diganti kontak asli, jadikan tautan tel:, https://wa.me/, dan mailto:. -->
         <dl class="channels" data-reveal>
           <div><span class="ch-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.3 1.8.6 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.5 2.7.6a2 2 0 0 1 1.7 2z"/></svg></span><dt>Telepon</dt><dd>(021) 5550 1290</dd></div>
           <div><span class="ch-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.3 7.5L3 21l2-5.6A8.4 8.4 0 1 1 21 11.5z"/></svg></span><dt>WhatsApp</dt><dd>+62 811 5550 1290</dd></div>
@@ -145,10 +142,10 @@
                 <option value="">Pilih layanan</option>
                 <option value="tenaga-kebersihan-fasilitas-kesehatan">Tenaga kebersihan fasilitas pelayanan kesehatan</option>
                 <option value="tenaga-kebersihan-ruang-kerja-komersial">Tenaga kebersihan ruang kerja komersial harian</option>
-                <option value="tenaga-kebersihan-ruang-produksi-makanan-minuman">Tenaga kebersihan ruang produksi makanan & minuman</option>
+                <option value="tenaga-kebersihan-ruang-produksi-makanan-minuman">Tenaga kebersihan ruang produksi makanan &amp; minuman</option>
                 <option value="tenaga-kebersihan-fasilitas-umum">Tenaga kebersihan fasilitas umum</option>
                 <option value="deep-cleaning-pasca-renovasi">Deep cleaning bangunan setelah renovasi</option>
-                <option value="deep-cleaning-ruang-produksi-makanan-minuman">Deep cleaning ruang produksi makanan & minuman</option>
+                <option value="deep-cleaning-ruang-produksi-makanan-minuman">Deep cleaning ruang produksi makanan &amp; minuman</option>
                 <option value="deep-cleaning-fasilitas-umum">Deep cleaning fasilitas umum</option>
                 <option value="belum-yakin">Belum yakin, butuh saran</option>
               </select>
@@ -191,8 +188,6 @@
         <h2 class="h-section" id="map-title" data-reveal>Lokasi kantor</h2>
         <p class="lead" data-reveal>Kunjungan ke kantor sebaiknya dijadwalkan lebih dulu lewat telepon atau WhatsApp.</p>
       </div>
-      <!-- CATATAN INTERNAL: alamat DUMMY, jadi titik peta hanya perkiraan. Setelah alamat asli tersedia,
-           ganti company.address di src/data/site.mjs; peta dan tautan petunjuk arah ikut berubah. -->
       <div class="map-frame cut" data-reveal>
         <iframe title="Peta lokasi kantor PT YODE" src="https://www.google.com/maps?q=Kebayoran%20Baru%2C%20Jakarta%20Selatan&amp;z=15&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
         <aside class="map-card" aria-label="Alamat kantor">
@@ -247,10 +242,10 @@
         <ul>
           <li><a href="../layanan/tenaga-kebersihan-fasilitas-kesehatan/">Tenaga kebersihan fasilitas pelayanan kesehatan</a></li>
           <li><a href="../layanan/tenaga-kebersihan-ruang-kerja-komersial/">Tenaga kebersihan ruang kerja komersial harian</a></li>
-          <li><a href="../layanan/tenaga-kebersihan-ruang-produksi-makanan-minuman/">Tenaga kebersihan ruang produksi makanan & minuman</a></li>
+          <li><a href="../layanan/tenaga-kebersihan-ruang-produksi-makanan-minuman/">Tenaga kebersihan ruang produksi makanan &amp; minuman</a></li>
           <li><a href="../layanan/tenaga-kebersihan-fasilitas-umum/">Tenaga kebersihan fasilitas umum</a></li>
           <li><a href="../layanan/deep-cleaning-pasca-renovasi/">Deep cleaning bangunan setelah renovasi</a></li>
-          <li><a href="../layanan/deep-cleaning-ruang-produksi-makanan-minuman/">Deep cleaning ruang produksi makanan & minuman</a></li>
+          <li><a href="../layanan/deep-cleaning-ruang-produksi-makanan-minuman/">Deep cleaning ruang produksi makanan &amp; minuman</a></li>
           <li><a href="../layanan/deep-cleaning-fasilitas-umum/">Deep cleaning fasilitas umum</a></li>
         </ul>
       </details>
@@ -266,7 +261,6 @@
       </details>
       <details class="f-col f-contact" open>
         <summary><h2>Kontak</h2><svg class="f-chev" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 3v10M3 8h10" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></summary>
-        <!-- CATATAN INTERNAL: alamat dan kontak DUMMY (src/data/site.mjs), ganti dengan data asli PT YODE. -->
         <dl>
           <div><dt>Telepon</dt><dd>(021) 5550 1290</dd></div>
           <div><dt>Email</dt><dd>halo@yode.co.id</dd></div>
@@ -277,7 +271,6 @@
     </div>
     <div class="f-bottom">
       <span>&copy; <span data-year>2026</span> PT Yasa Optima Daya Ecoclean. Hak cipta dilindungi.</span>
-      <!-- CATATAN INTERNAL: semua foto masih sementara dari Unsplash (Unsplash License). Ganti dengan foto asli PT YODE. -->
       <span>Your Optimal Daily Ecoclean</span>
     </div>
   </div>

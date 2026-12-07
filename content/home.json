@@ -1,0 +1,115 @@
+{
+  "seo": {
+    "title": "PT Yasa Optima Daya Ecoclean (YODE) | Jasa Kebersihan Profesional untuk Bisnis",
+    "description": "PT Yasa Optima Daya Ecoclean (YODE) menyediakan tenaga kebersihan harian dan deep cleaning untuk fasilitas kesehatan, ruang kerja, ruang produksi makanan dan minuman, serta fasilitas umum."
+  },
+  "hero": {
+    "title": "Kebersihan Modern dengan Tenaga Ahli Bersertifikat",
+    "lead": "Tenaga kebersihan harian dan deep cleaning untuk fasilitas kesehatan, ruang kerja komersial, area produksi F&B, dan fasilitas umum.",
+    "image": {
+      "src": "1603712725038-e9334ae8f39f",
+      "alt": "",
+      "pos": ""
+    },
+    "buttonLabel": "Minta penawaran",
+    "buttonLink": "contact/",
+    "linkLabel": "Lihat sektor yang kami layani",
+    "card": {
+      "show": true,
+      "title": "Setiap tugas tercatat di Task Management System kami",
+      "image": {
+        "src": "1627905646269-7f034dcc5738",
+        "alt": "",
+        "pos": ""
+      },
+      "link": "layanan/#task-management"
+    }
+  },
+  "stats": [
+    {
+      "value": 10,
+      "suffix": "+",
+      "label": "Tahun pengalaman"
+    },
+    {
+      "value": 500,
+      "suffix": "+",
+      "label": "Klien bisnis"
+    },
+    {
+      "value": 100,
+      "suffix": "+",
+      "label": "Staf kebersihan"
+    },
+    {
+      "value": 800,
+      "suffix": "+",
+      "label": "Ruang ditangani"
+    }
+  ],
+  "workplaces": {
+    "title": "Enam jenis tempat kerja, standar kebersihan yang sama tinggi",
+    "servicesLabel": "Layanan yang relevan"
+  },
+  "advantages": {
+    "title": "Hasil yang konsisten datang dari cara kerja yang tercatat",
+    "image": {
+      "src": "1437326300822-01d8f13c024f",
+      "alt": "Petugas kebersihan mengepel lantai koridor putih yang luas",
+      "pos": ""
+    },
+    "featured": {
+      "title": "Task Management System PT YODE",
+      "text": "Sistem kerja internal kami untuk menjadwalkan, memantau, dan melaporkan pekerjaan kebersihan di setiap lokasi. Anda tahu area mana yang sudah dikerjakan, kapan, dan oleh siapa."
+    },
+    "items": [
+      {
+        "title": "Ahli bersertifikat",
+        "text": "Tenaga kebersihan kami terlatih dan bersertifikat, dibekali prosedur kerja untuk tiap jenis fasilitas."
+      },
+      {
+        "title": "Produk ramah lingkungan",
+        "text": "Produk pembersih yang lebih aman bagi penghuni ruangan dan lingkungan, tanpa mengorbankan hasil."
+      },
+      {
+        "title": "Perhatian terhadap detail",
+        "text": "Sudut, sela, dan titik yang sering disentuh masuk daftar periksa, bukan dikerjakan kalau sempat."
+      }
+    ]
+  },
+  "testimonials": {
+    "title": "Kata mereka yang mempercayakan fasilitasnya kepada kami",
+    "lead": "Pengelola klinik, kantor, dan studio kebugaran berbagi pengalaman bekerja bersama tim YODE.",
+    "items": [
+      {
+        "quote": "Jadwal pembersihan di area klinik selalu tepat waktu, dan laporan hariannya membuat kami tidak perlu mengecek ruangan satu per satu.",
+        "name": "Andini P.",
+        "role": "Facility Manager, Klinik Pratama",
+        "status": "published"
+      },
+      {
+        "quote": "Pantry dan ruang rapat selalu siap sebelum jam kerja. Tim YODE juga cepat menyesuaikan saat kantor kami pindah lantai.",
+        "name": "Bayu R.",
+        "role": "General Affairs, Perusahaan Logistik",
+        "status": "published"
+      },
+      {
+        "quote": "Area alat dan ruang ganti tetap bersih di jam ramai. Keluhan member soal kebersihan jauh berkurang.",
+        "name": "Citra M.",
+        "role": "Pemilik, Studio Pilates",
+        "status": "published"
+      }
+    ]
+  },
+  "articles": {
+    "title": "Panduan praktis merawat fasilitas",
+    "lead": "Catatan dari lapangan tentang standar kebersihan, pemilihan produk, dan perawatan ruang.",
+    "buttonLabel": "Lihat semua artikel"
+  },
+  "cta": {
+    "title": "Ada kebutuhan kebersihan di fasilitas Anda?",
+    "lead": "Chat tim YODE. Ceritakan jenis tempat, luas area, dan jadwalnya, kami bantu susun rencana kerjanya.",
+    "buttonLabel": "Chat YODE di WhatsApp",
+    "waMessage": "Halo YODE, saya ingin berkonsultasi tentang kebutuhan kebersihan di fasilitas kami."
+  }
+}

@@ -1,0 +1,270 @@
+{
+  "page": {
+    "seo": {
+      "title": "Artikel: Panduan Merawat Fasilitas | PT YODE",
+      "description": "Panduan praktis dari PT YODE tentang standar kebersihan, pemilihan produk, dan perawatan fasilitas kesehatan, kantor, ruang produksi, dan fasilitas umum."
+    },
+    "hero": {
+      "title": "Panduan praktis merawat fasilitas",
+      "lead": "Catatan dari lapangan tentang standar kebersihan, pemilihan produk, dan perawatan ruang.",
+      "image": {
+        "src": "1754548930515-ac7eb978280d",
+        "alt": "",
+        "pos": "62% 50%"
+      }
+    },
+    "cta": {
+      "title": "Punya pertanyaan tentang fasilitas Anda?",
+      "text": "Artikel memberi gambaran umum. Untuk kondisi fasilitas Anda, bicarakan langsung dengan tim kami.",
+      "buttonLabel": "Minta penawaran tertulis"
+    },
+    "detailCta": {
+      "title": "Butuh rencana kebersihan untuk fasilitas Anda?",
+      "text": "Ceritakan jenis tempat, luas area, dan jadwal yang Anda butuhkan. Kami susun rencana kerja dan penawaran tertulis.",
+      "buttonLabel": "Minta penawaran tertulis"
+    }
+  },
+  "items": [
+    {
+      "slug": "checklist-kebersihan-area-klinik",
+      "status": "published",
+      "date": "2026-11-27",
+      "category": "Fasilitas kesehatan",
+      "title": "Checklist kebersihan area klinik yang perlu dicek setiap pergantian shift",
+      "excerpt": "Titik sentuh, urutan pembersihan dari area bersih ke area kotor, dan cara mencatatnya agar mudah diaudit.",
+      "image": {
+        "src": "1585421514284-efb74c2b69ba",
+        "alt": "Tangan bersarung tangan biru menyemprot dan mengelap permukaan meja putih",
+        "pos": "50% 50%"
+      },
+      "service": "tenaga-kebersihan-fasilitas-kesehatan",
+      "sections": [
+        {
+          "id": "mengapa-shift",
+          "title": "Mengapa pergantian shift jadi titik penting",
+          "body": "<p>Klinik jarang benar-benar kosong. Pasien datang bergantian, ruang periksa dipakai berulang kali, dan toilet dipakai lebih sering dari ruangan lain. Pergantian shift adalah satu-satunya jeda alami untuk memastikan semua area kembali ke kondisi standar sebelum beban kerja berikutnya dimulai.</p>\n<p>Tanpa daftar periksa, petugas cenderung membersihkan yang terlihat kotor saja. Padahal risiko terbesar justru ada di permukaan yang tampak bersih tetapi disentuh puluhan orang.</p>"
+        },
+        {
+          "id": "titik-sentuh",
+          "title": "Titik sentuh yang wajib dicek",
+          "body": "<p>Mulailah dari permukaan yang paling sering disentuh pasien dan staf:</p>\n<ul>\n<li>Gagang pintu, plat dorong pintu, dan tombol lift</li>\n<li>Meja pendaftaran, pena, dan mesin antrean</li>\n<li>Sandaran tangan kursi ruang tunggu</li>\n<li>Keran, dispenser sabun, dan tombol flush toilet</li>\n<li>Saklar lampu di ruang periksa dan toilet</li>\n</ul>\n<p>Daftar ini sebaiknya ditempel di troli petugas atau tersedia di ponsel, bukan hanya disimpan di kantor.</p>"
+        },
+        {
+          "id": "urutan-kerja",
+          "title": "Urutan kerja: dari area bersih ke area kotor",
+          "body": "<p>Urutan sama pentingnya dengan isi daftar periksa. Kain yang sudah dipakai di toilet tidak boleh kembali ke ruang periksa. Urutan yang umum dipakai:</p>\n<ol>\n<li>Ruang periksa dan ruang tindakan</li>\n<li>Ruang tunggu dan meja layanan</li>\n<li>Koridor, lift, dan tangga</li>\n<li>Toilet dan area kotor</li>\n</ol>\n<p>Di setiap ruangan, kerjakan dari atas ke bawah: permukaan tinggi lebih dulu, lantai paling akhir. Membedakan warna lap dan mop per area membantu petugas baru mengikuti aturan ini tanpa harus menghafal.</p>"
+        },
+        {
+          "id": "toilet-ruang-tunggu",
+          "title": "Ruang tunggu dan toilet pasien",
+          "body": "<p>Dua area ini paling menentukan kesan pasien. Ruang tunggu perlu dicek beberapa kali dalam satu shift, terutama di jam praktik tersibuk. Toilet pasien sebaiknya punya jadwal cek tetap, misalnya setiap jam, ditambah pengecekan setelah ada laporan.</p>\n<p>Pastikan perlengkapan seperti sabun, tisu, dan kantong sampah selalu terisi. Toilet yang bersih tetapi kehabisan sabun tetap dinilai kotor.</p>"
+        },
+        {
+          "id": "mencatat",
+          "title": "Mencatat agar mudah diaudit",
+          "body": "<p>Catatan kebersihan menjawab dua pertanyaan: area mana yang sudah dikerjakan, dan kapan. Lembar paraf di balik pintu toilet sudah lebih baik daripada tidak ada catatan, tetapi sulit dirangkum dan mudah diisi belakangan.</p>\n<p>Catatan digital per area memudahkan pengelola fasilitas melihat pola, misalnya toilet yang selalu terlambat dicek di jam makan siang, lalu menyesuaikan jadwal petugas.</p>\n<div class=\"callout\">Di PT YODE, jadwal dan penyelesaian tugas tiap area tercatat di Task Management System, sehingga pengelola klinik bisa memantau tanpa mengecek ruangan satu per satu.</div>"
+        }
+      ]
+    },
+    {
+      "slug": "deep-cleaning-setelah-renovasi",
+      "status": "published",
+      "date": "2026-11-20",
+      "category": "Pasca renovasi",
+      "title": "Deep cleaning setelah renovasi: urutan kerja dari debu konstruksi sampai siap huni",
+      "excerpt": "Kapan mulai membersihkan, tahapan dari kasar ke detail, dan apa saja yang dicek sebelum ruangan diserahterimakan.",
+      "image": {
+        "src": "1741105820048-c2ed6de67e47",
+        "alt": "Ruangan setelah renovasi dengan sisa material dan debu di lantai",
+        "pos": "50% 60%"
+      },
+      "service": "deep-cleaning-pasca-renovasi",
+      "sections": [
+        {
+          "id": "kapan-mulai",
+          "title": "Kapan mulai membersihkan",
+          "body": "<p>Deep cleaning baru efektif setelah semua pekerjaan yang menghasilkan debu selesai: pengamplasan, pengecatan, pemasangan plafon, dan instalasi listrik. Jika masih ada satu tim kontraktor yang bekerja, debu baru akan menempel lagi di permukaan yang sudah dibersihkan.</p>\n<p>Sepakati tanggal serah terima dari kontraktor lebih dulu, lalu jadwalkan pembersihan setelahnya.</p>"
+        },
+        {
+          "id": "tahap-kasar",
+          "title": "Tahap 1: angkat yang kasar",
+          "body": "<p>Tahap pertama adalah membuat ruangan bisa dikerjakan dengan aman:</p>\n<ul>\n<li>Angkat sisa material ringan, potongan kabel, dan kemasan</li>\n<li>Lepas plastik pelindung, selotip, dan stiker dari kaca serta perabot</li>\n<li>Sapu dan sedot debu kasar di lantai</li>\n</ul>\n<p>Puing konstruksi dalam jumlah besar umumnya tanggung jawab kontraktor. Pastikan hal ini jelas sebelum pekerjaan dimulai.</p>"
+        },
+        {
+          "id": "atas-ke-bawah",
+          "title": "Tahap 2: dari atas ke bawah",
+          "body": "<p>Debu konstruksi sangat halus dan terus turun. Karena itu pembersihan dimulai dari titik tertinggi: lampu, grille AC, bagian atas lemari, dan kusen pintu. Setelah itu dinding, saklar, stopkontak, jendela, dan kaca.</p>\n<p>Gunakan lap mikrofiber yang sedikit lembap untuk debu halus. Lap kering cenderung hanya memindahkan debu ke udara, lalu debu itu turun lagi ke permukaan yang sudah bersih.</p>"
+        },
+        {
+          "id": "lantai",
+          "title": "Tahap 3: lantai sesuai materialnya",
+          "body": "<p>Lantai selalu dikerjakan terakhir. Setiap material butuh cara yang berbeda: granit dan keramik tahan air dan sikat, kayu dan vinyl perlu air seminimal mungkin, sedangkan karpet perlu disedot berulang sebelum dicuci.</p>\n<p>Sisa semen atau cat di lantai sebaiknya diangkat dengan alat yang sesuai, bukan digosok keras, agar permukaan tidak tergores.</p>"
+        },
+        {
+          "id": "serah-terima",
+          "title": "Pengecekan sebelum serah terima",
+          "body": "<p>Sebelum ruangan dinyatakan siap, periksa bersama:</p>\n<ul>\n<li>Tidak ada debu saat permukaan diusap dengan kain putih</li>\n<li>Kaca bebas noda cat dan sisa stiker</li>\n<li>Grille AC dan lampu sudah bersih</li>\n<li>Toilet dan pantry bisa langsung dipakai</li>\n<li>Lantai bersih tanpa noda semen</li>\n</ul>\n<div class=\"callout\">Pengecekan dengan daftar periksa yang sama oleh kedua pihak mencegah perbedaan pendapat soal kata \"bersih\" di akhir proyek.</div>"
+        }
+      ]
+    },
+    {
+      "slug": "produk-pembersih-ramah-lingkungan-kantor",
+      "status": "published",
+      "date": "2026-11-13",
+      "category": "Ruang kerja",
+      "title": "Memilih produk pembersih ramah lingkungan untuk kantor",
+      "excerpt": "Apa yang perlu dicek di label, kapan satu produk serbaguna sudah cukup, dan mengapa takaran sama pentingnya dengan jenis produk.",
+      "image": {
+        "src": "1627905646269-7f034dcc5738",
+        "alt": "Membersihkan meja kerja gelap dengan semprotan dan kain",
+        "pos": "50% 50%"
+      },
+      "service": "tenaga-kebersihan-ruang-kerja-komersial",
+      "sections": [
+        {
+          "id": "bukan-label",
+          "title": "Ramah lingkungan bukan hanya soal label",
+          "body": "<p>Kata \"alami\" atau \"hijau\" di kemasan tidak selalu berarti lebih aman. Produk yang lebih ramah lingkungan biasanya bisa dikenali dari informasi yang jelas: bahan utama, cara pakai, takaran, dan peringatan keamanan.</p>\n<p>Untuk kantor, pertanyaan pentingnya sederhana: apakah produk ini aman dipakai setiap hari di ruangan yang ditempati banyak orang, dengan ventilasi terbatas?</p>"
+        },
+        {
+          "id": "cek-sebelum-beli",
+          "title": "Yang perlu dicek sebelum membeli",
+          "body": "<ul>\n<li>Informasi bahan yang jelas di label atau lembar data produk</li>\n<li>Petunjuk takaran dan pengenceran</li>\n<li>Peringatan keamanan dan cara penyimpanan</li>\n<li>Aroma yang tidak menyengat, karena kantor jarang punya jendela terbuka</li>\n<li>Pilihan kemasan isi ulang untuk mengurangi sampah botol</li>\n</ul>"
+        },
+        {
+          "id": "serbaguna",
+          "title": "Satu produk untuk banyak permukaan",
+          "body": "<p>Sebagian besar permukaan kantor seperti meja, partisi, dan pegangan pintu cukup dibersihkan dengan pembersih serbaguna yang lembut. Produk khusus tetap dibutuhkan untuk kaca, toilet, dan lantai tertentu.</p>\n<p>Mengurangi jumlah jenis produk membuat petugas lebih jarang salah pakai, gudang lebih rapi, dan pembelian lebih mudah dikendalikan.</p>"
+        },
+        {
+          "id": "takaran",
+          "title": "Takaran menentukan hasil",
+          "body": "<p>Produk yang tepat pun bisa bermasalah jika takarannya keliru. Terlalu pekat meninggalkan lapisan lengket yang justru menarik debu. Terlalu encer membuat petugas menggosok lebih lama.</p>\n<p>Botol semprot berlabel dengan takaran yang sudah ditentukan, atau dispenser pengencer, membantu hasil tetap sama siapa pun petugasnya.</p>"
+        },
+        {
+          "id": "penghuni",
+          "title": "Melibatkan penghuni kantor",
+          "body": "<p>Sampaikan kepada karyawan produk apa yang dipakai dan mengapa. Karyawan dengan alergi atau sensitivitas tertentu bisa memberi masukan lebih awal, sebelum muncul keluhan.</p>\n<div class=\"callout\">Petugas PT YODE memakai produk pembersih yang lebih aman bagi penghuni ruangan dan lingkungan, dengan takaran yang ditentukan untuk setiap jenis permukaan.</div>"
+        }
+      ]
+    },
+    {
+      "slug": "zona-kebersihan-ruang-produksi",
+      "status": "published",
+      "date": "2026-11-06",
+      "category": "Produksi pangan",
+      "title": "Membagi zona kebersihan di ruang produksi makanan dan minuman",
+      "excerpt": "Cara sederhana memetakan area berisiko, memisahkan alat per zona, dan mengatur alur kerja petugas kebersihan.",
+      "image": {
+        "src": "1663841365335-8acab127bf68",
+        "alt": "Pekerja berseragam putih dan penutup kepala di ruang produksi dengan bejana baja tahan karat",
+        "pos": "50% 50%"
+      },
+      "service": "tenaga-kebersihan-ruang-produksi-makanan-minuman",
+      "sections": [
+        {
+          "id": "mengapa-zona",
+          "title": "Mengapa zona diperlukan",
+          "body": "<p>Di ruang produksi, kotoran bisa berpindah lewat tiga jalur: orang, alat, dan air. Petugas yang membersihkan saluran pembuangan lalu masuk ke area pengemasan dengan alat yang sama bisa memindahkan kotoran tanpa disadari.</p>\n<p>Pembagian zona membuat aturan ini mudah diikuti: setiap area punya tingkat risiko, alat, dan urutan kerjanya sendiri.</p>"
+        },
+        {
+          "id": "memetakan",
+          "title": "Memetakan zona",
+          "body": "<p>Pemetaan tidak harus rumit. Mulailah dari denah fasilitas dan tandai empat jenis area:</p>\n<ul>\n<li><strong>Zona kontak pangan:</strong> permukaan yang bersentuhan langsung dengan bahan atau produk</li>\n<li><strong>Zona produksi:</strong> lantai, dinding, dan saluran di sekitar jalur produksi</li>\n<li><strong>Zona pendukung:</strong> gudang bahan, area penerimaan, dan ruang ganti</li>\n<li><strong>Area umum:</strong> kantor, toilet, dan area istirahat</li>\n</ul>"
+        },
+        {
+          "id": "alat-per-zona",
+          "title": "Alat dibedakan per zona",
+          "body": "<p>Cara paling praktis adalah kode warna: satu warna untuk setiap zona, berlaku untuk sikat, lap, mop, dan ember. Alat disimpan di zonanya masing-masing dan tidak berpindah.</p>\n<p>Kode warna juga memudahkan pengawasan. Sikat berwarna area umum yang ditemukan di zona produksi langsung terlihat sebagai pelanggaran.</p>"
+        },
+        {
+          "id": "alur-kerja",
+          "title": "Alur kerja petugas",
+          "body": "<p>Petugas bergerak dari zona berisiko paling rendah ke zona dengan kotoran terberat, bukan sebaliknya. Jika harus berpindah dari zona kotor ke zona bersih, petugas mengganti APD dan mencuci tangan di titik yang ditentukan.</p>\n<p>Jadwal pembersihan disusun mengikuti jadwal produksi. Pembersihan berat dilakukan saat jalur berhenti, bukan saat bahan sedang diolah.</p>"
+        },
+        {
+          "id": "tinjau-ulang",
+          "title": "Kapan zona perlu ditinjau ulang",
+          "body": "<p>Tinjau ulang peta zona setiap kali tata letak berubah, ada lini produk baru, atau hasil audit menunjukkan temuan berulang di area yang sama.</p>\n<div class=\"callout\">Petugas PT YODE mengikuti pembagian zona, alur masuk, dan aturan APD yang berlaku di fasilitas Anda, dan setiap tugas tercatat di Task Management System.</div>"
+        }
+      ]
+    },
+    {
+      "slug": "titik-sentuh-gym-studio-pilates",
+      "status": "published",
+      "date": "2026-10-30",
+      "category": "Fasilitas umum",
+      "title": "Titik sentuh di gym dan studio pilates yang paling sering terlewat",
+      "excerpt": "Pegangan alat, matras, dan keran shower. Daftar area yang sering luput dan cara menjadwalkannya di jam ramai.",
+      "image": {
+        "src": "1593079831268-3381b0db4a77",
+        "alt": "Area latihan gym dengan deretan treadmill di bawah lampu redup",
+        "pos": "50% 50%"
+      },
+      "service": "tenaga-kebersihan-fasilitas-umum",
+      "sections": [
+        {
+          "id": "disentuh-member",
+          "title": "Yang paling sering disentuh member",
+          "body": "<p>Member menilai kebersihan gym dari hal kecil: pegangan treadmill yang lengket, matras yang berbau, atau keran shower yang berkerak. Area ini disentuh puluhan orang setiap hari, tetapi sering hanya dibersihkan saat gym tutup.</p>"
+        },
+        {
+          "id": "sering-terlewat",
+          "title": "Area yang sering terlewat",
+          "body": "<ul>\n<li>Pegangan dan layar sentuh treadmill serta sepeda statis</li>\n<li>Pegangan dumbbell dan pengatur beban mesin</li>\n<li>Matras, reformer, dan aksesori pilates</li>\n<li>Gagang loker dan kunci loker</li>\n<li>Keran, tombol shower, dan pengering tangan</li>\n<li>Botol semprot yang disediakan untuk member</li>\n</ul>"
+        },
+        {
+          "id": "jam-ramai",
+          "title": "Menjadwalkan pembersihan di jam ramai",
+          "body": "<p>Jam ramai justru saat titik sentuh paling cepat kotor. Jadwal putaran, misalnya setiap 30 sampai 60 menit, membuat petugas mengecek area dengan lalu lintas tertinggi secara berkala tanpa mengganggu member yang sedang berlatih.</p>\n<p>Untuk studio pilates dengan jadwal kelas, waktu terbaik adalah jeda antarkelas. Alat dan matras dibersihkan sebelum peserta berikutnya masuk.</p>"
+        },
+        {
+          "id": "peran-member",
+          "title": "Peran member",
+          "body": "<p>Menyediakan tisu atau semprotan untuk member membantu, tetapi tidak menggantikan petugas. Pastikan perlengkapan itu selalu terisi dan mudah dijangkau, dan tetap masukkan alat ke daftar periksa petugas.</p>\n<div class=\"callout\">Petugas PT YODE bekerja dengan jadwal putaran, sehingga titik yang paling sering disentuh dibersihkan berulang kali sepanjang jam operasional.</div>"
+        }
+      ]
+    },
+    {
+      "slug": "pertanyaan-sebelum-memilih-jasa-kebersihan",
+      "status": "published",
+      "date": "2026-10-23",
+      "category": "Panduan",
+      "title": "Lima pertanyaan sebelum memilih penyedia jasa kebersihan untuk bisnis",
+      "excerpt": "Dari pelatihan petugas sampai cara pelaporan, pertanyaan yang membantu membandingkan penawaran secara adil.",
+      "image": {
+        "src": "1740657254989-42fe9c3b8cce",
+        "alt": "Tangan bersarung tangan kuning dan biru membersihkan permukaan lantai yang basah",
+        "pos": "50% 50%"
+      },
+      "service": "",
+      "sections": [
+        {
+          "id": "pelatihan",
+          "title": "1. Bagaimana petugas dilatih?",
+          "body": "<p>Tanyakan apakah ada pelatihan khusus untuk jenis fasilitas Anda. Membersihkan klinik berbeda dengan membersihkan kantor atau dapur produksi. Penyedia yang baik bisa menjelaskan prosedurnya, bukan hanya menyebut bahwa petugasnya berpengalaman.</p>"
+        },
+        {
+          "id": "pemantauan",
+          "title": "2. Bagaimana pekerjaan dipantau?",
+          "body": "<p>Tanpa catatan, kualitas kebersihan sulit dibuktikan. Tanyakan bagaimana Anda bisa mengetahui area mana yang sudah dikerjakan, kapan, dan oleh siapa. Laporan yang bisa dilihat setiap hari lebih berguna daripada laporan bulanan.</p>"
+        },
+        {
+          "id": "produk",
+          "title": "3. Produk apa yang dipakai?",
+          "body": "<p>Minta daftar produk yang akan dipakai dan alasannya. Untuk ruangan yang ditempati banyak orang, produk yang lebih aman bagi penghuni dan lingkungan sebaiknya menjadi pilihan utama.</p>"
+        },
+        {
+          "id": "berhalangan",
+          "title": "4. Apa yang terjadi jika petugas berhalangan?",
+          "body": "<p>Ini pertanyaan yang sering terlupa sampai benar-benar terjadi. Pastikan ada mekanisme pengganti yang jelas dan berapa lama waktu yang dibutuhkan, sehingga fasilitas Anda tidak dibiarkan tanpa petugas.</p>"
+        },
+        {
+          "id": "penawaran",
+          "title": "5. Apa saja yang termasuk dalam penawaran?",
+          "body": "<p>Penawaran yang baik menjelaskan ruang lingkup per area, jadwal, jumlah petugas, serta siapa yang menyediakan peralatan dan bahan. Dua penawaran dengan harga berbeda sering kali memang berbeda isinya.</p>\n<div class=\"callout\">Ingin membandingkan? Ceritakan jenis fasilitas, luas area, dan jadwal yang Anda butuhkan. Tim PT YODE akan menyusun rencana kerja dan penawaran tertulis.</div>"
+        }
+      ]
+    }
+  ]
+}
